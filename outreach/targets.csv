@@ -2,10 +2,10 @@ company,tech_h1b_filings,job_board,status,contacted,notes
 1Password,1,ashby:1password,,,
 Algolia,1,greenhouse:algolia,,,
 Anomalo,1,ashby:anomalo,researched,,batch 2026-11-26; Jeremy Stanley
-Attention,1,ashby:attention,,,
+Attention,1,ashby:attention,researched,,batch 2026-11-28; Matthias Wickenburg
 Branch,1,greenhouse:branch,,,
 Calendly,1,greenhouse:calendly,,,
-Chainguard,1,greenhouse:chainguard,,,
+Chainguard,1,greenhouse:chainguard,skipped,,no Apollo match under 500 employees
 Clerk,1,ashby:clerk,researched,,batch 2026-11-27; Braden Sidoti
 Clover Health,1,greenhouse:cloverhealth,,,
 Column,1,ashby:column,,,
@@ -15,82 +15,82 @@ DailyPay,1,ashby:dailypay,,,
 Develop Health,1,ashby:develop-health,researched,,batch 2026-11-26; Mel van Londen
 Fathom,1,ashby:fathom,skipped,,no Apollo match under 500 employees
 Filevine,1,lever:filevine,,,
-FlutterFlow,1,ashby:flutterflow,,,
+FlutterFlow,1,ashby:flutterflow,researched,,batch 2026-11-28; Alex Greaves
 Forward,1,greenhouse:forward,,,
-Gradient,1,ashby:gradient,,,
+Gradient,1,ashby:gradient,skipped,,Apollo match ambiguous
 Gradient AI,1,greenhouse:gradientai,researched,,batch 2026-11-26; Stan Smith
 Grafana Labs,1,greenhouse:grafanalabs,,,
 Greenhouse,1,greenhouse:greenhouse,,,
 Hex,1,ashby:hex,researched,,batch 2026-11-26; Caitlin Colgrove
 Imbue,1,greenhouse:imbue,researched,,batch 2026-11-26; Josh Albrecht
-InfluxData,1,ashby:influxdata,,,
+InfluxData,1,ashby:influxdata,researched,,batch 2026-11-28; Paul Dix
 Inngest,1,ashby:inngest,researched,,batch 2026-11-26; Dan Farrelly
 Loadsmart,1,lever:loadsmart,,,
-LogRocket,1,lever:logrocket,,,
+LogRocket,1,lever:logrocket,researched,,batch 2026-11-28; Matt Arbesfeld
 Make,1,greenhouse:make,,,
-Material Security,1,ashby:materialsecurity,,,
-Middesk,1,ashby:middesk,,,
+Material Security,1,ashby:materialsecurity,researched,,batch 2026-11-28; Chris Park
+Middesk,1,ashby:middesk,researched,,batch 2026-11-28; Kurt Ruppel
 Motive,1,greenhouse:motive,,,
-Mux,1,ashby:mux,,,
+Mux,1,ashby:mux,researched,,batch 2026-11-28; Adam Brown
 Nabla,1,ashby:nabla,researched,,batch 2026-11-27; Martin Raison
 Olo,1,lever:olo,,,
 Orca Security,1,greenhouse:orcasecurity,,,
 Pagaya,1,greenhouse:pagaya,,,
 Paradox,1,ashby:paradox,,,
-Patch,1,greenhouse:patch,,,
+Patch,1,greenhouse:patch,skipped,,could not confirm which Patch owns filings; no recent hook
 Prismatic,1,greenhouse:prismatic,researched,,batch 2026-11-26; Tanner Burson
-Pulley,1,greenhouse:pulley,,,
+Pulley,1,greenhouse:pulley,skipped,,shutting down (last day Dec 8 2026)
 Railway,1,ashby:railway,researched,,batch 2026-11-27; Jake Cooper
 Revi,1,lever:revi,,,
 Riskified,1,greenhouse:riskified,,,
 Socket,1,greenhouse:socket,researched,,batch 2026-11-27; Feross Aboukhadijeh
-Tines,1,greenhouse:tines,,,
+Tines,1,greenhouse:tines,skipped,,no Apollo match under 500 employees
 Titan,1,ashby:titan,,,
-Treasury Prime,1,greenhouse:treasuryprime,,,
+Treasury Prime,1,greenhouse:treasuryprime,skipped,,"newest hook May 20 2026, outside 6-month window"
 Tutor Intelligence,1,ashby:tutor-intelligence,,,
-Unit,1,ashby:unit,,,
+Unit,1,ashby:unit,researched,,batch 2026-11-28; Doron Somech
 Warp,1,greenhouse:warp,researched,,batch 2026-11-27; Zach Lloyd
 Wealthsimple,1,ashby:wealthsimple,,,
 15Five,2,lever:15five,,,
-Arch,2,ashby:arch,,,
+Arch,2,ashby:arch,skipped,,no Apollo match under 500 employees
 Arize AI,2,greenhouse:arizeai,skipped,,acquired by Dynatrace (closed 2026-10-01)
-Artisan,2,ashby:artisan,,,
-Atomic,2,ashby:atomic,,,
+Artisan,2,ashby:artisan,researched,,batch 2026-11-28; Sam Stallings
+Atomic,2,ashby:atomic,skipped,,no Apollo match under 500 employees
 Braintrust,2,ashby:braintrust,researched,,batch 2026-11-26; Ankur Goyal
-Campfire,2,ashby:campfire,,,
+Campfire,2,ashby:campfire,researched,,batch 2026-11-28; John Glasgow
 ChowNow,2,lever:chownow,,,
 Cortex,2,greenhouse:cortex,researched,,batch 2026-11-27; Ganesh Datta
 Forter,2,greenhouse:forter,,,
 Found,2,greenhouse:found,,,
 Foundry,2,greenhouse:foundry,,,
 Honeycomb,2,greenhouse:honeycomb,researched,,batch 2026-11-27; Charity Majors
-Hyperproof,2,greenhouse:hyperproof,,,
+Hyperproof,2,greenhouse:hyperproof,researched,,batch 2026-11-28; Dave Brennen
 Juicebox,2,ashby:juicebox,researched,,batch 2026-11-26; Ishan Gupta
 Keebler Health,2,ashby:keebler-health,skipped,,no hook in last 6 months (latest Apr 2026 Series A)
 Khan Academy,2,greenhouse:khanacademy,,,
 Lightning AI,2,greenhouse:lightningai,researched,,batch 2026-11-27; Saurabh Giri
-Lithic,2,greenhouse:lithic,,,
+Lithic,2,greenhouse:lithic,researched,,batch 2026-11-28; Jason Kruse
 Metabase,2,lever:metabase,researched,,batch 2026-11-26; Sameer Al-Sakran
 Mintlify,2,ashby:mintlify,researched,,batch 2026-11-26; Hahnbee Lee
 Openly,2,ashby:openly,,,
 Pacaso,2,greenhouse:pacaso,,,
-Poolside,2,ashby:poolside,,,
-Rain,2,ashby:rain,,,
+Poolside,2,ashby:poolside,researched,,batch 2026-11-28; Eiso Kant
+Rain,2,ashby:rain,skipped,,Apollo match ambiguous
 Reducto,2,ashby:reducto,researched,,batch 2026-11-26; Raunak Chowdhuri
 Robinhood,2,greenhouse:robinhood,,,
 SonderMind,2,ashby:sondermind,,,
 Steel,2,ashby:steel,skipped,,roles posted in-person Toronto; OPT needs US work. Revisit if US roles
-Stream,2,ashby:stream,,,
-Tailscale,2,greenhouse:tailscale,,,
+Stream,2,ashby:stream,researched,,batch 2026-11-28; Tommaso Barbugli
+Tailscale,2,greenhouse:tailscale,researched,,batch 2026-11-28; Avery Pennarun
 Unstructured,2,ashby:unstructured,researched,,batch 2026-11-26; Crag Wolfe
 Arcadia,3,lever:arcadia,,,
 Attentive,3,greenhouse:attentive,,,
-Bubble,3,ashby:bubble,,,
-Check Technologies,3,ashby:check-technologies,,,
-Clair,3,ashby:clair,,,
+Bubble,3,ashby:bubble,skipped,,no Apollo match under 500 employees
+Check Technologies,3,ashby:check-technologies,researched,,batch 2026-11-28; Vivek Patel
+Clair,3,ashby:clair,skipped,,no Apollo match under 500 employees
 ClassDojo,3,ashby:classdojo,,,
-Cooper AI,3,ashby:cooper-ai,,,
-Descript,3,greenhouse:descript,,,
+Cooper AI,3,ashby:cooper-ai,skipped,,no Apollo match under 500 employees
+Descript,3,greenhouse:descript,researched,,batch 2026-11-28; Laura Burkhauser
 Ethos,3,greenhouse:ethos,,,
 Gorgias,3,ashby:gorgias,,,
 Health Gorilla,3,ashby:healthgorilla,researched,,batch 2026-11-26; Ryan Smith
@@ -105,24 +105,24 @@ PagerDuty,3,greenhouse:pagerduty,,,
 Paraform,3,ashby:paraform,researched,,batch 2026-11-26; Jeffrey Li
 Redis,3,ashby:redis,,,
 Shield AI,3,greenhouse:shield,,,
-Tia,3,greenhouse:tia,,,
+Tia,3,greenhouse:tia,skipped,,"healthcare provider, not a software company"
 WorkOS,3,ashby:workos,researched,,batch 2026-11-27; Michael Grinich
 Anterior,4,ashby:anterior,researched,,batch 2026-11-26; Abdel Mahmoud
 Astronomer,4,ashby:astronomer,skipped,,no Apollo match under 500 employees
 At Bay,4,greenhouse:atbay,,,
 Descope,4,greenhouse:descope,researched,,batch 2026-11-27; Slavik Markovich
-Etched,4,ashby:etched,,,
-FullStory,4,ashby:fullstory,,,
+Etched,4,ashby:etched,skipped,,no Apollo match under 500 employees
+FullStory,4,ashby:fullstory,researched,,batch 2026-11-28; Claire Fang
 Garner Health,4,greenhouse:garnerhealth,,,
 Generate Biomedicines,4,greenhouse:generatebiomedicines,,,
-Hyperscience,4,ashby:hyperscience,,,
+Hyperscience,4,ashby:hyperscience,researched,,batch 2026-11-28; Brian Weiss
 JFrog,4,greenhouse:jfrog,,,
 Lyra Health,4,lever:lyrahealth,,,
-Observe AI,4,greenhouse:observeai,,,
+Observe AI,4,greenhouse:observeai,skipped,,no Apollo match under 500 employees
 Project44,4,greenhouse:project44,,,
 Virta Health,4,ashby:virtahealth,,,
 Windward,4,ashby:windward,,,
-Zip,4,ashby:zip,,,
+Zip,4,ashby:zip,skipped,,no Apollo match under 500 employees
 Color Health,5,ashby:color-health,,,
 FourKites,5,greenhouse:fourkites,,,
 Gainsight,5,ashby:gainsight,,,
@@ -131,7 +131,7 @@ Layer Health,5,greenhouse:layerhealth,skipped,,no hook in last 6 months (latest 
 Nebius,5,greenhouse:nebius,,,
 Qumulo,5,ashby:qumulo,,,
 Rula Health,5,ashby:rula,,,
-Sendbird,5,greenhouse:sendbird,,,
+Sendbird,5,greenhouse:sendbird,researched,,batch 2026-11-28; Harry Kim
 Unqork,5,greenhouse:unqork,,,
 Abnormal Security,6,greenhouse:abnormalsecurity,,,
 Baseten,6,ashby:baseten,researched,,batch 2026-11-27; Amir Haghighat
@@ -208,13 +208,13 @@ You.com,8,greenhouse:youcom,,,
 Brigit,9,ashby:brigit,,,
 "Candid Group, Inc.",9,greenhouse:candid,,,
 Capsule Corporation,9,ashby:capsule,,,
-Doppel Inc.,9,greenhouse:doppel,,,
+Doppel Inc.,9,greenhouse:doppel,researched,,batch 2026-11-28; Rahul Madduluri
 Doran Jones Inc.,9,lever:doranjones,,,
 "Eigen Labs, Inc.",9,ashby:eigen-labs,,,
 "Entrata, Inc.",9,lever:entrata,,,
 Extend,9,greenhouse:extend,,,
 Fig Llc,9,ashby:fig,,,
-Findem,9,lever:findem,,,
+Findem,9,lever:findem,researched,,batch 2026-11-28; Raghu Venkat
 Flock Freight,9,ashby:flock,,,
 "FormativGroup, LLC",9,greenhouse:formativgroup,,,
 "Formlabs, Inc.",9,greenhouse:formlabs,,,
@@ -233,14 +233,14 @@ Mosaic,9,ashby:mosaic,,,
 "Pattern, Inc.",9,lever:pattern,,,
 "PayJoy, Inc.",9,lever:payjoy,,,
 "Philo, Inc.",9,ashby:philo,,,
-"Quantifind, Inc.",9,greenhouse:quantifind,,,
+"Quantifind, Inc.",9,greenhouse:quantifind,researched,,batch 2026-11-28; John Stockton
 "Redwood Materials, Inc.",9,greenhouse:redwoodmaterials,,,
 Roadie,9,greenhouse:roadie,,,
 Sahaj Software Inc,9,greenhouse:sahajsoftware,,,
-SeekOut,9,greenhouse:seekout,,,
+SeekOut,9,greenhouse:seekout,researched,,batch 2026-11-28; Aravind Bala
 SmartAsset,9,greenhouse:smartasset,,,
 Span,9,ashby:span,,,
-Speak,9,ashby:speak,,,
+Speak,9,ashby:speak,skipped,,no Apollo match under 500 employees
 Speakeasy,9,ashby:speakeasy,researched,,batch 2026-11-27; Sagar Batchu
 StackAdapt US Inc.,9,greenhouse:stackadapt,,,
 Suno,9,ashby:suno,,,
@@ -267,7 +267,7 @@ Payactiv,10,lever:payactiv,,,
 "Peregrine Technologies, Inc.",10,greenhouse:peregrinetechnologies,,,
 "Quanata, LLC",10,greenhouse:quanata,,,
 Quince,10,greenhouse:quince,,,
-Semgrep,10,ashby:semgrep,,,
+Semgrep,10,ashby:semgrep,researched,,batch 2026-11-28; Cathy Polinsky
 Sentry,10,ashby:sentry,,,
 Slate,10,lever:slate,,,
 Stackline,10,greenhouse:stackline,,,

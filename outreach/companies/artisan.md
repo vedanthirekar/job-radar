@@ -1,0 +1,32 @@
+# Artisan
+- Site: artisan.co · San Francisco, CA (also New York) · size 50 employees (YC company page) · 2 tech H-1B filings
+- What they do: AI sales agents, led by Ava, an autonomous AI BDR that researches prospects, writes outreach, handles replies and books meetings.
+- Hook: The Ava 2.0 launch post by CEO Jaspar Carmichael-Jack (May 26, 2026, updated July 2026) describes Ava as a ground-up rebuild where approval gates can be placed at any stage of the outbound workflow and escalation rules decide when a human steps in. Covered again June 18, 2026 by Let's Data Science.
+- Hook source: https://www.artisan.co/blog/artisan-launches-ava-2-0-the-first-autonomous-ai-bdr-now-self-serve
+- Vedant's angle: His multi-agent ticket resolution project (LangGraph, FastAPI, PostgreSQL job queue) where sensitive actions wait for human approval, tested on a 60-case golden set with LangSmith tracing. Same "when does the agent stop and ask a human" design question.
+
+## People
+- Sam Stallings, Founder & CPTO · LinkedIn: not found · source: https://www.crunchbase.com/person/sam-stallings (also listed as Founder on https://www.ycombinator.com/companies/artisan) (email: pending Apollo)
+- Notes: Jaspar Carmichael-Jack is Founder/CEO and wrote the hook post (https://www.ycombinator.com/companies/artisan), a fallback contact. YC also lists a Samantha Stallings as founder; confirm which Stallings is the CPTO before sending. TechCrunch (Apr 2025) had 35 employees; YC page now shows 50.
+
+## Email draft
+To: Sam Stallings
+Subject: Ava's approval gates
+
+Hi Sam,
+
+The Ava 2.0 launch post says approval gates can sit at any stage, with escalation rules deciding when a human steps in. Getting that line right seems like most of the hard work in an autonomous BDR.
+
+I built something similar on a smaller scale: a multi-agent ticket resolution system in LangGraph and FastAPI where sensitive actions wait for human approval, checked against a 60-case golden test set. Day to day I'm an AI Engineer at Project 990, running LLM pipelines in production.
+
+Would you be open to a 15-minute chat about engineering roles at Artisan?
+
+I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
+
+Vedant Hirekar · vedanthirekar.com
+
+## LinkedIn notes
+- Sam Stallings (244 chars): Hi Sam, the approval gates and escalation rules in Ava 2.0 are the part I'd most like to hear about. I built a LangGraph ticket agent where sensitive actions wait for human approval, and I'm an AI Engineer at Project 990. Would love to connect.
+
+## Log
+- 2026-11-28 researched
