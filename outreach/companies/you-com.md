@@ -21,7 +21,7 @@ Hi Saahil,
 
 I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on You.com's Search API. In September you added Highlights to the Web Search API, which returns the exact passages on a page that answer the query. What stood out in Saurabh's launch post was how it was measured: Highlights costs about 11% more per question than Snippets but less per correct answer. That seems like the right way to price search for agents.
 
-At Methix I built a RAG assistant on Azure OpenAI and cut costs about 20% by routing simple requests to a cheaper model. At Project 990 I run open-source models over IRS filings for 175,000+ nonprofits, where grounding the output is most of the work.
+I think about cost the same way. At Methix I built a RAG assistant on Azure OpenAI and cut costs about 20% by routing simple requests to a cheaper model.
 
 Would you be open to a 15-minute chat about engineering roles on the Search API team?
 
