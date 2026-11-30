@@ -30,6 +30,7 @@ Every change to a person goes into `people.csv` in the same commit as the compan
 
 - Subject: say plainly that this is outreach and what it is about, so it makes sense before the email is opened. Pattern: "AI Engineer reaching out about <Company>'s <specific team or work>". Under 10 words. No hook-only or clever subjects (bad: "Approving each agent action on Hermes 2", "Cost per correct answer in the Highlights post").
 - First sentence: who Vedant is and why he is writing, e.g. "I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on <specific team or work>." Then the specific, real thing about the company or person (a launch, a post, a product decision). Nothing generic.
+- Make every reference make sense on its own. Say what the thing is and when, in plain words ("In September you added Highlights to the Web Search API, which returns..."), not just its name ("the Highlights post"). The reader may not know which post or launch you mean.
 - Credit a post or quote to the right person. If the recipient didn't write it, say "the <name> post" or "<author>'s post", not "your post".
 - One relevant piece of Vedant's work, in plain words. No achievement lists, no boasting, no sales pitch.
 - Present Project 990 as his job: "AI Engineer at Project 990".

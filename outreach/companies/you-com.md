@@ -19,7 +19,7 @@ Subject: AI Engineer reaching out about You.com's Search API team
 
 Hi Saahil,
 
-I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on You.com's Search API. The Highlights post judged search by cost per correct answer instead of cost per query, and that seems like the right way to measure search for agents.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on You.com's Search API. In September you added Highlights to the Web Search API, which returns the exact passages on a page that answer the query. What stood out in Saurabh's launch post was how it was measured: Highlights costs about 11% more per question than Snippets but less per correct answer. That seems like the right way to price search for agents.
 
 At Methix I built a RAG assistant on Azure OpenAI and cut costs about 20% by routing simple requests to a cheaper model. At Project 990 I run open-source models over IRS filings for 175,000+ nonprofits, where grounding the output is most of the work.
 
@@ -41,3 +41,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-29 email found in Apollo; Gmail draft created
 - 2026-11-30 added 3 LinkedIn contact(s) from Vedant: Justin M., Chak Pothina, Mukesh Baphna
 - 2026-11-30 Vedant held this draft back (subject and opener too vague); rewrote both in the file and the Gmail draft. Not sent yet.
+- 2026-11-30 Vedant: "the Highlights post" needed context; added what Highlights is and when it launched (file and Gmail draft)
