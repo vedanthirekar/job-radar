@@ -6,7 +6,7 @@
 - Vedant's angle: IU independent study: RL agents (Stable-Baselines3, RLlib) for CAGE Challenge 4, a multi-agent cyber defense simulation where agents detect and respond to attacks.
 
 ## People
-- Jason Fama, SVP, Engineering · LinkedIn: not found · source: https://sift.com/about (email: pending Apollo)
+- Jason Fama, SVP, Engineering · LinkedIn: not found · source: https://sift.com/about (email: jfama@siftscience.com, Apollo 2026-11-29)
 - Notes: No CTO listed; Kevin Lee is Field CTO (customer-facing). Raj Jain, Chief Product Officer, is quoted in the launch. Marc Friend is CEO.
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 email found in Apollo; Gmail draft created. Note: email is on the siftscience.com domain.

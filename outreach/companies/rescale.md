@@ -6,7 +6,7 @@
 - Vedant's angle: Multi-agent ticket resolution project (LangGraph, FastAPI) with human approval for sensitive actions and a 60-case golden test set: the same approve-each-action pattern Kairos uses.
 
 ## People
-- Adam McKenzie, Co-founder & CTO · LinkedIn: not found · source: https://www.ycombinator.com/companies/rescale and https://crunchbase.com/person/adam-mckenzie (email: pending Apollo)
+- Adam McKenzie, Co-founder & CTO · LinkedIn: not found · source: https://www.ycombinator.com/companies/rescale and https://crunchbase.com/person/adam-mckenzie (email: adam@rescale.com, Apollo 2026-11-29)
 - Jacob Surber, Vice President of Product · LinkedIn: not found · source: https://www.webull.com/news/15900120335183872 (email: pending Apollo)
 - Notes: Joris Poort is Founder and CEO. No individual engineer found publicly; the release mentions "Rescale AI developer engineers" supporting Kairos.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 email found in Apollo; Gmail draft created

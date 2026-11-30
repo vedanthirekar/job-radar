@@ -6,7 +6,7 @@
 - Vedant's angle: Methix: an LLM assistant with a SQL search tool over structured profiles, plus routing simple requests to a cheaper model.
 
 ## People
-- Raj Ramasamy, CTO (since 2015; previously software development at Amazon) · LinkedIn: https://www.linkedin.com/in/rajanram/ · source: https://www.stackline.com/team-members/raj-ramasamy (email: pending Apollo)
+- Raj Ramasamy, CTO (since 2015; previously software development at Amazon) · LinkedIn: https://www.linkedin.com/in/rajanram/ · source: https://www.stackline.com/team-members/raj-ramasamy (email: not found yet, 2026-11-29)
 - Michael Lagoni, Founder & CEO · LinkedIn: https://www.linkedin.com/in/lagoni/ · source: https://www.stackline.com/team-members/michael-lagoni (email: pending Apollo)
 - Notes: No individual engineer found publicly. Company is ~248 people, so CTO is the main contact.
 
@@ -31,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: Apollo has him as Rajan R., CTO at Stackline, but marks his email unavailable, so no reveal.

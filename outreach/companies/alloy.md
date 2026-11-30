@@ -7,7 +7,7 @@
 - Vedant's angle: Project 990 LLM-as-judge layer: deciding which LLM outputs are safe to ship and which need a human, the same automate-versus-review line.
 
 ## People
-- Charles Hearn, Co-founder & CTO · LinkedIn: https://www.linkedin.com/in/charleshearn · source: https://www.alloy.com/blog/agentic-ai-alloy-native-ai-agents and https://www.clay.com/dossier/alloy-cto (email: pending Apollo)
+- Charles Hearn, Co-founder & CTO · LinkedIn: https://www.linkedin.com/in/charleshearn · source: https://www.alloy.com/blog/agentic-ai-alloy-native-ai-agents and https://www.clay.com/dossier/alloy-cto (email: charles@alloy.com, Apollo 2026-11-29)
 - Sam Swift, VP of Engineering, Intelligence · LinkedIn: not found · source: https://www.alloy.com/about/press/alloy-h1-momentum (email: pending Apollo)
 - Notes: Tommy Nicholas is Co-founder & CEO. Andrew Glenn is VP of Engineering, Decisioning (same source).
 
@@ -33,3 +33,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 email found in Apollo; Gmail draft created

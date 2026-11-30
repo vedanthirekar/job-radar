@@ -6,7 +6,7 @@
 - Vedant's angle: IU independent study training RL agents for CAGE Challenge 4, a multi-agent cyber defense simulation.
 
 ## People
-- Susanto Irwan, Co-founder, President & CTO · LinkedIn: not found · source: https://xage.com/press/xage-security-appoints-susanto-irwan-as-president-and-chief-technology-officer/ (email: pending Apollo)
+- Susanto Irwan, Co-founder, President & CTO · LinkedIn: not found · source: https://xage.com/press/xage-security-appoints-susanto-irwan-as-president-and-chief-technology-officer/ (email: susanto@xage.com, Apollo 2026-11-29)
 - Notes: Duncan Greatwood is quoted as CEO in the Aug 2026 release. No engineer or engineering manager found publicly.
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 email found in Apollo; Gmail draft created. Apollo lists his title as Co-founder, SVP of Engineering.

@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 pipeline that raised coverage from 50% to 93.5% by adding backup data sources: closing the gap between what the data should show and what actually comes through.
 
 ## People
-- Gotham Majumdar, Chief Product and Technology Officer · LinkedIn: not found · source: https://www.prnewswire.com/news-releases/revenue-analytics-a-leader-in-ai-powered-pricing-and-profit-optimization-appoints-gotham-majumdar-as-chief-product-and-technology-officer-302446343.html (May 2025; current tenure not reconfirmed) (email: pending Apollo)
+- Gotham Majumdar, Chief Product and Technology Officer · LinkedIn: not found · source: https://www.prnewswire.com/news-releases/revenue-analytics-a-leader-in-ai-powered-pricing-and-profit-optimization-appoints-gotham-majumdar-as-chief-product-and-technology-officer-302446343.html (May 2025; current tenure not reconfirmed) (email: not found yet, 2026-11-29)
 - Jared Wiesel, SVP and practice lead, Manufacturing & Distribution (hook author) · LinkedIn: not found · source: https://www.revenueanalytics.com/blog/industrials/announced-isnt-realized/ (email: pending Apollo)
 - Notes: CEO is Bill Brewster (appointed Oct 2024, https://www.businesswire.com/news/home/20241001997896/en/Revenue-Analytics-Appoints-Bill-Brewster-as-CEO). No individual engineer found publicly. CMI went GA Jun 16, 2026 and runs on a dedicated AWS environment.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: no Apollo match for Majumdar at Revenue Analytics.

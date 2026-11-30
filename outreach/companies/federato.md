@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 pipeline: pulling structure out of messy filings with LLMs and checking it with an LLM-as-judge layer.
 
 ## People
-- William Steenbergen, Co-Founder & CTO · LinkedIn: https://linkedin.com/in/williamsteenbergen (seen in search results, not opened) · source: https://theorg.com/org/federato (email: pending Apollo)
+- William Steenbergen, Co-Founder & CTO · LinkedIn: https://linkedin.com/in/williamsteenbergen (seen in search results, not opened) · source: https://theorg.com/org/federato (email: wsteen@federato.ai, Apollo 2026-11-29)
 - Notes: Will Ross is CEO & Co-Founder (same source). No individual engineers named publicly; org chart shows Forward Deployed Engineering (45) and Software Development (21) teams.
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 email found in Apollo; Gmail draft created

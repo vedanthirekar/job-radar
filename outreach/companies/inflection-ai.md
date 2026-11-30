@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990: running open-source models (Mistral, Gemma) on a GPU cluster and keeping them accurate with backup data sources and an LLM-as-judge check.
 
 ## People
-- Sean White, CEO · LinkedIn: not found · source: https://inflection.ai/blog/inflection-ai-is-shaping-the-future-of-personal-intelligence (email: pending Apollo)
+- Sean White, CEO · LinkedIn: not found · source: https://inflection.ai/blog/inflection-ai-is-shaping-the-future-of-personal-intelligence (email: sean@inflection.ai, Apollo 2026-11-29)
 - Vibhu Mittal, CTO (per The Org, profile marked unverified; not confirmed current) · LinkedIn: not found · source: https://theorg.com/org/inflection-ai/org-chart/vibhu-mittal (email: pending Apollo)
 - Notes: Under 50 people, so the email goes to the CEO. Reid Hoffman is co-founder.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 email found in Apollo; Gmail draft created

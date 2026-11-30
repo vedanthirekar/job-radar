@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 pipeline running open-source models (Mistral, Gemma) on a GPU cluster, with an LLM-as-judge evaluation layer.
 
 ## People
-- Nathan Wheeler, CEO & Co-Founder · LinkedIn: not found · source: https://networkoptix.com/about (email: pending Apollo)
+- Nathan Wheeler, CEO & Co-Founder · LinkedIn: not found · source: https://networkoptix.com/about (email: not found yet, 2026-11-29)
 - Notes: No CTO or engineering lead found publicly. Company is over 50 people, so a CTO would be better if Apollo finds one. Josh Glover (NA Solutions Director, quoted in the AlgoFace post) is not an engineer.
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: not looked up yet (daily Apollo reveal limit reached).

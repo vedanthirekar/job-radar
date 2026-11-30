@@ -153,7 +153,7 @@ Patronus AI,7,ashby:patronus,researched,,batch 2026-11-26; Rebecca Qian
 Self Financial,7,greenhouse:selffinancial,,,
 "Accompany Health, Inc.",8,greenhouse:accompanyhealth,,,
 AccuWeather,8,greenhouse:accuweather,,,
-Alloy,8,greenhouse:alloy,researched,,batch 2026-11-29; Charles Hearn
+Alloy,8,greenhouse:alloy,drafted,,batch 2026-11-29; Charles Hearn
 "Assort Health, Inc.",8,ashby:assorthealth,researched,,
 Atlan,8,ashby:atlan,researched,,batch 2026-11-27; Varun Banka
 "Avathon, Inc.",8,greenhouse:avathon,researched,,batch 2026-11-29; Sridhar Sudarsan
@@ -192,7 +192,7 @@ Notable Health,8,ashby:notable,skipped,,no Apollo match under 500 employees
 Pinecone,8,ashby:pinecone,researched,,batch 2026-11-26; Ram Sriharsha
 Planet Labs PBC,8,greenhouse:planetlabs,,,
 "Platform Science, Inc.",8,greenhouse:platformscience,,,
-"Rescale, Inc.",8,ashby:rescale,researched,,batch 2026-11-29; Adam McKenzie
+"Rescale, Inc.",8,ashby:rescale,drafted,,batch 2026-11-29; Adam McKenzie
 "Revenue Analytics, Inc.",8,lever:revenueanalytics,researched,,batch 2026-11-29; Gotham Majumdar
 Rillet,8,ashby:rillet,researched,,batch 2026-11-26; Stelios Modes
 "Rocket Lawyer, Inc.",8,greenhouse:rocketlawyer,,,
@@ -202,7 +202,7 @@ TRM Labs Inc.,8,ashby:trm-labs,,,
 Wise US Inc.,8,greenhouse:wise,,,
 "Xsolla (USA), Inc.",8,lever:xsolla,,,
 Yes Energy LLC,8,greenhouse:yesenergy,skipped,,no real hook from last 6 months
-You.com,8,greenhouse:youcom,researched,,batch 2026-11-29; Saahil Jain
+You.com,8,greenhouse:youcom,drafted,,batch 2026-11-29; Saahil Jain
 "ZEFR, Inc.",8,ashby:zefr,,,
 "Apptronik, Inc.",9,greenhouse:apptronik,,,
 Brigit,9,ashby:brigit,,,
@@ -224,7 +224,7 @@ Hover Inc.,9,greenhouse:hover,,,
 "Iovance Biotherapeutics, Inc.",9,greenhouse:iovancebiotherapeutics,,,
 "LogicMonitor, Inc.",9,greenhouse:logicmonitor,,,
 MasterClass,9,greenhouse:masterclass,,,
-Maxinsights Corporation,9,ashby:maxinsights,researched,,batch 2026-11-29; Kun Wang
+Maxinsights Corporation,9,ashby:maxinsights,drafted,,batch 2026-11-29; Kun Wang
 Mercor,9,ashby:mercor,skipped,,Apollo match ambiguous (no domain)
 "MNTN, Inc.",9,greenhouse:mntn,,,
 Mosaic,9,ashby:mosaic,,,
@@ -253,7 +253,7 @@ AXS Group LLC,10,greenhouse:axs,,,
 ClickHouse,10,ashby:clickhouse,,,
 "Cowbell Cyber, Inc.",10,greenhouse:cowbellcyber,skipped,,no Apollo match in 1-500 employee range
 Hopper USA Inc,10,ashby:hopper,,,
-Inflection AI,10,greenhouse:inflectionai,researched,,batch 2026-11-29; Sean White
+Inflection AI,10,greenhouse:inflectionai,drafted,,batch 2026-11-29; Sean White
 "Iru, Inc",10,lever:iru,,,
 LlamaIndex,10,ashby:llamaindex,researched,,batch 2026-11-26; Simon Suo
 "MCG Health, LLC.",10,greenhouse:mcghealth,,,
@@ -274,9 +274,9 @@ Stackline,10,greenhouse:stackline,researched,,batch 2026-11-29; Raj Ramasamy
 Sygna LLC,10,greenhouse:sygna,,,
 Upshop LLC,10,greenhouse:upshop,,,
 Weee! Inc.,10,greenhouse:weee,,,
-"Xage Security, Inc.",10,lever:xage-security,researched,,batch 2026-11-29; Susanto Irwan
+"Xage Security, Inc.",10,lever:xage-security,drafted,,batch 2026-11-29; Susanto Irwan
 Aperia Solutions Inc.,11,greenhouse:aperiasolutions,,,
-"AppZen, Inc.",11,lever:appzen,researched,,batch 2026-11-29; Kunal Verma
+"AppZen, Inc.",11,lever:appzen,drafted,,batch 2026-11-29; Kunal Verma
 "Balbix, Inc.",11,lever:balbix,skipped,,"acquired by SAFE (Nov 2025), no independent hook"
 "Cint USA, Inc.",11,ashby:cint,,,
 ClickUp,11,ashby:clickup,,,
@@ -297,7 +297,7 @@ Omada Health,11,greenhouse:omadahealth,,,
 Palmetto,11,greenhouse:palmetto,,,
 "Quantbot Technologies, LP",11,greenhouse:quantbot-technologies,,,
 "Seven AI, Inc.",11,ashby:sevenai,researched,,
-Sift,11,ashby:sift,researched,,batch 2026-11-29; Jason Fama
+Sift,11,ashby:sift,drafted,,batch 2026-11-29; Jason Fama
 SoFi,11,greenhouse:sofi,,,
 Tavus Inc.,11,ashby:tavus,researched,,batch 2026-11-27; Hassaan Raza
 The Predictive Index LLC,11,greenhouse:predictiveindex,,,
@@ -384,10 +384,10 @@ Apollo.io,15,greenhouse:apolloio,,,
 "Bandwidth, Inc.",15,greenhouse:bandwidth,,,
 Character AI,15,ashby:character,,,
 Current,15,greenhouse:current,,,
-Federato,15,greenhouse:federato,researched,,batch 2026-11-29; William Steenbergen
+Federato,15,greenhouse:federato,drafted,,batch 2026-11-29; William Steenbergen
 "Integrity, Inc.",15,greenhouse:integrity,,,
 Lessen LLC,15,lever:lessen,,,
-Modern Treasury,15,ashby:moderntreasury,researched,,batch 2026-11-29; Sam Aarons
+Modern Treasury,15,ashby:moderntreasury,drafted,,batch 2026-11-29; Sam Aarons
 Netcracker,15,greenhouse:netcracker,,,
 Nextiva,15,greenhouse:nextiva,,,
 Path Robotics Inc.,15,greenhouse:pathrobotics,,,

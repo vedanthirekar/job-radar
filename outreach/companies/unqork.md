@@ -6,7 +6,7 @@
 - Vedant's angle: YANCK, his no-code RAG chatbot builder (widget, iframe, REST API): same idea of users describing what they want and the platform assembling it.
 
 ## People
-- Dave Ferrucci, CTO · LinkedIn: not found · source: https://unqork.com/resource-center/unqork-create-user-conference/unqork-create-keynote-2026/ (email: pending Apollo)
+- Dave Ferrucci, CTO · LinkedIn: not found · source: https://unqork.com/resource-center/unqork-create-user-conference/unqork-create-keynote-2026/ (email: not found yet, 2026-11-29)
 - Notes: Gary Hoberman is CEO and founder (https://www.napa-net.org/news/2026/10/voya-builds-on-unqork-partnership-to-accelerate-ai-innovation/). A Staff AI Engineer posting describes an AI agent that helps users build Unqork apps, reporting to an unnamed VP of Agentic AI (https://www.tealhq.com/job/staff-ai-engineer_7ea1a668a68b628bf05d7fdb7025ff6b3883c). No individual engineer found publicly.
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: no Apollo match for Dave or David Ferrucci at Unqork.

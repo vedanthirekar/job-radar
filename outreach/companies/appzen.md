@@ -6,7 +6,7 @@
 - Vedant's angle: Methix: routing simple requests to a cheaper model to cut costs about 20% while keeping quality.
 
 ## People
-- Kunal Verma, Co-founder & CTO · LinkedIn: https://www.linkedin.com/in/kunalv/ · source: https://www.appzen.com/leadership (email: pending Apollo)
+- Kunal Verma, Co-founder & CTO · LinkedIn: https://www.linkedin.com/in/kunalv/ · source: https://www.appzen.com/leadership (email: kverma@appzen.com, Apollo 2026-11-29)
 - Anant Kale, Co-founder & CEO · LinkedIn: https://www.linkedin.com/in/anantkale/ · source: https://www.appzen.com/leadership (email: pending Apollo)
 - Notes: Leadership page lists no other engineering leaders. Offices in San Jose, London, Phoenix and Pune.
 
@@ -31,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 email found in Apollo; Gmail draft created

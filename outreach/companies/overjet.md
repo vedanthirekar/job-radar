@@ -6,7 +6,7 @@
 - Vedant's angle: Multi-agent ticket resolution project (LangGraph, FastAPI, PostgreSQL job queue, human approval for sensitive actions, LangSmith tracing, 60-case golden test set): the same human-in-the-loop, logged-reasoning pattern.
 
 ## People
-- Bjorn Freeman-Benson, PhD, CTO (announced Apr 18, 2023; not confirmed current in 2026) · LinkedIn: not found · source: https://www.overjet.com/blog/overjet-welcomes-bjorn-freeman-benson-as-chief-technology-officer (email: pending Apollo)
+- Bjorn Freeman-Benson, PhD, CTO (announced Apr 18, 2023; not confirmed current in 2026) · LinkedIn: not found · source: https://www.overjet.com/blog/overjet-welcomes-bjorn-freeman-benson-as-chief-technology-officer (email: not found yet, 2026-11-29)
 - Notes: Wardah Inam, PhD, is founder and CEO (quoted in the Jetfuel release). No engineering manager found publicly.
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: Apollo shows him at Polar Sky now, so he has likely left Overjet. Find the current CTO or engineering lead before emailing.

@@ -6,7 +6,7 @@
 - Vedant's angle: Multi-agent ticket resolution project where sensitive actions wait for human approval (LangGraph, FastAPI, PostgreSQL job queue, 60-case golden test set): controls built into the main path, not bolted on.
 
 ## People
-- Sam Aarons, Co-founder & CTO · LinkedIn: not found · source: https://ffnews.com/newsarticle/paytech/modern-treasury-announces-the-first-ai-platform-purpose-built-for-payments/ (May 2025 release; still listed as CTO there) (email: pending Apollo)
+- Sam Aarons, Co-founder & CTO · LinkedIn: not found · source: https://ffnews.com/newsarticle/paytech/modern-treasury-announces-the-first-ai-platform-purpose-built-for-payments/ (May 2025 release; still listed as CTO there) (email: sam@moderntreasury.com, Apollo 2026-11-29)
 - Matthew Higgins, Software Engineer · LinkedIn: not found · source: https://moderntreasury.com/journal/ai-as-infrastructure-an-engineering-journal-from-modern-treasury (author of "AI as Infrastructure", May 7, 2026) (email: pending Apollo)
 - Notes: CEO is now Matt Marcus (co-founder), per the Aug 5 and Oct 5, 2026 releases. Oct 5, 2026: applied to the OCC for a national trust bank charter (https://www.moderntreasury.com/newsroom/press-releases/modern-treasury-applies-to-establish-national-trust-bank).
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 email found in Apollo; Gmail draft created

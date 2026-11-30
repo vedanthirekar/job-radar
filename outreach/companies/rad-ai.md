@@ -6,7 +6,7 @@
 - Vedant's angle: Methix: RAG assistant over 100+ documents, where grounding answers in the right source was most of the work.
 
 ## People
-- Jean-Olivier Racine, CTO (joined Aug 2024; previously CTO of Outset Medical, senior roles at AWS) · LinkedIn: not found · source: https://research.contrary.com/company/rad-ai (email: pending Apollo)
+- Jean-Olivier Racine, CTO (joined Aug 2024; previously CTO of Outset Medical, senior roles at AWS) · LinkedIn: not found · source: https://research.contrary.com/company/rad-ai (email: not found yet, 2026-11-29)
 - Jeff Chang, MD, Co-founder & President (radiologist with ML research background) · LinkedIn: https://www.linkedin.com/in/jechang/ · source: https://radai.com/about (email: pending Apollo)
 - Notes: The radai.com leadership page does not list a CTO; Racine's title comes from Contrary and should be checked before sending. Leonard Law joined as Chief Product Officer on Jul 16, 2026 (https://www.radai.com/news/rad-ai-appoints-former-google-cloud-and-coinbase-executive-leonard-law-as-chief-product-officer). No individual engineer found publicly.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: no Apollo match for Jean-Olivier Racine.

@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990: filling gaps when the main data source is missing, using backup sources and an LLM-as-judge check. Secondary: RL agents for CAGE Challenge 4 (multi-agent cyber defense).
 
 ## People
-- Ami Daniel, CEO & Co-Founder · LinkedIn: not found · source: https://www.prnewswire.com/il/news-releases/windward-expands-into-maritime-visual-intelligence-with-acquisition-of-azimutai-302927533.html (email: pending Apollo)
+- Ami Daniel, CEO & Co-Founder · LinkedIn: not found · source: https://www.prnewswire.com/il/news-releases/windward-expands-into-maritime-visual-intelligence-with-acquisition-of-azimutai-302927533.html (email: not found yet, 2026-11-29)
 - Notes: No CTO or R&D head found publicly. Company is over 50 people, so the CEO is a fallback. Careers page lists a "Director R&D US" role in the Washington, DC area (page would not load).
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: Apollo match found (Co-Founder & CEO, Windward) but the reveal stuck on Verifying after the daily limit. Retry tomorrow.

@@ -6,7 +6,7 @@
 - Vedant's angle: Methix RAG assistant over 100+ documents with an Azure SQL search tool: answering from the right document, which is what Certa's Data Agent does with vendor policies.
 
 ## People
-- Vatsal Juneja, Chief Technology Officer · LinkedIn: https://www.linkedin.com/in/vatsalj · source: https://www.certa.ai/about and https://echai.ventures/founders/vatsal-juneja (email: pending Apollo)
+- Vatsal Juneja, Chief Technology Officer · LinkedIn: https://www.linkedin.com/in/vatsalj · source: https://www.certa.ai/about and https://echai.ventures/founders/vatsal-juneja (email: not found yet, 2026-11-29)
 - Rahul Sunil, AI Engineer (GenAI Product Lead), based in India · LinkedIn: not found · source: https://theorg.com/org/certa/org-chart/rahul-sunil (email: pending Apollo)
 - Notes: Jagmeet (Jag) Lamba is Founder and CEO (https://www.certa.ai/about). Company is over 200 people, so the CTO is the right first contact.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: no Apollo match for Vatsal Juneja at Certa.

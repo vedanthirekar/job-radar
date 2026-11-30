@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 LLM pipeline checked by an LLM-as-judge layer; plus the LangGraph multi-agent ticket system with human approval steps.
 
 ## People
-- Robert Coe, CTO & Co-Founder · LinkedIn: not found · source: https://www.acuitymd.com/about (email: pending Apollo)
+- Robert Coe, CTO & Co-Founder · LinkedIn: not found · source: https://www.acuitymd.com/about (email: not found yet, 2026-11-29)
 - Adam Berger, SVP of Engineering · LinkedIn: not found · source: https://www.acuitymd.com/about (email: pending Apollo)
 - Notes: Michael Monovoukas is CEO & Co-Founder (same source).
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: no Apollo match for Robert Coe at AcuityMD.

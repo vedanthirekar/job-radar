@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 LLM pipeline with an LLM-as-judge layer; plus healthcare ETL with Spark and Airflow on HL7 FHIR data.
 
 ## People
-- Michi Kono, Chief Technology Officer · LinkedIn: not found · source: https://theorg.com/org/garner-health/org-chart/michi-kono (email: pending Apollo)
+- Michi Kono, Chief Technology Officer · LinkedIn: not found · source: https://theorg.com/org/garner-health/org-chart/michi-kono (email: not found yet, 2026-11-29)
 - Notes: Phil Salinger, Chief Product & Data Officer, wrote the hook post (source: hook URL). Nick Reber is CEO & Co-Founder (https://hitconsultant.net/2026/05/29/garner-health-raises-100m-series-e/). No individual engineer found publicly.
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: no Apollo match for Michi Kono at Garner.

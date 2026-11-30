@@ -6,7 +6,7 @@
 - Vedant's angle: Methix: RAG assistant on Azure OpenAI where he cut costs about 20% by routing simple requests to a cheaper model; thinking in cost per good answer.
 
 ## People
-- Saahil Jain, CTO (named Mar 17, 2026; one of the first hires in 2020, previously Head of AI) · LinkedIn: not found · source: https://you.com/resources/welcoming-saahil-jain-as-next-cto (email: pending Apollo)
+- Saahil Jain, CTO (named Mar 17, 2026; one of the first hires in 2020, previously Head of AI) · LinkedIn: not found · source: https://you.com/resources/welcoming-saahil-jain-as-next-cto (email: saahil@you.com, Apollo 2026-11-29)
 - Saurabh Sharma, Chief Product Officer (author of the Highlights post) · LinkedIn: not found · source: https://you.com/resources/highlights-parameter-web-search-api (email: pending Apollo)
 - Notes: Co-founder Bryan McCann moved to an advisory role in March 2026. Richard Socher is CEO.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 email found in Apollo; Gmail draft created

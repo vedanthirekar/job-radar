@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990: raised coverage from 50% to 93.5% by adding backup data sources when the main one was incomplete, plus an LLM-as-judge check.
 
 ## People
-- Mani Ramezani, Chief Technology Officer · LinkedIn: not found · source: https://novacredit.com/about (email: pending Apollo)
+- Mani Ramezani, Chief Technology Officer · LinkedIn: not found · source: https://novacredit.com/about (email: not found yet, 2026-11-29)
 - Notes: Misha Esipov is Co-Founder & CEO (same source). Akaash Gupta (Head of Rental Housing Partnerships) is quoted in the hook. No engineer or EM found publicly.
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: no Apollo match for Mani Ramezani at Nova Credit.

@@ -6,7 +6,7 @@
 - Vedant's angle: Multi-agent ticket resolution project (LangGraph, FastAPI, PostgreSQL job queue) where sensitive actions wait for human approval, checked against a 60-case golden test set with LangSmith tracing: agents that act, with people kept in control.
 
 ## People
-- Sridhar Sudarsan, CTO · LinkedIn: not found · source: https://theorg.com/org/avathon (email: pending Apollo)
+- Sridhar Sudarsan, CTO · LinkedIn: not found · source: https://theorg.com/org/avathon (email: not found yet, 2026-11-29)
 - Alex Ardel, VP of Data Science · LinkedIn: not found · source: https://theorg.com/org/avathon (email: pending Apollo)
 - Notes: CEO is Pervinder Johar. Other recent news: AI Center of Excellence in Bangalore (Aug 27, 2026), Aramco Digital partnership (Sep 1, 2026), NCMS CTMA top award for Digital Maintenance Advisor (Nov 4, 2026).
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: no Apollo match for Sridhar Sudarsan at Avathon.

@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 funder-search web app (Flask, React): sign-up, login, role-based access, 180+ tests.
 
 ## People
-- Sohail Aslam, Co-founder & CTO (directs technology, product development and information security) · LinkedIn: not found · source: https://www.payactiv.com/team (email: pending Apollo)
+- Sohail Aslam, Co-founder & CTO (directs technology, product development and information security) · LinkedIn: not found · source: https://www.payactiv.com/team (email: not found yet, 2026-11-29)
 - Michael Gregorio, VP Mobile App · LinkedIn: not found · source: https://www.payactiv.com/team (email: pending Apollo)
 - Notes: Safwan Shah (Founder & CEO) is quoted in the Nov 19 release.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 enrichment: not looked up yet (daily Apollo reveal limit reached).

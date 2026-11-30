@@ -19,6 +19,8 @@ Everything about this lives in this folder, not in any chat. Any new chat can pi
 3. **Vedant:** reads each draft, sends it (or schedules it for 8 to 9 am in the recipient's time zone), sends the LinkedIn notes, and says "sent" so status becomes `sent`.
 4. **Replies:** the twice-daily inbox check flags replies. Update the company file's log and `targets.csv`.
 
+**Apollo limits (found 2026-11-29):** the Apollo plan is Free. The API enrichment endpoints (people match, bulk match, people search, agent tasks) are blocked, so emails are revealed in the Apollo web app (People search, "Access email") through Chrome. The Free plan allows 10 verified email reveals per day, so each batch of 25 takes about 3 days. Searching "Lastname Company" finds people more often than the full name.
+
 ## Writing rules
 
 - Open with one specific, real thing about the company or person (a launch, a post, a product decision). Nothing generic.

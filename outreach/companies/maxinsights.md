@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 LLM-as-judge layer: automated quality checks on a large pipeline so people only review what fails.
 
 ## People
-- Kun Wang, Co-founder & CTO (ex Google X, Waymo, co-founder of QCraft) · LinkedIn: https://www.linkedin.com/in/kun-wang-50234733/ · source: https://www.southparkcommons.com/companies/maxinsights/ and https://thenextweb.com/news/maxinsights-30m-seed-robot-training-data (email: pending Apollo)
+- Kun Wang, Co-founder & CTO (ex Google X, Waymo, co-founder of QCraft) · LinkedIn: https://www.linkedin.com/in/kun-wang-50234733/ · source: https://www.southparkcommons.com/companies/maxinsights/ and https://thenextweb.com/news/maxinsights-30m-seed-robot-training-data (email: kun@maxinsights.ai, Apollo 2026-11-29)
 - Yuguang (YG) Yuan, Founder & CEO · LinkedIn: https://www.linkedin.com/in/brianyuan/ · source: https://www.southparkcommons.com/companies/maxinsights/ (email: pending Apollo)
 - Notes: No individual engineer found publicly. Company says it is hiring for 14 roles (Simplify). maxinsights.ai itself could not be opened during research.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-29 researched
+- 2026-11-29 email found in Apollo; Gmail draft created
