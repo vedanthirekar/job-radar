@@ -8,17 +8,18 @@
 ## People
 - Adam McKenzie, Co-founder & CTO · LinkedIn: not found · source: https://www.ycombinator.com/companies/rescale and https://crunchbase.com/person/adam-mckenzie (email: adam@rescale.com, Apollo 2026-11-29)
 - Jacob Surber, Vice President of Product · LinkedIn: not found · source: https://www.webull.com/news/15900120335183872 (email: pending Apollo)
+- Nathan Langlois, Recruiting, Rescale · LinkedIn: https://www.linkedin.com/in/nathan-langlois-24898510b/ · source: Vedant, 2026-11-30 (email: not looked up)
 - Notes: Joris Poort is Founder and CEO. No individual engineer found publicly; the release mentions "Rescale AI developer engineers" supporting Kairos.
 
 ## Email draft
 To: Adam McKenzie
-Subject: Approving each agent action on Hermes 2
+Subject: AI Engineer reaching out about Rescale's agent workflows
 
 Hi Adam,
 
-One line in the November release stood out: on the Kairos Hermes 2 workflows, engineers approve each agent action. For reactor simulation that seems like the right default, and Agentic Projects with set tools and guardrails looks built around it.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Rescale's agentic simulation work. One detail in your November release stood out: on the Kairos Hermes 2 reactor workflows, engineers approve each agent action before it runs.
 
-I built a smaller version of that pattern in a multi-agent ticket resolution system with LangGraph and FastAPI. Sensitive actions wait for human approval, and a 60-case golden test set checks that agents pick the right tool before anything runs. I'd like to do that work where a wrong step costs a real simulation run.
+I've built a smaller version of that pattern: a multi-agent ticket resolution system in LangGraph and FastAPI where sensitive actions wait for human approval, and a 60-case golden test set checks that agents pick the right tool. I'd like to do that work where a wrong step costs a real simulation run.
 
 Would you be open to a 15-minute chat, or could you point me to whoever hires on the agents team?
 
@@ -29,7 +30,10 @@ Vedant Hirekar · vedanthirekar.com
 ## LinkedIn notes
 - Adam McKenzie (255 chars): Hi Adam, the Hermes 2 detail where engineers approve each agent action stood out in the November release. I built a LangGraph multi-agent system with human approval for sensitive steps and a golden test set. Would love 15 minutes on Rescale's agents work.
 - Jacob Surber (243 chars): Hi Jacob, your point that agents for aircraft and reactors must deliver reliable results stuck with me. I build LLM agents with human approval steps and eval sets. If I'd fit Rescale, would you point me to the right hiring manager or refer me?
+- Nathan Langlois (239 chars): Hi Nathan, I'm an AI Engineer at Project 990 and built a LangGraph multi-agent system where sensitive actions wait for human approval. Rescale's agentic simulation work is close to that, and I'd love to be considered for engineering roles.
 
 ## Log
 - 2026-11-29 researched
 - 2026-11-29 email found in Apollo; Gmail draft created
+- 2026-11-30 added 1 LinkedIn contact(s) from Vedant: Nathan Langlois
+- 2026-11-30 Vedant held this draft back (subject and opener too vague); rewrote both in the file and the Gmail draft. Not sent yet.

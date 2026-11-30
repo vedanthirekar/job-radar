@@ -153,7 +153,7 @@ Patronus AI,7,ashby:patronus,researched,,batch 2026-11-26; Rebecca Qian
 Self Financial,7,greenhouse:selffinancial,,,
 "Accompany Health, Inc.",8,greenhouse:accompanyhealth,,,
 AccuWeather,8,greenhouse:accuweather,,,
-Alloy,8,greenhouse:alloy,drafted,,batch 2026-11-29; Charles Hearn
+Alloy,8,greenhouse:alloy,sent,2026-11-30,batch 2026-11-29; Charles Hearn; email scheduled in Gmail
 "Assort Health, Inc.",8,ashby:assorthealth,researched,,
 Atlan,8,ashby:atlan,researched,,batch 2026-11-27; Varun Banka
 "Avathon, Inc.",8,greenhouse:avathon,researched,,batch 2026-11-29; Sridhar Sudarsan
@@ -224,7 +224,7 @@ Hover Inc.,9,greenhouse:hover,,,
 "Iovance Biotherapeutics, Inc.",9,greenhouse:iovancebiotherapeutics,,,
 "LogicMonitor, Inc.",9,greenhouse:logicmonitor,,,
 MasterClass,9,greenhouse:masterclass,,,
-Maxinsights Corporation,9,ashby:maxinsights,drafted,,batch 2026-11-29; Kun Wang
+Maxinsights Corporation,9,ashby:maxinsights,sent,2026-11-30,batch 2026-11-29; Kun Wang; email scheduled in Gmail
 Mercor,9,ashby:mercor,skipped,,Apollo match ambiguous (no domain)
 "MNTN, Inc.",9,greenhouse:mntn,,,
 Mosaic,9,ashby:mosaic,,,
@@ -253,7 +253,7 @@ AXS Group LLC,10,greenhouse:axs,,,
 ClickHouse,10,ashby:clickhouse,,,
 "Cowbell Cyber, Inc.",10,greenhouse:cowbellcyber,skipped,,no Apollo match in 1-500 employee range
 Hopper USA Inc,10,ashby:hopper,,,
-Inflection AI,10,greenhouse:inflectionai,drafted,,batch 2026-11-29; Sean White
+Inflection AI,10,greenhouse:inflectionai,sent,2026-11-30,batch 2026-11-29; Sean White; email scheduled in Gmail
 "Iru, Inc",10,lever:iru,,,
 LlamaIndex,10,ashby:llamaindex,researched,,batch 2026-11-26; Simon Suo
 "MCG Health, LLC.",10,greenhouse:mcghealth,,,
@@ -274,9 +274,9 @@ Stackline,10,greenhouse:stackline,researched,,batch 2026-11-29; Raj Ramasamy
 Sygna LLC,10,greenhouse:sygna,,,
 Upshop LLC,10,greenhouse:upshop,,,
 Weee! Inc.,10,greenhouse:weee,,,
-"Xage Security, Inc.",10,lever:xage-security,drafted,,batch 2026-11-29; Susanto Irwan
+"Xage Security, Inc.",10,lever:xage-security,sent,2026-11-30,batch 2026-11-29; Susanto Irwan; email scheduled in Gmail
 Aperia Solutions Inc.,11,greenhouse:aperiasolutions,,,
-"AppZen, Inc.",11,lever:appzen,drafted,,batch 2026-11-29; Kunal Verma
+"AppZen, Inc.",11,lever:appzen,sent,2026-11-30,batch 2026-11-29; Kunal Verma; email scheduled in Gmail
 "Balbix, Inc.",11,lever:balbix,skipped,,"acquired by SAFE (Nov 2025), no independent hook"
 "Cint USA, Inc.",11,ashby:cint,,,
 ClickUp,11,ashby:clickup,,,
@@ -297,7 +297,7 @@ Omada Health,11,greenhouse:omadahealth,,,
 Palmetto,11,greenhouse:palmetto,,,
 "Quantbot Technologies, LP",11,greenhouse:quantbot-technologies,,,
 "Seven AI, Inc.",11,ashby:sevenai,researched,,
-Sift,11,ashby:sift,drafted,,batch 2026-11-29; Jason Fama
+Sift,11,ashby:sift,sent,2026-11-30,batch 2026-11-29; Jason Fama; email scheduled in Gmail
 SoFi,11,greenhouse:sofi,,,
 Tavus Inc.,11,ashby:tavus,researched,,batch 2026-11-27; Hassaan Raza
 The Predictive Index LLC,11,greenhouse:predictiveindex,,,
@@ -384,10 +384,10 @@ Apollo.io,15,greenhouse:apolloio,,,
 "Bandwidth, Inc.",15,greenhouse:bandwidth,,,
 Character AI,15,ashby:character,,,
 Current,15,greenhouse:current,,,
-Federato,15,greenhouse:federato,drafted,,batch 2026-11-29; William Steenbergen
+Federato,15,greenhouse:federato,sent,2026-11-30,batch 2026-11-29; William Steenbergen; email scheduled in Gmail
 "Integrity, Inc.",15,greenhouse:integrity,,,
 Lessen LLC,15,lever:lessen,,,
-Modern Treasury,15,ashby:moderntreasury,drafted,,batch 2026-11-29; Sam Aarons
+Modern Treasury,15,ashby:moderntreasury,sent,2026-11-30,batch 2026-11-29; Sam Aarons; email scheduled in Gmail
 Netcracker,15,greenhouse:netcracker,,,
 Nextiva,15,greenhouse:nextiva,,,
 Path Robotics Inc.,15,greenhouse:pathrobotics,,,

@@ -34,3 +34,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-29 researched
 - 2026-11-29 email found in Apollo; Gmail draft created
+- 2026-11-30 email scheduled in Gmail by Vedant (counts as sent; follow-up due 5 business days after it goes out)

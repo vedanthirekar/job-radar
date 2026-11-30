@@ -7,6 +7,7 @@
 
 ## People
 - Jason Fama, SVP, Engineering · LinkedIn: not found · source: https://sift.com/about (email: jfama@siftscience.com, Apollo 2026-11-29)
+- Sim W., Head of Deployment, Sift · LinkedIn: https://www.linkedin.com/in/xingshiwang/ · source: Vedant, 2026-11-30 (email: not looked up)
 - Notes: No CTO listed; Kevin Lee is Field CTO (customer-facing). Raj Jain, Chief Product Officer, is quoted in the launch. Marc Friend is CEO.
 
 ## Email draft
@@ -27,7 +28,10 @@ Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
 - Jason Fama (274 chars): Hi Jason, Raj's "first responder, not a police report" line from the attack defense launch was great. I trained RL agents for CAGE Challenge 4, a cyber defense simulation, and work as an AI Engineer at Project 990. Could you point me to who hires for the attack agents team?
+- Sim W. (241 chars): Hi Sim, Sift's attack agents launch caught my eye. I'm an AI Engineer at Project 990 and trained RL agents for CAGE Challenge 4, a cyber defense simulation, at IU. Would you be open to referring me or pointing me to the right hiring manager?
 
 ## Log
 - 2026-11-29 researched
 - 2026-11-29 email found in Apollo; Gmail draft created. Note: email is on the siftscience.com domain.
+- 2026-11-30 added 1 LinkedIn contact(s) from Vedant: Sim W.
+- 2026-11-30 email scheduled in Gmail by Vedant (counts as sent; follow-up due 5 business days after it goes out)

@@ -8,6 +8,8 @@
 ## People
 - Kunal Verma, Co-founder & CTO · LinkedIn: https://www.linkedin.com/in/kunalv/ · source: https://www.appzen.com/leadership (email: kverma@appzen.com, Apollo 2026-11-29)
 - Anant Kale, Co-founder & CEO · LinkedIn: https://www.linkedin.com/in/anantkale/ · source: https://www.appzen.com/leadership (email: pending Apollo)
+- Debashish Panigrahi, VP of AI / Machine Learning, AppZen · LinkedIn: https://www.linkedin.com/in/debashish-panigrahi-70b2194/ · source: Vedant, 2026-11-30 (email: not looked up)
+- Vivi Nguyen, Recruiting, AppZen · LinkedIn: https://www.linkedin.com/in/vivilenguyen/ · source: Vedant, 2026-11-30 (email: not looked up)
 - Notes: Leadership page lists no other engineering leaders. Offices in San Jose, London, Phoenix and Pune.
 
 ## Email draft
@@ -28,7 +30,11 @@ Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
 - Kunal Verma (247 chars): Hi Kunal, ZenLM Plus beating frontier models on 5 of 6 audit tests at about half the cost was great to read. I cut LLM costs about 20% at Methix by routing simple requests to a cheaper model, and would love to learn how AppZen hires for this work.
+- Debashish Panigrahi (275 chars): Hi Debashish, ZenLM Plus beating frontier models on finance tasks at about half the cost was a great read. I'm an AI Engineer at Project 990 and cut LLM costs about 20% at Methix with model routing. Would you be open to a quick chat or pointing me to who hires for your team?
+- Vivi Nguyen (212 chars): Hi Vivi, I'm an AI Engineer at Project 990 running LLM pipelines with an LLM-as-judge check, and I've built model routing on Azure OpenAI. I'd love to be considered for AI or software engineering roles at AppZen.
 
 ## Log
 - 2026-11-29 researched
 - 2026-11-29 email found in Apollo; Gmail draft created
+- 2026-11-30 added 2 LinkedIn contact(s) from Vedant: Debashish Panigrahi, Vivi Nguyen
+- 2026-11-30 email scheduled in Gmail by Vedant (counts as sent; follow-up due 5 business days after it goes out)

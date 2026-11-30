@@ -8,6 +8,8 @@
 ## People
 - Sean White, CEO · LinkedIn: not found · source: https://inflection.ai/blog/inflection-ai-is-shaping-the-future-of-personal-intelligence (email: sean@inflection.ai, Apollo 2026-11-29)
 - Vibhu Mittal, CTO (per The Org, profile marked unverified; not confirmed current) · LinkedIn: not found · source: https://theorg.com/org/inflection-ai/org-chart/vibhu-mittal (email: pending Apollo)
+- Shea Helms, Senior Product & AI Engineering Recruiter, Inflection AI · LinkedIn: https://www.linkedin.com/in/sheahelms/ · source: Vedant, 2026-11-30 (email: not looked up)
+- Vikram Dhani, Head of Talent, Inflection AI · LinkedIn: https://www.linkedin.com/in/vikramdhani/ · source: Vedant, 2026-11-30 (email: not looked up)
 - Notes: Under 50 people, so the email goes to the CEO. Reid Hoffman is co-founder.
 
 ## Email draft
@@ -29,7 +31,11 @@ Vedant Hirekar · vedanthirekar.com
 ## LinkedIn notes
 - Sean White (229 chars): Hi Sean, Pi Journeys and the "memory prosthetic" idea stuck with me. I run open-source models like Mistral and Gemma for 175,000+ nonprofits as an AI Engineer at Project 990 and would like to learn how Inflection hires engineers.
 - Vibhu Mittal (239 chars): Hi Vibhu, I liked how Pi routes across fine-tuned and open-source models. I'm an AI Engineer at Project 990 running Mistral and Gemma on a GPU cluster. Would you be open to referring me, or pointing me to who hires engineers at Inflection?
+- Shea Helms (205 chars): Hi Shea, I'm an AI Engineer at Project 990, where I run open-source models like Mistral and Gemma on a GPU cluster for 175,000+ nonprofits. I'd love to be considered for engineering roles at Inflection AI.
+- Vikram Dhani (250 chars): Hi Vikram, Pi routing across fine-tuned and open-source models is close to my work. I'm an AI Engineer at Project 990 running open-source LLMs on a GPU cluster with an LLM-as-judge check. I'd love to be considered for engineering roles at Inflection.
 
 ## Log
 - 2026-11-29 researched
 - 2026-11-29 email found in Apollo; Gmail draft created
+- 2026-11-30 added 2 LinkedIn contact(s) from Vedant: Shea Helms, Vikram Dhani
+- 2026-11-30 email scheduled in Gmail by Vedant (counts as sent; follow-up due 5 business days after it goes out)
