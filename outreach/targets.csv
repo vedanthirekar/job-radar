@@ -45,7 +45,7 @@ Revi,1,lever:revi,,,
 Riskified,1,greenhouse:riskified,,,
 Socket,1,greenhouse:socket,researched,,batch 2026-11-27; Feross Aboukhadijeh
 Tines,1,greenhouse:tines,skipped,,no Apollo match under 500 employees
-Titan,1,ashby:titan,,,
+Titan,1,ashby:titan,skipped,,2026-11-30 no Apollo match under 500 employees
 Treasury Prime,1,greenhouse:treasuryprime,skipped,,"newest hook May 20 2026, outside 6-month window"
 Tutor Intelligence,1,ashby:tutor-intelligence,skipped,,no Apollo match in 1-500 employee range
 Unit,1,ashby:unit,researched,,batch 2026-11-28; Doron Somech
@@ -61,7 +61,7 @@ Campfire,2,ashby:campfire,researched,,batch 2026-11-28; John Glasgow
 ChowNow,2,lever:chownow,,,
 Cortex,2,greenhouse:cortex,researched,,batch 2026-11-27; Ganesh Datta
 Forter,2,greenhouse:forter,,,
-Found,2,greenhouse:found,,,
+Found,2,greenhouse:found,skipped,,2026-11-30 no Apollo match under 500 employees
 Foundry,2,greenhouse:foundry,,,
 Honeycomb,2,greenhouse:honeycomb,researched,,batch 2026-11-27; Charity Majors
 Hyperproof,2,greenhouse:hyperproof,researched,,batch 2026-11-28; Dave Brennen
@@ -95,12 +95,12 @@ Ethos,3,greenhouse:ethos,,,
 Gorgias,3,ashby:gorgias,,,
 Health Gorilla,3,ashby:healthgorilla,researched,,batch 2026-11-26; Ryan Smith
 Hightouch,3,ashby:hightouch,skipped,,no Apollo match under 500 employees
-Ladder,3,ashby:ladder,,,
+Ladder,3,ashby:ladder,skipped,,2026-11-30 no Apollo match under 500 employees
 LaunchDarkly,3,greenhouse:launchdarkly,,,
 Locus Robotics,3,greenhouse:locusrobotics,,,
 Mercury,3,greenhouse:mercury,,,
 MotherDuck,3,ashby:motherduck,researched,,batch 2026-11-26; Jordan Tigani
-Owner com,3,ashby:owner,,,
+Owner com,3,ashby:owner,skipped,,"2026-11-30 ~1,067 employees (Revelio Labs, Jun 2026), over 500"
 PagerDuty,3,greenhouse:pagerduty,,,
 Paraform,3,ashby:paraform,researched,,batch 2026-11-26; Jeffrey Li
 Redis,3,ashby:redis,,,
@@ -109,12 +109,12 @@ Tia,3,greenhouse:tia,skipped,,"healthcare provider, not a software company"
 WorkOS,3,ashby:workos,researched,,batch 2026-11-27; Michael Grinich
 Anterior,4,ashby:anterior,researched,,batch 2026-11-26; Abdel Mahmoud
 Astronomer,4,ashby:astronomer,skipped,,no Apollo match under 500 employees
-At Bay,4,greenhouse:atbay,,,
+At Bay,4,greenhouse:atbay,researched,,2026-11-30 batch; companies/at-bay.md
 Descope,4,greenhouse:descope,researched,,batch 2026-11-27; Slavik Markovich
 Etched,4,ashby:etched,skipped,,no Apollo match under 500 employees
 FullStory,4,ashby:fullstory,researched,,batch 2026-11-28; Claire Fang
 Garner Health,4,greenhouse:garnerhealth,researched,,batch 2026-11-29; Michi Kono
-Generate Biomedicines,4,greenhouse:generatebiomedicines,,,
+Generate Biomedicines,4,greenhouse:generatebiomedicines,skipped,,2026-11-30 no Apollo match under 500 employees
 Hyperscience,4,ashby:hyperscience,researched,,batch 2026-11-28; Brian Weiss
 JFrog,4,greenhouse:jfrog,,,
 Lyra Health,4,lever:lyrahealth,,,
@@ -126,11 +126,11 @@ Zip,4,ashby:zip,skipped,,no Apollo match under 500 employees
 Color Health,5,ashby:color-health,,,
 FourKites,5,greenhouse:fourkites,,,
 Gainsight,5,ashby:gainsight,,,
-Insitro,5,ashby:insitro,,,
+Insitro,5,ashby:insitro,researched,,2026-11-30 batch; companies/insitro.md
 Layer Health,5,greenhouse:layerhealth,skipped,,no hook in last 6 months (latest Dec 2025)
 Nebius,5,greenhouse:nebius,,,
 Qumulo,5,ashby:qumulo,skipped,,no Apollo match in 1-500 employee range
-Rula Health,5,ashby:rula,,,
+Rula Health,5,ashby:rula,skipped,,2026-11-30 no Apollo match under 500 employees
 Sendbird,5,greenhouse:sendbird,researched,,batch 2026-11-28; Harry Kim
 Unqork,5,greenhouse:unqork,researched,,batch 2026-11-29; Dave Ferrucci
 Abnormal Security,6,greenhouse:abnormalsecurity,,,
@@ -143,11 +143,11 @@ Render,6,ashby:render,researched,,batch 2026-11-27; Anurag Goel
 StockX,6,greenhouse:stockx,,,
 "AcuityMD, Inc.",7,greenhouse:acuitymd,researched,,batch 2026-11-29; Robert Coe
 Aurora Solar,7,ashby:aurorasolar,,,
-Cockroach Labs,7,greenhouse:cockroachlabs,,,
+Cockroach Labs,7,greenhouse:cockroachlabs,skipped,,2026-11-30 no Apollo match under 500 employees
 Cognition,7,ashby:cognition,skipped,,"Apollo match ambiguous, cognition.ai not matched (likely over 500)"
 FloQast,7,lever:floqast,,,
 Freenome,7,greenhouse:freenome,,,
-Kong,7,ashby:kong,,,
+Kong,7,ashby:kong,skipped,,2026-11-30 no Apollo match under 500 employees
 "Oldcastle Buildingenvelope, Inc.",7,greenhouse:oldcastlebuildingenvelope,,,
 Patronus AI,7,ashby:patronus,researched,,batch 2026-11-26; Rebecca Qian
 Self Financial,7,greenhouse:selffinancial,,,
@@ -164,12 +164,12 @@ Capstone Investment Advisors LLC,8,greenhouse:capstoneinvestmentadvisors,,,
 Certa,8,ashby:certa,researched,,batch 2026-11-29; Vatsal Juneja
 "Clarkson Eyecare, LLC",8,greenhouse:clarksoneyecare,,,
 Coder,8,ashby:coder,skipped,,no Apollo match under 500 employees
-"Diligent Robotics, Inc.",8,greenhouse:diligentrobotics,,,
+"Diligent Robotics, Inc.",8,greenhouse:diligentrobotics,researched,,2026-11-30 batch; companies/diligent-robotics.md
 Domino Data Lab,8,greenhouse:dominodatalab,researched,,batch 2026-11-27; Nick Elprin
 Dremio,8,greenhouse:dremio,skipped,,acquired by SAP (closed 2026-07-06)
 "DV01, Inc",8,greenhouse:dv01,researched,,batch 2026-11-29; Kevin Hsu
 Empower Pharmacy,8,greenhouse:empowerpharmacy,,,
-"Etched.ai, Inc.",8,greenhouse:etchedai,,,
+"Etched.ai, Inc.",8,greenhouse:etchedai,skipped,,2026-11-30 no Apollo match under 500 employees
 Finfare Financial Inc.,8,greenhouse:finfare-financial,,,
 "Fuseglobal Partners, Inc.",8,greenhouse:fuseglobalpartners,,,
 Gopuff,8,lever:gopuff,,,
@@ -177,10 +177,10 @@ Grow Therapy,8,ashby:grow-therapy,,,
 Hoyoverse,8,greenhouse:hoyoverse,,,
 "Inferact, Inc.",8,ashby:inferact,researched,,batch 2026-11-27; Woosuk Kwon
 Intercom,8,greenhouse:intercom,,,
-"iSpot.tv, Inc.",8,greenhouse:ispottv,,,
+"iSpot.tv, Inc.",8,greenhouse:ispottv,researched,,2026-11-30 batch; companies/ispot-tv.md
 Kayak,8,ashby:kayak,,,
 May Mobility,8,greenhouse:maymobility,,,
-"Mysten Labs, Inc.",8,ashby:mystenlabs,,,
+"Mysten Labs, Inc.",8,ashby:mystenlabs,researched,,2026-11-30 batch; companies/mysten-labs.md
 Nasuni Corporation,8,greenhouse:nasuni,,,
 New Relic,8,greenhouse:newrelic,,,
 Nexla Inc.,8,greenhouse:nexla,researched,,
@@ -198,7 +198,7 @@ Rillet,8,ashby:rillet,researched,,batch 2026-11-26; Stelios Modes
 "Rocket Lawyer, Inc.",8,greenhouse:rocketlawyer,,,
 Tanium Inc.,8,greenhouse:tanium,,,
 "Trepp, Inc.",8,greenhouse:trepp,skipped,,no real hook from last 6 months; now Fitch subsidiary
-TRM Labs Inc.,8,ashby:trm-labs,,,
+TRM Labs Inc.,8,ashby:trm-labs,researched,,2026-11-30 batch; companies/trm-labs.md
 Wise US Inc.,8,greenhouse:wise,,,
 "Xsolla (USA), Inc.",8,lever:xsolla,,,
 Yes Energy LLC,8,greenhouse:yesenergy,skipped,,no real hook from last 6 months
@@ -210,7 +210,7 @@ Brigit,9,ashby:brigit,,,
 Capsule Corporation,9,ashby:capsule,,,
 Doppel Inc.,9,greenhouse:doppel,researched,,batch 2026-11-28; Rahul Madduluri
 Doran Jones Inc.,9,lever:doranjones,,,
-"Eigen Labs, Inc.",9,ashby:eigen-labs,,,
+"Eigen Labs, Inc.",9,ashby:eigen-labs,skipped,,2026-11-30 no confirmable hook since Jun 2026 (blog unreachable)
 "Entrata, Inc.",9,lever:entrata,,,
 Extend,9,greenhouse:extend,skipped,,no Apollo match in 1-500 employee range
 Fig Llc,9,ashby:fig,,,
@@ -220,7 +220,7 @@ Flock Freight,9,ashby:flock,,,
 "Formlabs, Inc.",9,greenhouse:formlabs,,,
 Foundation,9,ashby:foundation,,,
 HighRadius Corporation,9,greenhouse:highradius,,,
-Hover Inc.,9,greenhouse:hover,,,
+Hover Inc.,9,greenhouse:hover,skipped,,2026-11-30 no news since Apr 2025 and no CTO found
 "Iovance Biotherapeutics, Inc.",9,greenhouse:iovancebiotherapeutics,,,
 "LogicMonitor, Inc.",9,greenhouse:logicmonitor,,,
 MasterClass,9,greenhouse:masterclass,,,
@@ -239,22 +239,22 @@ Roadie,9,greenhouse:roadie,,,
 Sahaj Software Inc,9,greenhouse:sahajsoftware,,,
 SeekOut,9,greenhouse:seekout,researched,,batch 2026-11-28; Aravind Bala
 SmartAsset,9,greenhouse:smartasset,,,
-Span,9,ashby:span,,,
+Span,9,ashby:span,skipped,,"2026-11-30 Apollo match is SPAN (span.io), smart electrical panel hardware, not software"
 Speak,9,ashby:speak,skipped,,no Apollo match under 500 employees
 Speakeasy,9,ashby:speakeasy,researched,,batch 2026-11-27; Sagar Batchu
 StackAdapt US Inc.,9,greenhouse:stackadapt,,,
 Suno,9,ashby:suno,skipped,,no Apollo match in 1-500 employee range
-"Topaz Labs, Inc.",9,lever:topazlabs,,,
+"Topaz Labs, Inc.",9,lever:topazlabs,skipped,,"2026-11-30 acquired by Adobe (closed Sep 23, 2026)"
 Airbyte,10,ashby:airbyte,researched,,batch 2026-11-26; Michel Tricot
 "Allegiant Air, LLC",10,lever:allegiantair,,,
 AXS Group LLC,10,greenhouse:axs,,,
-"Bolster, Inc.",10,lever:bolster,,,
+"Bolster, Inc.",10,lever:bolster,skipped,,2026-11-30 no Apollo match under 500 employees
 "Bungie, Inc.",10,greenhouse:bungie,,,
-ClickHouse,10,ashby:clickhouse,,,
+ClickHouse,10,ashby:clickhouse,skipped,,2026-11-30 no Apollo match under 500 employees
 "Cowbell Cyber, Inc.",10,greenhouse:cowbellcyber,skipped,,no Apollo match in 1-500 employee range
 Hopper USA Inc,10,ashby:hopper,,,
 Inflection AI,10,greenhouse:inflectionai,sent,2026-11-30,batch 2026-11-29; Sean White; email scheduled in Gmail
-"Iru, Inc",10,lever:iru,,,
+"Iru, Inc",10,lever:iru,researched,,2026-11-30 batch; companies/iru.md
 LlamaIndex,10,ashby:llamaindex,researched,,batch 2026-11-26; Simon Suo
 "MCG Health, LLC.",10,greenhouse:mcghealth,,,
 "MobilityWare, Inc.",10,greenhouse:mobilityware,,,
@@ -268,7 +268,7 @@ Payactiv,10,lever:payactiv,researched,,batch 2026-11-29; Sohail Aslam
 "Quanata, LLC",10,greenhouse:quanata,,,
 Quince,10,greenhouse:quince,,,
 Semgrep,10,ashby:semgrep,researched,,batch 2026-11-28; Cathy Polinsky
-Sentry,10,ashby:sentry,,,
+Sentry,10,ashby:sentry,researched,,2026-11-30 batch; companies/sentry.md
 Slate,10,lever:slate,,,
 Stackline,10,greenhouse:stackline,researched,,batch 2026-11-29; Raj Ramasamy
 Sygna LLC,10,greenhouse:sygna,,,
@@ -284,7 +284,7 @@ ClickUp,11,ashby:clickup,,,
 "Demandbase, Inc.",11,ashby:demandbase,,,
 DevRev Inc.,11,greenhouse:devrev,skipped,,no Apollo match in 1-500 employee range
 Doss Inc.,11,ashby:doss,skipped,,no Apollo match in 1-500 employee range
-"Dyna Robotics, Inc.",11,ashby:dyna-robotics,,,
+"Dyna Robotics, Inc.",11,ashby:dyna-robotics,researched,,2026-11-30 batch; companies/dyna-robotics.md
 Future Secure AI USA Inc.,11,greenhouse:futuresecureai,,,
 "Galatea Associates, LLC",11,lever:galatea-associates,,,
 Hooglee Corp.,11,ashby:hooglee,,,
@@ -303,24 +303,24 @@ Tavus Inc.,11,ashby:tavus,researched,,batch 2026-11-27; Hassaan Raza
 The Predictive Index LLC,11,greenhouse:predictiveindex,,,
 Traba Inc.,11,ashby:traba,skipped,,no Apollo match in 1-500 employee range
 viagogo Inc.,11,greenhouse:viagogo,,,
-Waabi,11,lever:waabi,,,
+Waabi,11,lever:waabi,researched,,2026-11-30 batch; companies/waabi.md
 Watershed,11,greenhouse:watershed,skipped,,no Apollo match in 1-500 employee range
 Wealthfront,11,lever:wealthfront,,,
 "Wisdom AI, Inc.",11,ashby:wisdom-ai,researched,,
 "Yieldmo, Inc.",11,greenhouse:yieldmo,,,
 "Zimperium, Inc.",11,lever:zimperium,,,
 "66Degrees, Llc",12,greenhouse:66degrees,,,
-"Artera, Inc.",12,lever:artera,,,
+"Artera, Inc.",12,lever:artera,researched,,2026-11-30 batch; companies/artera.md
 Blend,12,greenhouse:blend,,,
 "Ceribell, Inc.",12,greenhouse:ceribell,,,
-Claritas Rx Inc.,12,greenhouse:claritasrx,,,
+Claritas Rx Inc.,12,greenhouse:claritasrx,researched,,2026-11-30 batch; companies/claritas-rx.md
 ConcertAI,12,greenhouse:concertai,skipped,,no Apollo match in 1-500 employee range
 Drata,12,ashby:drata,,,
 Earnest LLC,12,greenhouse:earnest,,,
 Eudia,12,greenhouse:eudia,researched,,batch 2026-11-27; Ashish Agrawal
 FalconX,12,greenhouse:falconx,,,
 "Fashion Nova, LLC",12,greenhouse:fashionnova,,,
-"Forward Networks, Inc.",12,greenhouse:forwardnetworks,,,
+"Forward Networks, Inc.",12,greenhouse:forwardnetworks,skipped,,2026-11-30 no Apollo match under 500 employees
 "Groupon, Inc.",12,greenhouse:groupon,,,
 "Hot Topic, Inc.",12,lever:hottopic,,,
 "Jam City, Inc.",12,lever:jamcity,,,
@@ -329,16 +329,16 @@ FalconX,12,greenhouse:falconx,,,
 Lightmatter,12,greenhouse:lightmatter,,,
 "Memx, Llc",12,greenhouse:memx,,,
 Modal,12,ashby:modal,researched,,batch 2026-11-27; Akshat Bubna
-Runway,12,ashby:runway,,,
+Runway,12,ashby:runway,skipped,,2026-11-30 no Apollo match under 500 employees
 "Spreetail, LLC",12,lever:spreetail,,,
 Starburst,12,greenhouse:starburst,skipped,,no Apollo match in 1-500 employee range
 Vonage America Llc,12,greenhouse:vonage,,,
 AMI US Holdings Inc.,13,ashby:ami,,,
 Boku Inc.,13,greenhouse:boku,,,
 Bright It Inc,13,greenhouse:brightit,,,
-"Corelight, Inc.",13,greenhouse:corelight,,,
-Dandy,13,ashby:dandy,,,
-Headway,13,ashby:headway,,,
+"Corelight, Inc.",13,greenhouse:corelight,researched,,2026-11-30 batch; companies/corelight.md
+Dandy,13,ashby:dandy,skipped,,2026-11-30 no Apollo match under 500 employees
+Headway,13,ashby:headway,skipped,,2026-11-30 no Apollo match under 500 employees
 Housecall Pro,13,greenhouse:housecall,,,
 Kestra,13,ashby:kestra,researched,,batch 2026-11-26; Ludovic Dehon
 Lattice,13,greenhouse:lattice,,,
@@ -349,11 +349,11 @@ MCA Connect LLC,13,lever:mcaconnect,,,
 Mixpanel,13,greenhouse:mixpanel,skipped,,Apollo match ambiguous (no domain)
 Outreach,13,lever:outreach,,,
 "Overjet, Inc.",13,ashby:overjet,researched,,batch 2026-11-29; Bjorn Freeman-Benson
-PathAI,13,greenhouse:pathai,,,
+PathAI,13,greenhouse:pathai,skipped,,2026-11-30 no Apollo match under 500 employees
 Polymarket,13,ashby:polymarket,,,
 Profound,13,greenhouse:profound,researched,,batch 2026-11-27; Dylan Babbs
 "Rad Ai, Inc.",13,ashby:radai,researched,,batch 2026-11-29; Jean-Olivier Racine
-"Spotter, Inc.",13,greenhouse:spotter,,,
+"Spotter, Inc.",13,greenhouse:spotter,skipped,,"2026-11-30 no recent hook; now a creator media business, AI Studio closed Oct 2025"
 SurveyMonkey Inc.,13,greenhouse:surveymonkey,,,
 "TabaPay, Inc.",13,greenhouse:tabapay,,,
 "Veracyte, Inc.",13,greenhouse:veracyte,,,
@@ -382,7 +382,7 @@ Writer,14,ashby:writer,skipped,,no Apollo match in 1-500 employee range
 Apollo.io,15,greenhouse:apolloio,,,
 "Augment Computing, Inc.",15,greenhouse:augmentcomputing,skipped,,Apollo lists as Augment Code by Harness (acquired)
 "Bandwidth, Inc.",15,greenhouse:bandwidth,,,
-Character AI,15,ashby:character,,,
+Character AI,15,ashby:character,skipped,,"2026-11-30 no technical leader to contact: CEO left for Disney (Sep 2026), no named CTO"
 Current,15,greenhouse:current,,,
 Federato,15,greenhouse:federato,sent,2026-11-30,batch 2026-11-29; William Steenbergen; email scheduled in Gmail
 "Integrity, Inc.",15,greenhouse:integrity,,,
@@ -399,21 +399,21 @@ Spire Inc.,15,greenhouse:spire,,,
 Twist Bioscience Corporation,15,greenhouse:twistbioscience,,,
 Verra Mobility,15,greenhouse:verramobility,,,
 "ActiveCampaign, LLC",16,lever:activecampaign,,,
-Ambience Healthcare,16,ashby:ambiencehealthcare,,,
-CaseGuard Inc.,16,greenhouse:caseguard,,,
+Ambience Healthcare,16,ashby:ambiencehealthcare,researched,,2026-11-30 batch; companies/ambience-healthcare.md
+CaseGuard Inc.,16,greenhouse:caseguard,researched,,2026-11-30 batch; companies/caseguard.md
 "DigiCert, Inc.",16,greenhouse:digicert,,,
-"Meter, Inc.",16,ashby:meter,,,
-SingleStore,16,greenhouse:singlestore,,,
+"Meter, Inc.",16,ashby:meter,researched,,2026-11-30 batch; companies/meter.md
+SingleStore,16,greenhouse:singlestore,skipped,,2026-11-30 no Apollo match under 500 employees
 Syndigo LLC,16,greenhouse:syndigo,,,
-Tessera Labs Corporation,16,ashby:tessera-labs,,,
+Tessera Labs Corporation,16,ashby:tessera-labs,researched,,2026-11-30 batch; companies/tessera-labs.md
 "VideoAmp, Inc.",16,greenhouse:videoamp,,,
-"Abacus Insights, Inc.",17,greenhouse:abacusinsights,,,
+"Abacus Insights, Inc.",17,greenhouse:abacusinsights,skipped,,2026-11-30 no Apollo match under 500 employees
 AlphaSense Inc.,17,greenhouse:alphasense,,,
 "BloomReach, Inc.",17,greenhouse:bloomreach,,,
-Cognitiv Corp,17,greenhouse:cognitiv,,,
-EvolutionIQ LLC,17,greenhouse:evolutioniq,,,
+Cognitiv Corp,17,greenhouse:cognitiv,skipped,,2026-11-30 no Apollo match under 500 employees
+EvolutionIQ LLC,17,greenhouse:evolutioniq,skipped,,2026-11-30 acquired by CCC Intelligent Solutions (Jan 2025)
 Fastly,17,greenhouse:fastly,,,
-"Field AI, Inc.",17,lever:field-ai,,,
+"Field AI, Inc.",17,lever:field-ai,skipped,,2026-11-30 no Apollo match under 500 employees
 "Impact Tech, Inc.",17,greenhouse:impacttech,,,
 Ping Identity Corporation,17,greenhouse:pingidentity,,,
 "Scopely, Inc.",17,greenhouse:scopely,,,
@@ -428,35 +428,35 @@ Eclinical Solutions Llc,18,greenhouse:eclinicalsolutions,,,
 Figure AI,18,greenhouse:figureai,,,
 "GuidePoint Security, LLC",18,greenhouse:guidepointsecurity,,,
 "MedeAnalytics, Inc.",18,greenhouse:medeanalytics,,,
-Persona,18,ashby:persona,,,
-"RadixArk, Inc.",18,ashby:radixark,,,
+Persona,18,ashby:persona,skipped,,2026-11-30 no Apollo match under 500 employees
+"RadixArk, Inc.",18,ashby:radixark,researched,,2026-11-30 batch; companies/radixark.md
 Skydio,18,ashby:skydio,,,
 Tekion Corp,18,ashby:tekion,,,
-"Verana Health, Inc.",18,greenhouse:veranahealth,,,
-"webAI, Inc",18,ashby:webai,,,
+"Verana Health, Inc.",18,greenhouse:veranahealth,researched,,2026-11-30 batch; companies/verana-health.md
+"webAI, Inc",18,ashby:webai,researched,,2026-11-30 batch; companies/webai.md
 "BitGo, Inc.",19,greenhouse:bitgo,,,
 Caliber Holdings LLC,19,greenhouse:caliber,,,
 Celonis,19,greenhouse:celonis,,,
-Cresta,19,greenhouse:cresta,,,
+Cresta,19,greenhouse:cresta,skipped,,2026-11-30 no Apollo match under 500 employees
 Dave,19,ashby:dave,,,
-"Ellipsis Health, Inc.",19,ashby:ellipsis-health,,,
+"Ellipsis Health, Inc.",19,ashby:ellipsis-health,researched,,2026-11-30 batch; companies/ellipsis-health.md
 Farm Credit Bank of Texas,19,greenhouse:farmcreditbankoftexas,,,
 Galaxy Digital Services Llc,19,greenhouse:galaxydigitalservices,,,
 "Houzz, Inc.",19,lever:houzz,,,
-"LeanTaaS, Inc.",19,lever:leantaas,,,
-"Retell AI, Inc.",19,ashby:retell-ai,,,
+"LeanTaaS, Inc.",19,lever:leantaas,researched,,2026-11-30 batch; companies/leantaas.md
+"Retell AI, Inc.",19,ashby:retell-ai,skipped,,2026-11-30 no Apollo match under 500 employees
 "Vestmark, Inc.",19,greenhouse:vestmark,,,
 "Yext, Inc.",19,greenhouse:yext,,,
 "Bounteous, Inc.",20,lever:bounteous,,,
 Braze,20,greenhouse:braze,,,
 Coursera,20,greenhouse:coursera,,,
-Everlaw,20,greenhouse:everlaw,,,
-Lambda,20,ashby:lambda,,,
+Everlaw,20,greenhouse:everlaw,skipped,,2026-11-30 no Apollo match under 500 employees
+Lambda,20,ashby:lambda,skipped,,2026-11-30 no Apollo match under 500 employees
 Mettel,20,greenhouse:mettel,,,
 Monster Energy US LLC,20,greenhouse:monsterenergy,,,
 Smarsh  Inc.,20,lever:smarsh,,,
-Suki,20,greenhouse:suki,,,
-"Twin Health, Inc.",20,greenhouse:twinhealth,,,
+Suki,20,greenhouse:suki,researched,,2026-11-30 batch; companies/suki.md
+"Twin Health, Inc.",20,greenhouse:twinhealth,skipped,,2026-11-30 Apollo matched only Twin Health India under 500
 Walleye Capital LLC,20,greenhouse:walleyecapital,,,
 "AlixPartners, LLP",21,greenhouse:alixpartners,,,
 Blink Health Group LLC,21,greenhouse:blinkhealth,,,
@@ -481,14 +481,14 @@ Iterable,22,ashby:iterable,,,
 "Strava, Inc.",22,ashby:strava,,,
 "VeriFone, Inc.",22,greenhouse:verifone,,,
 "Cribl, Inc.",23,greenhouse:cribl,,,
-Decagon,23,ashby:decagon,,,
+Decagon,23,ashby:decagon,skipped,,2026-11-30 no Apollo match under 500 employees
 Included Health,23,lever:includedhealth,,,
-Infinitus,23,ashby:infinitus,,,
+Infinitus,23,ashby:infinitus,researched,,2026-11-30 batch; companies/infinitus.md
 Keystone Strategy LLC,23,greenhouse:keystonestrategy,,,
 "LivePerson, Inc.",23,greenhouse:liveperson,,,
 Poshmark,23,greenhouse:poshmark,,,
 Socure,23,ashby:socure,,,
-Temporal,23,ashby:temporal,,,
+Temporal,23,ashby:temporal,skipped,,2026-11-30 no Apollo match under 500 employees
 Brunswick Corporation,24,ashby:brunswick,,,
 "Five9, Inc.",24,greenhouse:five9,,,
 Fivetran,24,greenhouse:fivetran,,,
@@ -500,7 +500,7 @@ Komodo Health,25,greenhouse:komodohealth,,,
 "Mapbox, Inc.",25,ashby:mapbox,,,
 "Zocdoc, Inc.",25,greenhouse:zocdoc,,,
 Belvedere Trading,26,lever:belvederetrading,,,
-LangChain,26,ashby:langchain,,,
+LangChain,26,ashby:langchain,researched,,2026-11-30 batch; companies/langchain.md
 "Lila Sciences, Inc.",26,greenhouse:lilasciences,,,
 "Sysdig, Inc.",26,lever:sysdig,,,
 The Wonderful Company LLC,26,ashby:wonderful,,,
@@ -526,7 +526,7 @@ Stack AV Co,30,greenhouse:stackav,,,
 "GoodRx, Inc.",31,ashby:goodrx,,,
 Lucid Software Inc.,31,greenhouse:lucidsoftware,,,
 TripAdvisor LLC,31,greenhouse:tripadvisor,,,
-Truveta,31,greenhouse:truveta,,,
+Truveta,31,greenhouse:truveta,skipped,,2026-11-30 no Apollo match under 500 employees
 "OpenGov, Inc.",32,ashby:opengov,,,
 "Stitch Fix, Inc.",32,greenhouse:stitchfix,,,
 Tenstorrent,32,greenhouse:tenstorrent,,,
