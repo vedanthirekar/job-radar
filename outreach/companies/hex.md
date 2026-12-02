@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 backup data sources that sometimes disagree with the filing, plus LLM-as-judge.
 
 ## People
-- Caitlin Colgrove, Co-founder & CTO · LinkedIn: not found · source: https://wellfound.com/company/hex-tech/people (email: pending Apollo)
+- Caitlin Colgrove, Co-founder & CTO · LinkedIn: not found · source: https://wellfound.com/company/hex-tech/people (email: ccolgrove@hex.tech, Apollo 2026-12-01)
 - Charlie Imhoff, Engineer (author of the Hex 4.0 rewrite post) · LinkedIn: not found · source: https://hex.tech/blog/what-we-learned-working-with-robots-to-rewrite-hex/ (email: pending Apollo)
 - Notes: CEO: Barry McCardel.
 
 ## Email draft
 To: Caitlin Colgrove
-Subject: Contested knowledge in the Knowledge Engine
+Subject: AI Engineer reaching out about Hex's Knowledge Engine
 
 Hi Caitlin,
 
-The Knowledge Engine post had a detail I liked: when sources disagree on something like "active customer," the Curator Agent flags it as contested instead of quietly picking one. I've had to make that call in my own pipeline.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Hex's AI features. Hex's November post introducing the Knowledge Engine had a detail I liked: when sources disagree on something like "active customer," the Curator Agent flags it as contested instead of quietly picking one. I've had to make that call in my own pipeline.
 
-I'm an AI Engineer at Project 990. My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and raising coverage from 50% to 93.5% meant pulling in backup sources that sometimes disagreed with the filing. An LLM-as-judge layer decides what ships.
+My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings. Raising coverage from 50% to 93.5% meant pulling in backup sources that sometimes disagreed with the filing, and an LLM-as-judge layer decides what ships.
 
 Would you be open to a 15-minute chat about engineering roles at Hex?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

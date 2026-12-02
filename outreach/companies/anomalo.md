@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990: many bad LLM outputs traced back to bad or missing input data; LLM-as-judge layer.
 
 ## People
-- Jeremy Stanley, Co-founder & Chief Scientist · LinkedIn: not found · source: https://anomalo.com/about (email: pending Apollo)
+- Jeremy Stanley, Co-founder & Chief Scientist · LinkedIn: not found · source: https://anomalo.com/about (email: not found in Apollo, 2026-12-01)
 - Elliot Shmukler, Co-founder & CEO · LinkedIn: not found · source: https://anomalo.com/about (email: pending Apollo)
 - Notes: No CTO listed. No engineer found.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-01 enrichment: no Apollo match for Jeremy Stanley at Anomalo

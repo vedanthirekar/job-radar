@@ -6,18 +6,18 @@
 - Vedant's angle: Project 990 pipeline running open-source models (Mistral, Gemma) on a GPU cluster, with an LLM-as-judge evaluation layer.
 
 ## People
-- Nathan Wheeler, CEO & Co-Founder · LinkedIn: not found · source: https://networkoptix.com/about (email: not found yet, 2026-11-29)
+- Nathan Wheeler, CEO & Co-Founder · LinkedIn: not found · source: https://networkoptix.com/about (email: nathan@networkoptix.com, Apollo 2026-12-01)
 - Notes: No CTO or engineering lead found publicly. Company is over 50 people, so a CTO would be better if Apollo finds one. Josh Glover (NA Solutions Director, quoted in the AlgoFace post) is not an engineer.
 
 ## Email draft
 To: Nathan Wheeler
-Subject: AlgoFace and local face redaction in Nx
+Subject: AI Engineer reaching out about Network Optix's video AI
 
 Hi Nathan,
 
-The AlgoFace partnership from September stood out to me: faces redacted in real time on local hardware, with no cloud step, across Nx Witness, Nx Go and Nx EVOS. Josh Glover's line that more intelligence should not mean less privacy is a good rule for video AI.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on the AI side of Network Optix. In September you partnered with AlgoFace to redact faces in real time on local hardware, with no cloud step, across Nx Witness, Nx Go and Nx EVOS. Josh Glover's line that more intelligence should not mean less privacy is a good rule for video AI.
 
-I'm an AI Engineer at Project 990, where I run open-source models like Mistral and Gemma on our own GPU cluster instead of a hosted API. I also added an LLM-as-judge layer that checks outputs before they ship.
+At Project 990 I run open-source models like Mistral and Gemma on our own GPU cluster instead of a hosted API, with an LLM-as-judge layer that checks outputs before they ship.
 
 Would you be open to a 15-minute chat, or could you point me to the right person on your AI team?
 
@@ -31,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-29 researched
 - 2026-11-29 enrichment: not looked up yet (daily Apollo reveal limit reached).
+- 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 pipeline over scanned, partial, or missing IRS filings (50% to 93.5% coverage).
 
 ## People
-- Crag Wolfe, Chief Architect · LinkedIn: not found · source: https://theorg.com/org/unstructured-technologies-inc/org-chart/crag-wolfe (email: pending Apollo)
+- Crag Wolfe, Chief Architect · LinkedIn: not found · source: https://theorg.com/org/unstructured-technologies-inc/org-chart/crag-wolfe (email: crag@unstructured.io, Apollo 2026-12-01)
 - Brian S. Raymond, Founder & CEO · LinkedIn: not found · source: https://app.welcometothejungle.com/companies/Unstructured (email: pending Apollo)
 - Notes: Also: Nichole Rethmeier, Product Manager (author of the charts post). No CTO listed publicly.
 
 ## Email draft
 To: Crag Wolfe
-Subject: Chart descriptions in Transform
+Subject: AI Engineer reaching out about Unstructured's Transform team
 
 Hi Crag,
 
-The post on making charts searchable had a nice detail: one flag on a Transform request and the Hurricane Helene chart comes back with its mean and median wind speeds as text. Figures are exactly where my pipelines usually lose information.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Unstructured's Transform pipeline. Unstructured's November post on making charts searchable had a nice detail: with one flag on a Transform request, a Hurricane Helene chart comes back with its mean and median wind speeds as text. Figures are exactly where my pipelines usually lose information.
 
-I'm an AI Engineer at Project 990. My LLM pipeline turns IRS filings into mission statements for 175,000+ nonprofits, and most of the work was dealing with filings that were scanned, partial, or missing, which is how coverage went from 50% to 93.5%.
+My LLM pipeline turns IRS filings into mission statements for 175,000+ nonprofits, and most of the work was dealing with filings that were scanned, partial or missing. That's how coverage went from 50% to 93.5%.
 
 Would you have 15 minutes to talk, or could you point me to whoever is hiring on the Transform team?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 funder-search web app (Flask, React): sign-up, login, role-based access, 180+ tests.
 
 ## People
-- Sohail Aslam, Co-founder & CTO (directs technology, product development and information security) · LinkedIn: not found · source: https://www.payactiv.com/team (email: not found yet, 2026-11-29)
+- Sohail Aslam, Co-founder & CTO (directs technology, product development and information security) · LinkedIn: not found · source: https://www.payactiv.com/team (email: saslam@payactiv.com, Apollo 2026-12-01)
 - Michael Gregorio, VP Mobile App · LinkedIn: not found · source: https://www.payactiv.com/team (email: pending Apollo)
 - Notes: Safwan Shah (Founder & CEO) is quoted in the Nov 19 release.
 
 ## Email draft
 To: Sohail Aslam
-Subject: Stablecoins and earned money reconciliation
+Subject: AI Engineer reaching out about Payactiv's payments engineering
 
 Hi Sohail,
 
-I read the November 19 announcement about bringing stablecoins and on-chain payments into Payactiv with PACT and USA₮. Moving, converting and reconciling earned money across traditional and blockchain payment systems, while keeping identity checks and monitoring in place for 245,000+ businesses, sounds like a hard engineering problem.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Payactiv's payments platform. On November 19 Payactiv announced it will bring stablecoin wallets and on-chain payments into its earned wage product with PACT and USA₮. Moving and reconciling money across both kinds of payment rails, with identity checks and monitoring in place for 245,000+ businesses, sounds like a hard engineering problem.
 
-I'm an AI Engineer at Project 990, where I also build our funder-search web app in Flask and React, including sign-up, login and role-based access, with 180+ tests behind it. Getting access rules right, and keeping them tested, is the part I'd bring to Payactiv.
+At Project 990 I also build our funder-search web app in Flask and React, including sign-up, login and role-based access, with 180+ tests.
 
 Would you be open to a 15-minute chat, or could you point me to the right person on your engineering team?
 
@@ -33,3 +33,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-29 researched
 - 2026-11-29 enrichment: not looked up yet (daily Apollo reveal limit reached).
+- 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

@@ -6,18 +6,18 @@
 - Vedant's angle: Project 990: filling gaps when the main data source is missing, using backup sources and an LLM-as-judge check. Secondary: RL agents for CAGE Challenge 4 (multi-agent cyber defense).
 
 ## People
-- Ami Daniel, CEO & Co-Founder · LinkedIn: not found · source: https://www.prnewswire.com/il/news-releases/windward-expands-into-maritime-visual-intelligence-with-acquisition-of-azimutai-302927533.html (email: not found yet, 2026-11-29)
+- Ami Daniel, CEO & Co-Founder · LinkedIn: not found · source: https://www.prnewswire.com/il/news-releases/windward-expands-into-maritime-visual-intelligence-with-acquisition-of-azimutai-302927533.html (email: ami@windward.ai, Apollo 2026-12-01)
 - Notes: No CTO or R&D head found publicly. Company is over 50 people, so the CEO is a fallback. Careers page lists a "Director R&D US" role in the Washington, DC area (page would not load).
 
 ## Email draft
 To: Ami Daniel
-Subject: Azimut and the ships that go dark
+Subject: AI Engineer reaching out about Windward's maritime AI work
 
 Hi Ami,
 
-The Azimut deal made sense once I read the reasoning: AIS can be switched off or jammed, so cameras at chokepoints give you a signal that doesn't depend on the ship cooperating. Matching those sightings to ownership, sanctions, and cargo data sounds hard.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Windward's maritime intelligence platform. When Windward acquired Azimut.ai in November, the reasoning stood out: ships can switch off or jam their AIS signal, so cameras at chokepoints give a signal that doesn't depend on the ship cooperating. Matching those sightings to ownership, sanctions and cargo data sounds hard.
 
-I'm an AI Engineer at Project 990, where I run an LLM pipeline over IRS filings for 175,000+ nonprofits. Much of my work is filling gaps when the main source is missing, with backup data and an LLM-as-judge check. At IU I also built RL agents for a multi-agent cyber defense simulation.
+Much of my work is filling gaps when the main source is missing. My LLM pipeline covers 175,000+ nonprofits from IRS filings, using backup data and an LLM-as-judge check.
 
 Would you be open to a 15-minute chat, or could you point me to whoever leads R&D hiring in the US?
 
@@ -31,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-29 researched
 - 2026-11-29 enrichment: Apollo match found (Co-Founder & CEO, Windward) but the reveal stuck on Verifying after the daily limit. Retry tomorrow.
+- 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

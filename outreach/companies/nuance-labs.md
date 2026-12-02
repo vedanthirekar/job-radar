@@ -8,7 +8,7 @@
 - Caution: Emma drew public criticism over representation (AfroTech, Black Enterprise). Keep the email on the timing benchmark.
 
 ## People
-- Edward Zhang, Co-founder & CTO · LinkedIn: not found · source: https://geekwire.com/2026/seattles-nuance-labs-raises-50m-to-give-ai-models-human-expression-and-nuance (email: not found yet, 2026-11-29)
+- Edward Zhang, Co-founder & CTO · LinkedIn: not found · source: https://geekwire.com/2026/seattles-nuance-labs-raises-50m-to-give-ai-models-human-expression-and-nuance (email: not found in Apollo, 2026-12-01)
 - Fangchang Ma, Co-founder & CEO · LinkedIn: not found · source: https://siliconangle.com/2026/09/14/nuance-labs-bags-50m-in-funding-to-fix-the-awkwardness-of-ai-avatars/ (email: pending Apollo)
 - Notes: Third co-founder Karren Yang (title not stated). All three are former Apple PhD researchers. No individual engineer found publicly.
 
@@ -35,3 +35,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-29 researched
 - 2026-11-29 enrichment: not looked up yet (Apollo free plan limit of 10 email reveals a day was reached).
+- 2026-12-01 enrichment: no Apollo match for Edward Zhang at Nuance Labs

@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 pipeline over messy IRS filings (backup sources, 50% to 93.5% coverage); Methix RAG over 100+ documents.
 
 ## People
-- Simon Suo, Co-founder & CTO · LinkedIn: not found · source: https://www.crunchbase.com/person/simon-suo-e23e (email: pending Apollo)
+- Simon Suo, Co-founder & CTO · LinkedIn: not found · source: https://www.crunchbase.com/person/simon-suo-e23e (email: simon@llamaindex.ai, Apollo 2026-12-01)
 - Jerry Liu, Co-founder & CEO · LinkedIn: not found · source: https://yespress.io/llamaindex (email: pending Apollo)
 - Notes: No engineer found.
 
 ## Email draft
 To: Simon Suo
-Subject: OCRia-1.5 and messy filings
+Subject: AI Engineer reaching out about LlamaIndex's LlamaParse team
 
 Hi Simon,
 
-I saw OCRia-1.5 ship in LlamaParse last week, with a 2B model on the cheaper tier and a big jump in visual grounding. Parsing is the step I keep wishing were better.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on LlamaParse. In November LlamaIndex released OCRia-1.5, new document-parsing models in LlamaParse, including a small 2B model on the cheaper tier with a big jump in visual grounding. Parsing is the step I keep wishing were better.
 
-I'm an AI Engineer at Project 990, where an LLM pipeline reads IRS filings and writes mission statements for 175,000+ nonprofits. Getting coverage from 50% to 93.5% came mostly from fixing what went in, with backup sources when a filing was missing or unreadable.
+My LLM pipeline reads IRS filings and writes mission statements for 175,000+ nonprofits. Getting coverage from 50% to 93.5% came mostly from fixing what went in, with backup sources when a filing was missing or unreadable.
 
 Could we talk for 15 minutes, or could you point me to the right person on the LlamaParse team?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

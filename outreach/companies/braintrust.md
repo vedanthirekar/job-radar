@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 LLM-as-judge evaluation layer: catching quiet failures in LLM output at scale.
 
 ## People
-- Ankur Goyal, Co-founder & CEO · LinkedIn: not found · source: https://siliconangle.com/2026/02/17/braintrust-lands-80m-series-b-funding-round-become-observability-layer-ai (email: pending Apollo)
+- Ankur Goyal, Co-founder & CEO · LinkedIn: not found · source: https://siliconangle.com/2026/02/17/braintrust-lands-80m-series-b-funding-round-become-observability-layer-ai (email: not looked up, 2026-12-01)
 - Notes: No CTO or engineering lead found publicly. Ornella Altunyan wrote the Patterns post (title not listed).
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-01 enrichment: Apollo shows an Ankur G. at Braintrust titled Customer Service, likely a different Braintrust or bad data; skipped

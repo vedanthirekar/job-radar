@@ -9,8 +9,8 @@ Chainguard,1,greenhouse:chainguard,skipped,,no Apollo match under 500 employees
 Clerk,1,ashby:clerk,researched,,batch 2026-11-27; Braden Sidoti
 Clover Health,1,greenhouse:cloverhealth,skipped,,no Apollo match under 500 employees
 Column,1,ashby:column,researched,,
-Comet,1,greenhouse:comet,researched,,batch 2026-11-26; Nimrod Lahav
-Cube,1,ashby:cube,researched,,batch 2026-11-26; Pavel Tiunov
+Comet,1,greenhouse:comet,drafted,,batch 2026-11-26; Nimrod Lahav
+Cube,1,ashby:cube,drafted,,batch 2026-11-26; Pavel Tiunov
 DailyPay,1,ashby:dailypay,skipped,,no Apollo match under 500 employees
 Develop Health,1,ashby:develop-health,researched,,batch 2026-11-26; Mel van Londen
 Fathom,1,ashby:fathom,skipped,,no Apollo match under 500 employees
@@ -21,7 +21,7 @@ Gradient,1,ashby:gradient,skipped,,Apollo match ambiguous
 Gradient AI,1,greenhouse:gradientai,researched,,batch 2026-11-26; Stan Smith
 Grafana Labs,1,greenhouse:grafanalabs,skipped,,no Apollo match under 500 employees
 Greenhouse,1,greenhouse:greenhouse,skipped,,no Apollo match under 500 employees
-Hex,1,ashby:hex,researched,,batch 2026-11-26; Caitlin Colgrove
+Hex,1,ashby:hex,drafted,,batch 2026-11-26; Caitlin Colgrove
 Imbue,1,greenhouse:imbue,researched,,batch 2026-11-26; Josh Albrecht
 InfluxData,1,ashby:influxdata,researched,,batch 2026-11-28; Paul Dix
 Inngest,1,ashby:inngest,researched,,batch 2026-11-26; Dan Farrelly
@@ -76,13 +76,13 @@ Openly,2,ashby:openly,researched,,
 Pacaso,2,greenhouse:pacaso,,,
 Poolside,2,ashby:poolside,researched,,batch 2026-11-28; Eiso Kant
 Rain,2,ashby:rain,skipped,,Apollo match ambiguous
-Reducto,2,ashby:reducto,researched,,batch 2026-11-26; Raunak Chowdhuri
+Reducto,2,ashby:reducto,drafted,,batch 2026-11-26; Raunak Chowdhuri
 Robinhood,2,greenhouse:robinhood,,,
 SonderMind,2,ashby:sondermind,skipped,,no Apollo match under 500 employees
 Steel,2,ashby:steel,skipped,,roles posted in-person Toronto; OPT needs US work. Revisit if US roles
 Stream,2,ashby:stream,researched,,batch 2026-11-28; Tommaso Barbugli
 Tailscale,2,greenhouse:tailscale,researched,,batch 2026-11-28; Avery Pennarun
-Unstructured,2,ashby:unstructured,researched,,batch 2026-11-26; Crag Wolfe
+Unstructured,2,ashby:unstructured,drafted,,batch 2026-11-26; Crag Wolfe
 Arcadia,3,lever:arcadia,skipped,,Apollo match ambiguous (arcadia.io vs arcadia.com)
 Attentive,3,greenhouse:attentive,,,
 Bubble,3,ashby:bubble,skipped,,no Apollo match under 500 employees
@@ -121,7 +121,7 @@ Lyra Health,4,lever:lyrahealth,,,
 Observe AI,4,greenhouse:observeai,skipped,,no Apollo match under 500 employees
 Project44,4,greenhouse:project44,,,
 Virta Health,4,ashby:virtahealth,skipped,,no Apollo match under 500 employees
-Windward,4,ashby:windward,researched,,batch 2026-11-29; Ami Daniel
+Windward,4,ashby:windward,drafted,,batch 2026-11-29; Ami Daniel
 Zip,4,ashby:zip,skipped,,no Apollo match under 500 employees
 Color Health,5,ashby:color-health,skipped,,no Apollo match under 500 employees
 FourKites,5,greenhouse:fourkites,,,
@@ -149,7 +149,7 @@ FloQast,7,lever:floqast,skipped,,no Apollo match under 500 employees
 Freenome,7,greenhouse:freenome,skipped,,"diagnostics/biotech, not a software company"
 Kong,7,ashby:kong,skipped,,2026-11-30 no Apollo match under 500 employees
 "Oldcastle Buildingenvelope, Inc.",7,greenhouse:oldcastlebuildingenvelope,,,
-Patronus AI,7,ashby:patronus,researched,,batch 2026-11-26; Rebecca Qian
+Patronus AI,7,ashby:patronus,drafted,,batch 2026-11-26; Rebecca Qian
 Self Financial,7,greenhouse:selffinancial,skipped,,Apollo match ambiguous (no domain)
 "Accompany Health, Inc.",8,greenhouse:accompanyhealth,,,
 AccuWeather,8,greenhouse:accuweather,,,
@@ -255,15 +255,15 @@ ClickHouse,10,ashby:clickhouse,skipped,,2026-11-30 no Apollo match under 500 emp
 Hopper USA Inc,10,ashby:hopper,,,
 Inflection AI,10,greenhouse:inflectionai,sent,2026-11-30,batch 2026-11-29; Sean White; email scheduled in Gmail
 "Iru, Inc",10,lever:iru,researched,,2026-11-30 batch; companies/iru.md
-LlamaIndex,10,ashby:llamaindex,researched,,batch 2026-11-26; Simon Suo
+LlamaIndex,10,ashby:llamaindex,drafted,,batch 2026-11-26; Simon Suo
 "MCG Health, LLC.",10,greenhouse:mcghealth,,,
 "MobilityWare, Inc.",10,greenhouse:mobilityware,,,
 "Narvar, Inc.",10,greenhouse:narvar,,,
-"Network Optix, Inc.",10,greenhouse:networkoptix,researched,,batch 2026-11-29; Nathan Wheeler
+"Network Optix, Inc.",10,greenhouse:networkoptix,drafted,,batch 2026-11-29; Nathan Wheeler
 Neuralink Corp.,10,greenhouse:neuralink,,,
 "Octane Lending, Inc.",10,greenhouse:octanelending,skipped,,no Apollo match in 1-500 employee range
 "OpenTable, Inc.",10,greenhouse:opentable,,,
-Payactiv,10,lever:payactiv,researched,,batch 2026-11-29; Sohail Aslam
+Payactiv,10,lever:payactiv,drafted,,batch 2026-11-29; Sohail Aslam
 "Peregrine Technologies, Inc.",10,greenhouse:peregrinetechnologies,skipped,,no Apollo match in 1-500 employee range
 "Quanata, LLC",10,greenhouse:quanata,,,
 Quince,10,greenhouse:quince,,,

@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 LLM-as-judge evaluation layer (matches PAIR AI-judge scoring).
 
 ## People
-- Raunak Chowdhuri, Co-founder (CTO per YC bio; YC heading says CEO, confirm) · LinkedIn: not found · source: https://www.ycombinator.com/companies/reducto (email: pending Apollo)
+- Raunak Chowdhuri, Co-founder (CTO per YC bio; YC heading says CEO, confirm) · LinkedIn: not found · source: https://www.ycombinator.com/companies/reducto (email: raunak.chowdhuri@reducto.ai, Apollo 2026-12-01)
 - Adit Abraham, Co-founder & CEO · LinkedIn: not found · source: https://review.firstround.com/podcast/how-a-weekend-hack-became-a-multimillion-dollar-ai-startup-adit-abraham-co-founder-ceo-at-reducto/ (email: pending Apollo)
 - Notes: Titles conflict on the YC page; First Round calls Adit CEO. Confirm in Apollo before sending.
 
 ## Email draft
 To: Raunak Chowdhuri
-Subject: PAIR and judging parses with a model
+Subject: AI Engineer reaching out about Reducto's parsing models
 
 Hi Raunak,
 
-In the r-1 mini launch, the part I kept rereading was ParseArena being scored with PAIR, your pairwise AI-judge framework. Judging quality with a model is a choice I've had to make too.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Reducto's parsing models. In November Reducto launched r-1 mini and benchmarked it on ParseArena, scored with PAIR, your open-source framework where a model judges two parses side by side. Judging quality with a model is a choice I've had to make too.
 
-I'm an AI Engineer at Project 990, running an LLM pipeline over IRS filings for 175,000+ nonprofits. I added an LLM-as-judge layer to score each generated mission statement, and calibrating that judge against human checks took longer than building the pipeline itself.
+My LLM pipeline runs over IRS filings for 175,000+ nonprofits, and I added an LLM-as-judge layer to score each generated mission statement. Calibrating that judge against human checks took longer than building the pipeline.
 
 Would you be open to a 15-minute chat about engineering roles at Reducto, or could you point me to the right person?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

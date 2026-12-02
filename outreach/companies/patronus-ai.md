@@ -6,19 +6,19 @@
 - Vedant's angle: IU independent study: RL agents in CAGE Challenge 4, a multi-agent cyber defense simulation. Plus Project 990 LLM-as-judge.
 
 ## People
-- Rebecca Qian, Co-founder & CTO · LinkedIn: not found · source: https://patronus.ai/company (email: pending Apollo)
+- Rebecca Qian, Co-founder & CTO · LinkedIn: not found · source: https://patronus.ai/company (email: rebecca@patronus.ai, Apollo 2026-12-01)
 - Anand Kannappan, Co-founder & CEO · LinkedIn: not found · source: https://patronus.ai/company (email: pending Apollo)
 - Notes: Company LinkedIn: https://www.linkedin.com/company/patronus-ai-inc. No engineer found.
 
 ## Email draft
 To: Rebecca Qian
-Subject: Environments for long-running agents
+Subject: AI Engineer reaching out about Patronus AI's agent environments
 
 Hi Rebecca,
 
-I read the TechCrunch piece on your Series B and Anand's line about building environments where an agent can run for 10 hours or 10 weeks. That's close to something I worked on at Indiana University: training RL agents for CAGE Challenge 4, a multi-agent cyber defense simulation, where the environment mattered as much as the policy.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Patronus AI's agent environments. In TechCrunch's June piece on your $50M Series B, Anand talked about building environments where an agent can run for 10 hours or 10 weeks. That's close to my independent study at Indiana University, where I trained RL agents for CAGE Challenge 4, a multi-agent cyber defense simulation, and the environment mattered as much as the policy.
 
-Today I'm an AI Engineer at Project 990, running an LLM pipeline on a GPU cluster with an LLM-as-judge layer that scores every output before it ships.
+At Project 990 I run an LLM pipeline with an LLM-as-judge layer that scores every output before it ships.
 
 Would you have 15 minutes to talk about where an engineer like me could help on the environments side?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

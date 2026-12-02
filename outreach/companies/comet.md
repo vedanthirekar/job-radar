@@ -6,19 +6,19 @@
 - Vedant's angle: Methix: cut Azure costs about 20% by routing simple requests to a cheaper model.
 
 ## People
-- Nimrod Lahav, Co-founder & CTO · LinkedIn: https://www.linkedin.com/in/nimrod-lahav-59805724/ · source: https://www.comet.com/site/about-us/leadership (email: pending Apollo)
+- Nimrod Lahav, Co-founder & CTO · LinkedIn: https://www.linkedin.com/in/nimrod-lahav-59805724/ · source: https://www.comet.com/site/about-us/leadership (email: nimrod@comet.com, Apollo 2026-12-01)
 - Gideon Mendels, Co-founder & CEO · LinkedIn: https://www.linkedin.com/in/gideon-mendels/ · source: https://www.comet.com/site/about-us/leadership (email: pending Apollo)
 - Notes: Also: Jacques Verré, Head of Product, https://www.linkedin.com/in/jacques-verr%C3%A9-27a4965b/. No engineer found.
 
 ## Email draft
 To: Nimrod Lahav
-Subject: Opik Cost Intelligence and model routing
+Subject: AI Engineer reaching out about Comet's Opik team
 
 Hi Nimrod,
 
-Opik's Cost Intelligence launch caught my eye, especially flagging idle MCPs and unused skills that bloat context. I ran into a smaller version of that problem last year.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Opik. In June Comet launched Opik Cost Intelligence, which tracks Claude Code and Codex spend per engineer and flags idle MCPs and unused skills that bloat context. I ran into a smaller version of that problem.
 
-At Methix I built an Azure OpenAI assistant for music artists with RAG over 100+ documents. Routing simple requests to a cheaper model cut our Azure bill by about 20%, and the hard part was seeing where the spend actually went. Now I'm an AI Engineer at Project 990, running an LLM pipeline with an LLM-as-judge layer.
+At Methix I built an Azure OpenAI assistant with RAG over 100+ documents. Routing simple requests to a cheaper model cut our Azure bill by about 20%, and the hard part was seeing where the spend actually went.
 
 Would you be open to a 15-minute chat about engineering roles on Opik?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

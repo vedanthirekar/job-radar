@@ -6,7 +6,7 @@
 - Vedant's angle: Multi-agent ticket resolution system: LangGraph, FastAPI, PostgreSQL job queue, human approval step.
 
 ## People
-- Dan Farrelly, CTO & Founder · LinkedIn: not found · source: https://inngest.com/about (email: pending Apollo)
+- Dan Farrelly, CTO & Founder · LinkedIn: not found · source: https://inngest.com/about (email: not looked up, 2026-12-01)
 - Duc Nguyen, Engineering Manager · LinkedIn: not found · source: https://inngest.com/about (email: pending Apollo)
 - Notes: CEO: Tony Holdstock-Brown.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-01 enrichment: Apollo match found (CTO + Co-founder, Inngest) but the reveal stuck on Verifying at the daily limit; retry

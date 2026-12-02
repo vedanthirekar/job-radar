@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 funder-search web app (Flask, React) with role-based access and 180+ tests.
 
 ## People
-- Pavel Tiunov, Co-founder & CTO · LinkedIn: not found · source: https://latent.space/wiki/cube-dev-7bf24b86/ (email: pending Apollo)
+- Pavel Tiunov, Co-founder & CTO · LinkedIn: not found · source: https://latent.space/wiki/cube-dev-7bf24b86/ (email: pavel@cube.dev, Apollo 2026-12-01)
 - Artyom Keydunov, Co-founder & CEO · LinkedIn: not found · source: https://latent.space/wiki/cube-dev-7bf24b86/ (email: pending Apollo)
 - Notes: Also: Igor Lukanin, Head of Product (post author).
 
 ## Email draft
 To: Pavel Tiunov
-Subject: Cube Apps and viewer permissions
+Subject: AI Engineer reaching out about Cube's agent-built apps
 
 Hi Pavel,
 
-I read the Cube Apps launch. Running every query with the viewer's permissions, and keeping apps sandboxed away from the warehouse, is the part that makes agent-built dashboards usable inside a real company.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Cube's agent features. In November Cube launched Cube Apps, where an agent builds dashboards on the semantic layer. Running every query with the viewer's permissions, and keeping apps sandboxed away from the warehouse, is what makes that usable inside a real company.
 
-Access control is something I deal with in my own work. As AI Engineer at Project 990 I build the funder-search web app in Flask and React, including sign-up, login, and role-based access, with 180+ tests. I also run the LLM pipeline whose output feeds it.
+Access control is part of my own work. I build Project 990's funder-search web app in Flask and React, including sign-up, login and role-based access, with 180+ tests.
 
 Would you have 15 minutes to talk about engineering at Cube, or could you point me to the right person?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created
