@@ -28,8 +28,9 @@ Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
 - Dan Farrelly (216 chars): Hi Dan, making every sandbox call a durable step is a great choice. I built a multi-agent ticket system on a Postgres job queue with human approval steps, and I'm an AI Engineer at Project 990. Would love to connect.
-- Duc Nguyen (222 chars): Hi Duc, I've been following the Inngest changelog, Sandboxes especially. I built an agent system on a Postgres job queue and work as an AI Engineer at Project 990. Open to connecting, and maybe a referral if there's a fit?
+- Duc Nguyen (238 chars): Hi Duc, Inngest's Sandboxes launch, running each sandbox as a durable step, caught my eye. I built an agent system on a Postgres job queue and work as an AI Engineer at Project 990. If you think I'd fit, would you be open to referring me?
 
 ## Log
 - 2026-11-26 researched
 - 2026-12-01 enrichment: Apollo match found (CTO + Co-founder, Inngest) but the reveal stuck on Verifying at the daily limit; retry
+- 2026-12-01 Duc Nguyen note rewritten (old one claimed Vedant follows the changelog, which he never said)
