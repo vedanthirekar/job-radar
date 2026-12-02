@@ -58,3 +58,4 @@ Open roles on 2026-11-30 (jobs.lever.co/xage-security): Senior Backend Engineer 
 - 2026-11-30 added 3 LinkedIn contact(s) from Vedant: Brittney Grimes, Michelle Marshall, Duncan Greatwood
 - 2026-11-30 Gmail draft created for Brittney Grimes (britt@xage.com)
 - 2026-11-30 email scheduled in Gmail by Vedant (counts as sent; follow-up due 5 business days after it goes out)
+- 2026-11-30 email to Brittney Grimes sent (confirmed in Gmail Sent)
