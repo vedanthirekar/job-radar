@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-29 researched
 - 2026-11-29 enrichment: Apollo match found (Co-Founder & CEO, Windward) but the reveal stuck on Verifying after the daily limit. Retry tomorrow.
 - 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created
+- 2026-12-02 email sent (confirmed in Gmail Sent)
