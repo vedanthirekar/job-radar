@@ -6,21 +6,21 @@
 - Vedant's angle: Multi-agent ticket system where sensitive actions wait for human approval, with a 60-case golden test set; Project 990 LLM-as-judge.
 
 ## People
-- Abdel Mahmoud, Co-founder & CEO · LinkedIn: https://www.linkedin.com/in/abdelmahmoud/ · source: https://hitconsultant.net/2026/02/12/anterior-raises-40m-clinician-led-ai-health-plans/ (email: pending Apollo)
+- Abdel Mahmoud, Co-founder & CEO · LinkedIn: https://www.linkedin.com/in/abdelmahmoud/ · source: https://hitconsultant.net/2026/02/12/anterior-raises-40m-clinician-led-ai-health-plans/ (email: abdel@anterior.com, Apollo 2026-12-03)
 - Saul Howard, VP of Engineering · LinkedIn: https://linkedin.com/in/saulhoward · source: https://ai.engineer/talks/mav15aW9lLM-why-your-enterprise-tech-stack-isnt-ready (email: pending Apollo)
 - Notes: Co-founder Zahid Mahmood (title not stated). No CTO found.
 
 ## Email draft
 To: Abdel Mahmoud
-Subject: Approve or route, never deny
+Subject: AI Engineer reaching out about Anterior's prior auth AI
 
 Hi Abdel,
 
-The Stellarus announcement repeated a rule I respect: Anterior's AI can recommend approval or route a case to a clinician, but never denies care. I made a similar choice on a smaller scale.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Anterior's prior authorization AI. When Anterior partnered with Stellarus in July for real-time prior authorization, the announcement repeated a rule I respect: Anterior's AI can recommend approval or route a case to a clinician, but never denies care.
 
-In a multi-agent ticket resolution system I built with LangGraph, agents could resolve routine cases, but anything sensitive waited for human approval, and a 60-case golden test set caught regressions. At my job as AI Engineer at Project 990 I run an LLM pipeline with an LLM-as-judge layer that checks every output.
+I made a similar choice on a smaller scale. In a multi-agent ticket resolution system I built with LangGraph, agents resolve routine cases, anything sensitive waits for human approval, and a 60-case golden test set catches regressions.
 
-Would you have 15 minutes to talk, or could you point me to Saul or whoever is hiring engineers?
+Would you have 15 minutes to talk, or could you point me to whoever is hiring engineers?
 
 I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

@@ -6,7 +6,7 @@
 - Vedant's angle: Multi-agent ticket system (LangGraph, FastAPI, Postgres job queue, human approval, LangSmith tracing); Methix Azure SQL tool.
 
 ## People
-- Tanner Burson, CTO · LinkedIn: https://linkedin.com/in/tannerburson · source: https://prismatic.io/about (email: pending Apollo)
+- Tanner Burson, CTO · LinkedIn: https://linkedin.com/in/tannerburson · source: https://prismatic.io/about (email: not found in Apollo, 2026-12-03)
 - Taylor Reece, Developer Experience Engineer · LinkedIn: not found · source: https://prismatic.io/blog/prismatic-connect-2026-recap/ (email: pending Apollo)
 - Notes: CEO: Michael Zuercher.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-03 enrichment: no Apollo match for Tanner Burson

@@ -6,21 +6,21 @@
 - Vedant's angle: Healthcare ETL with Spark and Airflow on HL7 FHIR data; Project 990 backup data sources.
 
 ## People
-- Ryan Smith, Chief Technology Officer (appointed Aug 2026) · LinkedIn: not found · source: https://healthgorilla.com/home/resources/news (email: pending Apollo)
+- Ryan Smith, Chief Technology Officer (appointed Aug 2026) · LinkedIn: not found · source: https://healthgorilla.com/home/resources/news (email: rsmith@healthgorilla.com, Apollo 2026-12-03)
 - Carolyn Groessl, Developer changelog author (title unknown) · LinkedIn: not found · source: https://developer.healthgorilla.com/changelog/v2629_10 (email: pending Apollo)
 - Notes: CEO: Bob Watson, Chairman & CEO. Note: Health Gorilla posted a "Fraud Advisory: Fake Health Gorilla Job Offers" (Aug 19, 2026), so only trust replies from @healthgorilla.com. Company is in litigation with Epic.
 
 ## Email draft
 To: Ryan Smith
-Subject: Data gaps and care gaps
+Subject: AI Engineer reaching out about Health Gorilla's data platform
 
 Hi Ryan,
 
-Dr. Lane's post on data gaps stuck with me: in the UCSF study, billing data put colorectal screening at 61% and chart review moved it to 85%. That gap is the whole argument for complete records.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Health Gorilla's clinical data platform. Dr. Lane's November post on data gaps and care gaps stuck with me: in a UCSF study, billing data put colorectal screening at 61%, and chart review moved it to 85%. That gap is the whole argument for complete records.
 
-I've worked on the plumbing side of this. I built a Spark and Airflow ETL over HL7 FHIR data, and in my job as AI Engineer at Project 990 I raised an LLM pipeline's coverage from 50% to 93.5% mainly by adding backup data sources when the primary one came back empty.
+I built a Spark and Airflow ETL over HL7 FHIR data, and at Project 990 I raised an LLM pipeline's coverage from 50% to 93.5% mainly by adding backup data sources when the primary one came back empty.
 
-Congrats on the new role. Would you have 15 minutes to talk about engineering at Health Gorilla?
+Congrats on the CTO role. Would you have 15 minutes to talk about engineering at Health Gorilla?
 
 I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

@@ -6,21 +6,21 @@
 - Vedant's angle: Methix: LangChain assistant with RAG and an Azure SQL search tool over 200+ profiles; Project 990 LLM-as-judge.
 
 ## People
-- Ishan Gupta, Co-founder & CTO · LinkedIn: not found · source: https://getthecheckpod.substack.com/p/inside-juicebox-co-founder-ishan (email: pending Apollo)
+- Ishan Gupta, Co-founder & CTO · LinkedIn: not found · source: https://getthecheckpod.substack.com/p/inside-juicebox-co-founder-ishan (email: ishan@juicebox.ai, Apollo 2026-12-03)
 - Mike Anderson, VP of Engineering (joined Oct 2026) · LinkedIn: not found · source: https://juicebox.ai/blog/why-im-joining-juicebox-as-vp-of-engineering (email: pending Apollo)
 - Notes: CEO: David Paffenholz.
 
 ## Email draft
 To: Ishan Gupta
-Subject: Blends and ATS Intelligence
+Subject: AI Engineer reaching out about Juicebox's recruiting agents
 
 Hi Ishan,
 
-The Blends launch made sense to me, especially ATS Intelligence pulling the full Ashby or Greenhouse funnel, scorecards included, into the Agent. That's the data that tells you why a search worked.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Juicebox Agents. In November Juicebox launched Blends, and with ATS Intelligence the Agent now sees the full Ashby or Greenhouse funnel, scorecards included. That's the data that tells you why a search worked.
 
-I've built agents that need that kind of grounding. At Methix I made an assistant with LangChain that used RAG over 100+ documents and a tool to search 200+ artist profiles in Azure SQL. Today I'm an AI Engineer at Project 990, where an LLM-as-judge layer checks every output before it ships.
+I've built agents that need that kind of grounding. At Methix I made a LangChain assistant that used RAG over 100+ documents and a tool to search 200+ artist profiles in Azure SQL. At Project 990 an LLM-as-judge layer checks every output before it ships.
 
-Would you have 15 minutes to talk, or could you point me to Mike or whoever is hiring engineers?
+Would you have 15 minutes to talk, or could you point me to whoever is hiring engineers?
 
 I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

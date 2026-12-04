@@ -6,19 +6,19 @@
 - Vedant's angle: Multi-agent ticket resolution system: LangGraph, FastAPI, PostgreSQL job queue, human approval step.
 
 ## People
-- Dan Farrelly, CTO & Founder · LinkedIn: not found · source: https://inngest.com/about (email: not looked up, 2026-12-01)
+- Dan Farrelly, CTO & Founder · LinkedIn: not found · source: https://inngest.com/about (email: dan@inngest.com, Apollo 2026-12-03)
 - Duc Nguyen, Engineering Manager · LinkedIn: not found · source: https://inngest.com/about (email: pending Apollo)
 - Notes: CEO: Tony Holdstock-Brown.
 
 ## Email draft
 To: Dan Farrelly
-Subject: Sandboxes as durable steps
+Subject: AI Engineer reaching out about Inngest's durable workflows
 
 Hi Dan,
 
-The Sandboxes changelog had a neat design choice: every create, command, and destroy call is a durable step on the run trace. That's what I wanted last year and ended up building a rougher version of myself.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Inngest's durable execution platform. In October Inngest shipped Sandboxes, which start an isolated microVM from any function, and every create, command and destroy call becomes a durable step on the run trace. That's a clean way to make agent tool calls safe to retry.
 
-In a side project I built a multi-agent ticket resolution system with LangGraph and FastAPI, using a PostgreSQL job queue for retries and a human approval step before sensitive actions. Getting the queue right was most of the work. Today I'm an AI Engineer at Project 990, running an LLM pipeline on a GPU cluster.
+In a side project I built a multi-agent ticket resolution system with LangGraph and FastAPI, using a PostgreSQL job queue for retries and a human approval step before sensitive actions. Getting the queue right was most of the work.
 
 Would you be open to a 15-minute chat about engineering at Inngest?
 
@@ -34,3 +34,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-26 researched
 - 2026-12-01 enrichment: Apollo match found (CTO + Co-founder, Inngest) but the reveal stuck on Verifying at the daily limit; retry
 - 2026-12-01 Duc Nguyen note rewritten (old one claimed Vedant follows the changelog, which he never said)
+- 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

@@ -6,7 +6,7 @@
 - Vedant's angle: Healthcare ETL with Spark and Airflow on HL7 FHIR data; Project 990 batch LLM pipeline.
 
 ## People
-- Ludovic Dehon, Co-founder & CTO · LinkedIn: https://fr.linkedin.com/in/ludovic-dehon · source: https://kestra.io/about-us (email: pending Apollo)
+- Ludovic Dehon, Co-founder & CTO · LinkedIn: https://fr.linkedin.com/in/ludovic-dehon · source: https://kestra.io/about-us (email: not found in Apollo, 2026-12-03)
 - François Delbrayelle, Lead Software Engineer · LinkedIn: not found · source: https://kestra.io/about-us (email: pending Apollo)
 - Notes: CEO: Emmanuel Darras, https://fr.linkedin.com/in/emmanuel-darras. Check that a US-based role is possible.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-03 enrichment: no Apollo match for Ludovic Dehon

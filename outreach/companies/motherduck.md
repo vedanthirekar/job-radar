@@ -6,7 +6,7 @@
 - Vedant's angle: Methix: Azure OpenAI + LangChain assistant, Azure SQL tool over 200+ profiles, ~20% cost cut via model routing.
 
 ## People
-- Jordan Tigani, Co-founder ("chief duck-herder", CEO) · LinkedIn: not found · source: https://motherduck.com/about-us/ (email: pending Apollo)
+- Jordan Tigani, Co-founder ("chief duck-herder", CEO) · LinkedIn: not found · source: https://motherduck.com/about-us/ (email: not found in Apollo, 2026-12-03)
 - Jacob Matson, Author of the Azure post (title not confirmed) · LinkedIn: not found · source: https://www.motherduck.com/blog (email: pending Apollo)
 - Notes: No CTO found.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-03 enrichment: no Apollo match for Jordan Tigani

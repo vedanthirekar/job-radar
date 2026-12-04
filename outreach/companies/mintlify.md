@@ -6,19 +6,19 @@
 - Vedant's angle: YANCK no-code RAG chatbot builder (widget, iframe, REST API).
 
 ## People
-- Hahnbee Lee, Co-founder · LinkedIn: not found · source: https://ycombinator.com/companies/mintlify (email: pending Apollo)
+- Hahnbee Lee, Co-founder · LinkedIn: not found · source: https://ycombinator.com/companies/mintlify (email: hahnbee@mintlify.com, Apollo 2026-12-03)
 - Han Wang, Co-founder & CEO · LinkedIn: not found · source: https://ycombinator.com/companies/mintlify (email: pending Apollo)
 - Notes: No CTO title found. No engineer found.
 
 ## Email draft
 To: Hahnbee Lee
-Subject: Autopilot on release events
+Subject: AI Engineer reaching out about Mintlify's Autopilot
 
 Hi Hahnbee,
 
-I've been following Autopilot in your changelog. Turning it on by default for Pro this month, and letting it run on GitHub release events, means docs move with the code without anyone having to ask.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Mintlify's Autopilot, the agent that keeps docs up to date. In November Mintlify turned Autopilot on by default for Pro and let it run on GitHub release events, so docs move with the code without anyone having to ask.
 
-I built YANCK, a no-code RAG chatbot builder that turns a set of documents into a chatbot people can embed as a widget, iframe, or REST API, so stale docs are a problem I've hit directly. Today I'm an AI Engineer at Project 990, where an LLM pipeline with an LLM-as-judge layer writes mission statements for 175,000+ nonprofits.
+I built YANCK, a no-code RAG chatbot builder that turns a set of documents into a chatbot people can embed as a widget, iframe or REST API, so stale docs are a problem I've hit directly. At Project 990 I run an LLM pipeline with an LLM-as-judge layer.
 
 Would you be open to a 15-minute chat about engineering at Mintlify?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

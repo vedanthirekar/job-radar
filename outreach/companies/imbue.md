@@ -6,19 +6,19 @@
 - Vedant's angle: IU independent study: RL agents (Stable-Baselines3, RLlib) for CAGE Challenge 4; Project 990 GPU cluster with open-source models.
 
 ## People
-- Josh Albrecht, Co-founder & CTO (title confirmed as of 2024) · LinkedIn: not found · source: https://latent.space/wiki/josh-albrecht-c24a1c14/ (email: pending Apollo)
+- Josh Albrecht, Co-founder & CTO (title confirmed as of 2024) · LinkedIn: not found · source: https://latent.space/wiki/josh-albrecht-c24a1c14/ (email: josh@imbue.com, Apollo 2026-12-03)
 - Daniel Mewes, Engineer (Catalyst post author) · LinkedIn: not found · source: https://imbue.com/blog/2026-07-20-imbue-catalyst-nanochat (email: pending Apollo)
 - Notes: CEO: Kanjun Qiu.
 
 ## Email draft
 To: Josh Albrecht
-Subject: Catalyst and the nanochat runs
+Subject: AI Engineer reaching out about Imbue's research agents
 
 Hi Josh,
 
-Daniel's Catalyst post was fun to read: 340 experiments on nanochat and val_bpb still hadn't plateaued. Letting an agent run the research loop is something I've been curious about since grad school.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Imbue's research agents. Daniel Mewes's July post launching Imbue Catalyst, an open-source agent that runs AI model research through evolution, was fun to read: after 340 experiments on nanochat, it still hadn't plateaued.
 
-At Indiana University I trained RL agents with Stable-Baselines3 and RLlib for CAGE Challenge 4, a multi-agent cyber defense simulation, where most of my time went into running and comparing experiments. Today I'm an AI Engineer at Project 990, running an LLM pipeline on a GPU cluster with open-source models.
+At Indiana University I trained RL agents with Stable-Baselines3 and RLlib for CAGE Challenge 4, a multi-agent cyber defense simulation, and most of my time went into running and comparing experiments. Today I run an LLM pipeline on a GPU cluster with open-source models.
 
 Would you be open to a 15-minute chat about engineering at Imbue?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

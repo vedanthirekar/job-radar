@@ -6,19 +6,19 @@
 - Vedant's angle: Methix: LangChain assistant with tools including Azure SQL search over 200+ profiles.
 
 ## People
-- Sameer Al-Sakran, Co-Founder & CEO · LinkedIn: not found · source: https://www.metabase.com/blog/authors/sameer-al-sakran (email: pending Apollo)
+- Sameer Al-Sakran, Co-Founder & CEO · LinkedIn: not found · source: https://www.metabase.com/blog/authors/sameer-al-sakran (email: sameer@metabase.com, Apollo 2026-12-03)
 - Aleksandr Lesnenko, Engineer (MCP post author) · LinkedIn: not found · source: https://www.metabase.com/blog/mcp-tool-design-lessons (email: pending Apollo)
 - Notes: No CTO found.
 
 ## Email draft
 To: Sameer Al-Sakran
-Subject: 31 tools down to 24
+Subject: AI Engineer reaching out about Metabase's AI and MCP work
 
 Hi Sameer,
 
-Aleksandr's post on rebuilding the Metabase MCP server was useful to me, especially the call to ship 24 tools instead of the 31 a one-tool-per-kind design would give, and the note about tool description limits.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Metabase's AI features. Aleksandr Lesnenko's November post on rebuilding the Metabase MCP server was useful to me, especially the choice to ship 24 tools instead of the 31 a one-tool-per-kind design would have needed.
 
-I make the same tradeoffs in agents I build. At Methix, my LangChain assistant had tools including an Azure SQL search over 200+ artist profiles, and fewer, clearer tools worked better. In my job as AI Engineer at Project 990 I run an LLM pipeline with an LLM-as-judge layer.
+At Methix I built a LangChain assistant whose tools included an Azure SQL search over 200+ artist profiles, so deciding what each tool should do is something I've had to think through. At Project 990 I run an LLM pipeline with an LLM-as-judge layer.
 
 Would you have 15 minutes, or could you point me to whoever hires engineers on the AI side?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

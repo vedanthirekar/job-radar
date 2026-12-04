@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 backup data sources (50% to 93.5% coverage); Spark/Airflow FHIR ETL.
 
 ## People
-- Michel Tricot, CEO & Co-Founder · LinkedIn: not found · source: https://airbyte.com/about-us (email: pending Apollo)
+- Michel Tricot, CEO & Co-Founder · LinkedIn: not found · source: https://airbyte.com/about-us (email: michel.tricot@airbyte.com, Apollo 2026-12-03)
 - Rodi Reich-Zilberman, Engineer (author of the performance post) · LinkedIn: not found · source: https://airbyte.com/blog/speed-improvements (email: pending Apollo)
 - Notes: Co-founder Jean Lafleur, COO. No CTO found.
 
 ## Email draft
 To: Michel Tricot
-Subject: Connecting enterprise systems to AI
+Subject: AI Engineer reaching out about Airbyte's data infrastructure for AI
 
 Hi Michel,
 
-In the Airbyte 2.1 announcement you said you're building the infrastructure layer that connects enterprise systems to AI. I've been on the receiving end of that problem.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Airbyte's data infrastructure for AI. When you announced Airbyte 2.1 in June, you said Airbyte is building the infrastructure layer that connects enterprise systems to AI. I've been on the receiving end of that problem.
 
-As AI Engineer at Project 990, I run an LLM pipeline that writes mission statements for 175,000+ nonprofits from IRS filings. Coverage went from 50% to 93.5% mostly by adding backup data sources when a filing was missing a field, which taught me how much the model depends on the data movement in front of it.
+My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings. Coverage went from 50% to 93.5% mostly by adding backup data sources when a filing was missing a field, which taught me how much the model depends on the data movement in front of it.
 
 Would you have 15 minutes, or could you point me to the right engineering lead?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

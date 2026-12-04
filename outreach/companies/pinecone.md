@@ -6,7 +6,7 @@
 - Vedant's angle: Methix RAG over 100+ documents; YANCK no-code RAG chatbot builder.
 
 ## People
-- Ram Sriharsha, CTO · LinkedIn: not found · source: https://linearb.io/dev-interrupted/podcast/timelessness-of-vector-databases-pinecone (email: pending Apollo)
+- Ram Sriharsha, CTO · LinkedIn: not found · source: https://linearb.io/dev-interrupted/podcast/timelessness-of-vector-databases-pinecone (email: not found in Apollo, 2026-12-03)
 - Notes: CEO: Ash Ashutosh (since Sep 2025); founder Edo Liberty is Chief Scientist. No engineer found. Size may be above 200; check in Apollo.
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-03 enrichment: no Apollo match for Ram Sriharsha
