@@ -26,7 +26,7 @@ I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
-- Jeremiah Stone (277 chars): Hi Jeremiah, the October MCP Server tools that let agents diagnose pipeline failures in SnapLogic caught my eye. I'm an AI Engineer at Project 990 and built a LangGraph multi-agent system with human approval for risky actions. Open to a quick chat about SnapLogic's agent work?
+- Jeremiah Stone (279 chars): Hi Jeremiah, SnapLogic's October MCP Server tools that let agents diagnose pipeline failures are a smart addition. I'm an AI Engineer at Project 990 and built a LangGraph multi-agent system with human approval for risky actions. Open to a quick chat about SnapLogic's agent work?
 
 ## Log
 - 2026-12-03 researched

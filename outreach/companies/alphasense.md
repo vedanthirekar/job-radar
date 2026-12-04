@@ -27,8 +27,8 @@ I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
-- Raj Neervannan (265 chars): Hi Raj, Channel Check Intelligence linking every claim to its source transcript is the kind of grounding I care about. I'm an AI Engineer at Project 990 running LLM pipelines over IRS filings with an LLM-as-judge eval layer. Open to a quick chat about SuperAnalyst?
-- Joseph Rozenfeld (280 chars): Hi Joseph, the SuperAnalyst launches at AlphaSummit, especially claims linked to source transcripts, caught my eye. I'm an AI Engineer at Project 990 running LLM pipelines with an LLM-as-judge eval layer. Would you point me to the right person on AlphaSense's AI engineering team?
+- Raj Neervannan (253 chars): Hi Raj, Channel Check Intelligence linking every claim to its source transcript is a strong design choice. I'm an AI Engineer at Project 990 running LLM pipelines over IRS filings with an LLM-as-judge eval layer. Open to a quick chat about SuperAnalyst?
+- Joseph Rozenfeld (289 chars): Hi Joseph, the SuperAnalyst launches at AlphaSummit, especially claims linked to source transcripts, are a strong direction. I'm an AI Engineer at Project 990 running LLM pipelines with an LLM-as-judge eval layer. Would you point me to the right person on AlphaSense's AI engineering team?
 
 ## Log
 - 2026-12-03 researched

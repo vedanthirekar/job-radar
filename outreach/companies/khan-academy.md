@@ -28,7 +28,7 @@ Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
 - Paul Morgan (275 chars): Hi Paul, Khanmigo drawing interactive diagrams with Gemini when a student needs a visual is a great step past text-only tutoring. I'm an AI Engineer at Project 990 running LLM pipelines with an LLM-as-judge eval layer for 175k nonprofits. Open to a quick chat about Khanmigo?
-- Shawn Jansepar (269 chars): Hi Shawn, I saw your talk on scaling Khanmigo, and the new Gemini interactive diagrams look like a big step. I'm an AI Engineer at Project 990 running LLM pipelines with an eval layer for 175k nonprofits. If I'd fit, would you refer me or point me to the right manager?
+- Shawn Jansepar (284 chars): Hi Shawn, Khanmigo drawing interactive Gemini diagrams when a student needs a visual is a big step past text-only tutoring. I'm an AI Engineer at Project 990 running LLM pipelines with an eval layer for 175k nonprofits. If I'd fit, would you refer me or point me to the right manager?
 
 ## Log
 - 2026-12-03 researched

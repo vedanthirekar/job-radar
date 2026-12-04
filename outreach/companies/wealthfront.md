@@ -16,7 +16,7 @@ Subject: AI Engineer reaching out about Wealthfront's MCP server work
 
 Hi Julien,
 
-I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Wealthfront's AI and MCP projects. In November Calvin Li wrote about building Wealthfront's public MCP server, which lets AI apps read a user's balances, holdings and tax lots. His point that tools shaped around user questions, like "open tax lots," work better for agents than tools shaped around data stuck with me.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Wealthfront's AI and MCP projects. In November Calvin Li wrote about building Wealthfront's public MCP server, which lets AI apps read a user's balances, holdings and tax lots. His point was that tools shaped around user questions, like "open tax lots," work better for agents than tools shaped around data.
 
 At Methix I built an assistant with Azure OpenAI and LangChain whose tools included a SQL search over 200+ artist profiles: the same problem of giving a model tools over real user data.
 
@@ -27,8 +27,8 @@ I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
-- Julien Wetterwald (266 chars): Hi Julien, I read Calvin Li's post on Wealthfront's public MCP server, especially the point about shaping tools around what users ask. I'm an AI Engineer at Project 990 and built a tool-using LLM assistant at Methix. Open to a quick chat about Wealthfront's AI work?
-- Calvin Li (287 chars): Hi Calvin, your post on building Wealthfront's MCP server was useful, especially the "accountId" field description story. I'm an AI Engineer at Project 990 and built a tool-using LLM assistant at Methix. If I'd fit Wealthfront's team, would you refer me or point me to the right manager?
+- Julien Wetterwald (261 chars): Hi Julien, Calvin Li's post on Wealthfront's public MCP server makes a practical point about shaping tools around what users ask. I'm an AI Engineer at Project 990 and built a tool-using LLM assistant at Methix. Open to a quick chat about Wealthfront's AI work?
+- Calvin Li (297 chars): Hi Calvin, your post on building Wealthfront's MCP server, including the "accountId" field description story, was a practical read. I'm an AI Engineer at Project 990 and built a tool-using LLM assistant at Methix. If I'd fit Wealthfront's team, would you refer me or point me to the right manager?
 
 ## Log
 - 2026-12-03 researched
