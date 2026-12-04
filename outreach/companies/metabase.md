@@ -27,9 +27,10 @@ I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
-- Sameer Al-Sakran (171 chars): Hi Sameer, the MCP rebuild post, 31 tools down to 24, matched what I learned building LangChain agents at Methix. I'm an AI Engineer at Project 990. Would love to connect.
+- Sameer Al-Sakran (237 chars): Hi Sameer, the MCP rebuild post, shipping 24 tools instead of 31, was a practical read. I built LangChain agents with SQL tools at Methix and I'm an AI Engineer at Project 990. Would love to connect and hear how Metabase hires engineers.
 - Aleksandr Lesnenko (188 chars): Hi Aleksandr, your MCP tool design post was one of the most practical I've read. I build agents and LLM pipelines at Project 990. Open to connecting, and maybe a referral if there's a fit?
 
 ## Log
 - 2026-11-26 researched
 - 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created
+- 2026-12-03 Sameer Al-Sakran LinkedIn note rewritten (old one claimed something Vedant never said)

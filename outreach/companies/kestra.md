@@ -27,9 +27,10 @@ I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
-- Ludovic Dehon (190 chars): Hi Ludovic, François's post on scripts vs plugins nailed a pain I've had in Airflow. I've built Spark/Airflow ETL on FHIR data and a batch LLM pipeline at Project 990. Would love to connect.
+- Ludovic Dehon (219 chars): Hi Ludovic, François's post on why a script is not a plugin was a sharp read. I've built Spark/Airflow ETL on FHIR data and a batch LLM pipeline at Project 990. Would love to connect and hear how Kestra hires engineers.
 - François Delbrayelle (216 chars): Hi François, your post on why a script is not a plugin was great, the JSON Schema check especially. I build Airflow ETL and LLM pipelines at Project 990. Open to connecting, and maybe a referral if there's a US role?
 
 ## Log
 - 2026-11-26 researched
 - 2026-12-03 enrichment: no Apollo match for Ludovic Dehon
+- 2026-12-03 Ludovic Dehon LinkedIn note rewritten (old one claimed something Vedant never said)

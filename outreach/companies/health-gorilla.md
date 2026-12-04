@@ -28,8 +28,9 @@ Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
 - Ryan Smith (215 chars): Hi Ryan, congrats on the CTO role. Dr. Lane's post on data gaps vs care gaps was a strong case for complete records. I've built Spark/Airflow ETL on FHIR data and LLM pipelines at Project 990. Would love to connect.
-- Carolyn Groessl (248 chars): Hi Carolyn, I've been reading the Health Gorilla developer changelog. I built a Spark/Airflow ETL on HL7 FHIR data and work as an AI Engineer at Project 990. Would you be open to connecting, and maybe pointing me to the right person on engineering?
+- Carolyn Groessl (233 chars): Hi Carolyn, I'm an AI Engineer at Project 990 and built a Spark/Airflow ETL on HL7 FHIR data, close to what Health Gorilla's platform handles. Would you be open to connecting, and maybe pointing me to the right person on engineering?
 
 ## Log
 - 2026-11-26 researched
 - 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created
+- 2026-12-03 Carolyn Groessl LinkedIn note rewritten (old one claimed something Vedant never said)
