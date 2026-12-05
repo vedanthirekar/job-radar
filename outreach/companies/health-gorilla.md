@@ -34,3 +34,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-26 researched
 - 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created
 - 2026-12-03 Carolyn Groessl LinkedIn note rewritten (old one claimed something Vedant never said)
+- 2026-12-04 email sent (confirmed in Gmail Sent)

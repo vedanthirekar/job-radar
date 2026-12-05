@@ -12,7 +12,7 @@ Column,1,ashby:column,researched,,
 Comet,1,greenhouse:comet,sent,2026-12-02,batch 2026-11-26; Nimrod Lahav
 Cube,1,ashby:cube,sent,2026-12-02,batch 2026-11-26; Pavel Tiunov
 DailyPay,1,ashby:dailypay,skipped,,no Apollo match under 500 employees
-Develop Health,1,ashby:develop-health,drafted,,batch 2026-11-26; Mel van Londen
+Develop Health,1,ashby:develop-health,sent,2026-12-04,batch 2026-11-26; Mel van Londen
 Fathom,1,ashby:fathom,skipped,,no Apollo match under 500 employees
 Filevine,1,lever:filevine,skipped,,no Apollo match under 500 employees
 FlutterFlow,1,ashby:flutterflow,researched,,batch 2026-11-28; Alex Greaves
@@ -22,9 +22,9 @@ Gradient AI,1,greenhouse:gradientai,researched,,batch 2026-11-26; Stan Smith
 Grafana Labs,1,greenhouse:grafanalabs,skipped,,no Apollo match under 500 employees
 Greenhouse,1,greenhouse:greenhouse,skipped,,no Apollo match under 500 employees
 Hex,1,ashby:hex,sent,2026-12-02,batch 2026-11-26; Caitlin Colgrove
-Imbue,1,greenhouse:imbue,drafted,,batch 2026-11-26; Josh Albrecht
+Imbue,1,greenhouse:imbue,sent,2026-12-04,batch 2026-11-26; Josh Albrecht
 InfluxData,1,ashby:influxdata,researched,,batch 2026-11-28; Paul Dix
-Inngest,1,ashby:inngest,drafted,,batch 2026-11-26; Dan Farrelly
+Inngest,1,ashby:inngest,sent,2026-12-04,batch 2026-11-26; Dan Farrelly
 Loadsmart,1,lever:loadsmart,skipped,,no Apollo match under 500 employees
 LogRocket,1,lever:logrocket,researched,,batch 2026-11-28; Matt Arbesfeld
 Make,1,greenhouse:make,skipped,,no Apollo match under 500 employees
@@ -65,13 +65,13 @@ Found,2,greenhouse:found,skipped,,2026-11-30 no Apollo match under 500 employees
 Foundry,2,greenhouse:foundry,researched,,
 Honeycomb,2,greenhouse:honeycomb,researched,,batch 2026-11-27; Charity Majors
 Hyperproof,2,greenhouse:hyperproof,researched,,batch 2026-11-28; Dave Brennen
-Juicebox,2,ashby:juicebox,drafted,,batch 2026-11-26; Ishan Gupta
+Juicebox,2,ashby:juicebox,sent,2026-12-04,batch 2026-11-26; Ishan Gupta
 Keebler Health,2,ashby:keebler-health,skipped,,no hook in last 6 months (latest Apr 2026 Series A)
 Khan Academy,2,greenhouse:khanacademy,researched,,batch 2026-12-03; Paul Morgan
 Lightning AI,2,greenhouse:lightningai,researched,,batch 2026-11-27; Saurabh Giri
 Lithic,2,greenhouse:lithic,researched,,batch 2026-11-28; Jason Kruse
-Metabase,2,lever:metabase,drafted,,batch 2026-11-26; Sameer Al-Sakran
-Mintlify,2,ashby:mintlify,drafted,,batch 2026-11-26; Hahnbee Lee
+Metabase,2,lever:metabase,sent,2026-12-04,batch 2026-11-26; Sameer Al-Sakran
+Mintlify,2,ashby:mintlify,sent,2026-12-04,batch 2026-11-26; Hahnbee Lee
 Openly,2,ashby:openly,researched,,
 Pacaso,2,greenhouse:pacaso,skipped,,"Skipped: luxury home co-ownership/real estate company, not a software product; no recent engineering hook (2026 news is homes, credit facility, partnerships)"
 Poolside,2,ashby:poolside,researched,,batch 2026-11-28; Eiso Kant
@@ -93,7 +93,7 @@ Cooper AI,3,ashby:cooper-ai,skipped,,no Apollo match under 500 employees
 Descript,3,greenhouse:descript,researched,,batch 2026-11-28; Laura Burkhauser
 Ethos,3,greenhouse:ethos,skipped,,no Apollo match under 500 employees
 Gorgias,3,ashby:gorgias,researched,,
-Health Gorilla,3,ashby:healthgorilla,drafted,,batch 2026-11-26; Ryan Smith
+Health Gorilla,3,ashby:healthgorilla,sent,2026-12-04,batch 2026-11-26; Ryan Smith
 Hightouch,3,ashby:hightouch,skipped,,no Apollo match under 500 employees
 Ladder,3,ashby:ladder,skipped,,2026-11-30 no Apollo match under 500 employees
 LaunchDarkly,3,greenhouse:launchdarkly,skipped,,no Apollo match under 500 employees
@@ -107,7 +107,7 @@ Redis,3,ashby:redis,skipped,,2026-12-03 no Apollo match under 500 employees
 Shield AI,3,greenhouse:shield,skipped,,2026-12-03 no Apollo match under 500 employees
 Tia,3,greenhouse:tia,skipped,,"healthcare provider, not a software company"
 WorkOS,3,ashby:workos,researched,,batch 2026-11-27; Michael Grinich
-Anterior,4,ashby:anterior,drafted,,batch 2026-11-26; Abdel Mahmoud
+Anterior,4,ashby:anterior,sent,2026-12-04,batch 2026-11-26; Abdel Mahmoud
 Astronomer,4,ashby:astronomer,skipped,,no Apollo match under 500 employees
 At Bay,4,greenhouse:atbay,researched,,2026-11-30 batch; companies/at-bay.md
 Descope,4,greenhouse:descope,researched,,batch 2026-11-27; Slavik Markovich
@@ -194,7 +194,7 @@ Planet Labs PBC,8,greenhouse:planetlabs,skipped,,2026-12-03 no Apollo match unde
 "Platform Science, Inc.",8,greenhouse:platformscience,skipped,,no Apollo match under 500 employees (only LATAM/EU entities)
 "Rescale, Inc.",8,ashby:rescale,sent,2026-11-30,batch 2026-11-29; Adam McKenzie
 "Revenue Analytics, Inc.",8,lever:revenueanalytics,researched,,batch 2026-11-29; Gotham Majumdar
-Rillet,8,ashby:rillet,drafted,,batch 2026-11-26; Stelios Modes
+Rillet,8,ashby:rillet,sent,2026-12-04,batch 2026-11-26; Stelios Modes
 "Rocket Lawyer, Inc.",8,greenhouse:rocketlawyer,researched,,Online legal services + AI legal help; hook Oct 2026 Claude MCP connector
 Tanium Inc.,8,greenhouse:tanium,skipped,,2026-12-03 no Apollo match under 500 employees
 "Trepp, Inc.",8,greenhouse:trepp,skipped,,no real hook from last 6 months; now Fitch subsidiary
@@ -245,7 +245,7 @@ Speakeasy,9,ashby:speakeasy,researched,,batch 2026-11-27; Sagar Batchu
 StackAdapt US Inc.,9,greenhouse:stackadapt,skipped,,no Apollo match under 500 employees
 Suno,9,ashby:suno,skipped,,no Apollo match in 1-500 employee range
 "Topaz Labs, Inc.",9,lever:topazlabs,skipped,,"2026-11-30 acquired by Adobe (closed Sep 23, 2026)"
-Airbyte,10,ashby:airbyte,drafted,,batch 2026-11-26; Michel Tricot
+Airbyte,10,ashby:airbyte,sent,2026-12-04,batch 2026-11-26; Michel Tricot
 "Allegiant Air, LLC",10,lever:allegiantair,skipped,,2026-12-03 no Apollo match under 500 employees
 AXS Group LLC,10,greenhouse:axs,skipped,,2026-12-03 no Apollo match under 500 employees
 "Bolster, Inc.",10,lever:bolster,skipped,,2026-11-30 no Apollo match under 500 employees
