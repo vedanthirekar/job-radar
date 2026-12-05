@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 LLM pipeline at scale with an LLM-as-judge layer scoring outputs.
 
 ## People
-- Dylan Babbs, Co-founder & CTO · LinkedIn: not found · source: https://doublediamondnyc.substack.com/p/dylan-babbs-co-founder-and-cto-of-profound (email: pending Apollo)
+- Dylan Babbs, Co-founder & CTO · LinkedIn: not found · source: https://doublediamondnyc.substack.com/p/dylan-babbs-co-founder-and-cto-of-profound (email: not found in Apollo, 2026-12-04)
 - Notes: CEO: James Cadwallader (quoted in the Index release).
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-04 enrichment: no Apollo match for Dylan Babbs

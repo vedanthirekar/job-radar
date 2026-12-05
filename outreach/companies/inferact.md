@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 runs open-source models (Mistral, Gemma) on a GPU cluster at batch scale for 175,000+ nonprofits.
 
 ## People
-- Woosuk Kwon, Co-founder & CTO · LinkedIn: not found · source: https://lsvp.com/company/vllm-inferact/ (email: pending Apollo)
+- Woosuk Kwon, Co-founder & CTO · LinkedIn: not found · source: https://lsvp.com/company/vllm-inferact/ (email: woosuk@inferact.ai, Apollo 2026-12-04)
 - Simon Mo, Co-founder & CEO · LinkedIn: not found · source: https://lsvp.com/company/vllm-inferact/ (email: pending Apollo)
 - Notes: Other co-founders: Kaichao You (Chief Scientist), Roger Wang. Raised $150M seed in Jan 2026 (https://techcrunch.com/2026/01/22/inference-startup-inferact-lands-150m-to-commercialize-vllm/). No engineer author found; the TorchTPU post is credited to "Inferact and Google Teams".
 
 ## Email draft
 To: Woosuk Kwon
-Subject: vLLM TorchTPU as an out-of-tree plugin
+Subject: AI Engineer reaching out about Inferact's vLLM work
 
 Hi Woosuk,
 
-The vLLM TorchTPU post made a choice I liked: TPU support ships as an out-of-tree platform plugin, so the scheduler, KV cache manager, and API server stay plain upstream vLLM. Users keep one engine while the hardware underneath changes.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on vLLM at Inferact. In October the vLLM TorchTPU post added Google TPU support as an out-of-tree platform plugin, so the scheduler, KV cache manager and API server stay plain upstream vLLM. Users keep one engine while the hardware underneath changes.
 
-I'm an AI Engineer at Project 990. I run open-source models like Mistral and Gemma on a GPU cluster to write mission statements for 175,000+ nonprofits from IRS filings, so I see the serving layer's behavior at batch scale from the user side.
+I run open-source models like Mistral and Gemma on a GPU cluster to write mission statements for 175,000+ nonprofits from IRS filings, so I see the serving layer's behavior at batch scale from the user side.
 
 Would you be open to a 15-minute chat about engineering roles at Inferact?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-04 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

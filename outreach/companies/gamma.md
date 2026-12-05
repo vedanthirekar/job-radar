@@ -6,18 +6,18 @@
 - Vedant's angle: Methix RAG assistant and routing simple requests to a cheaper model (about 20% Azure cost cut).
 
 ## People
-- James Fox, Co-founder & CTO · LinkedIn: https://www.linkedin.com/in/james-f-fox · source: https://siliconvalleyinvestclub.com/companies/gamma/team/james-fox/ (email: pending Apollo)
+- James Fox, Co-founder & CTO · LinkedIn: https://www.linkedin.com/in/james-f-fox · source: https://siliconvalleyinvestclub.com/companies/gamma/team/james-fox/ (email: james.fox@gamma.app, Apollo 2026-12-04)
 - Notes: CEO: Grant Lee (https://thenextweb.com/news/gamma-grant-lee-profitable-ai-startup). Co-founder: Jon Noronha (https://team.gamma.app/leadership).
 
 ## Email draft
 To: James Fox
-Subject: The question-asking agent in Gamma 5
+Subject: AI Engineer reaching out about Gamma's AI agent
 
 Hi James,
 
-Gamma 5 has an agent that works through an idea by asking questions and keeps context across edits, plus connectors that pull in Slack threads and Granola transcripts. Running all that on every frontier and image model under the hood sounds like a routing problem as much as a design one.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Gamma's AI agent. Gamma 5, launched in October, has an agent that works through an idea by asking questions and keeps context across edits, plus connectors that pull in Slack threads and Granola transcripts. Running all that on every frontier and image model sounds like a routing problem as much as a design one.
 
-At Methix last year I built a RAG assistant for music artists on Azure OpenAI, and sending simple requests to a cheaper model cut our costs about 20%. Now I'm an AI Engineer at Project 990.
+At Methix I built a RAG assistant on Azure OpenAI, and sending simple requests to a cheaper model cut our costs about 20%.
 
 Would you be open to a 15-minute chat about engineering roles at Gamma?
 
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-04 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

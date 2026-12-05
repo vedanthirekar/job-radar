@@ -6,18 +6,18 @@
 - Vedant's angle: Project 990 LLM-as-judge evaluation layer (measuring output quality before shipping).
 
 ## People
-- Hassaan Raza, Co-founder & CEO · LinkedIn: not found · source: https://ycombinator.com/companies/tavus (email: pending Apollo)
+- Hassaan Raza, Co-founder & CEO · LinkedIn: not found · source: https://ycombinator.com/companies/tavus (email: hassaan@tavus.io, Apollo 2026-12-04)
 - Notes: No CTO found. Co-founder & COO: Quinn Favret. Research leads named in the Griffin release: Ioannis Patras, Maja Pantic. Under 100 people, so CEO is the contact.
 
 ## Email draft
 To: Hassaan Raza
-Subject: Griffin and the 48%
+Subject: AI Engineer reaching out about Tavus's conversational video AI
 
 Hi Hassaan,
 
-Griffin's research preview had a number I keep thinking about: 48% of people in your live study thought they were talking to a real person. I also liked that Griffin-Lite stays with trusted testers while you build disclosure and safety checks.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Tavus's conversational video models. In October Tavus introduced Griffin, a full-duplex video model, and 48% of people in your live study thought they were talking to a real person. I also liked that Griffin-Lite stays with trusted testers while you build disclosure and safety checks.
 
-I'm an AI Engineer at Project 990. My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer decides which outputs are good enough to ship. Measuring quality is the part of your work I'd most like to help with.
+My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer decides which outputs are good enough to ship. Measuring quality is the part of your work I'd most like to help with.
 
 Would you be open to a 15-minute chat, or could you point me to the right person?
 
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-04 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

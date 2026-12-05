@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 LLM-as-judge scoring each output; funder-search web app (Flask, React).
 
 ## People
-- Jeffrey Li, Co-founder (CTO not confirmed) · LinkedIn: not found · source: https://www.felicis.com/blog/investing-in-paraform (email: pending Apollo)
+- Jeffrey Li, Co-founder (CTO not confirmed) · LinkedIn: not found · source: https://www.felicis.com/blog/investing-in-paraform (email: jeffrey@paraform.com, Apollo 2026-12-04)
 - John Kim, Co-founder & CEO · LinkedIn: not found · source: https://techcrunch.com/2024/04/15/paraform-a-recruiting-platform-that-connects-recruiters-and-startups-raises-funding (email: pending Apollo)
 - Notes: Blog posts signed "John and Jeff, Founders." No engineer found.
 
 ## Email draft
 To: Jeffrey Li
-Subject: Hiring Intelligence
+Subject: AI Engineer reaching out about Paraform's hiring agents
 
 Hi Jeff,
 
-Your Hiring Intelligence post explained it well: learning from real accept and reject reasons instead of keywords, so the shortlist gets better with each hire. Using those reasons as signal is the interesting part to me.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Paraform's hiring agents. In August Paraform introduced Hiring Intelligence, a data layer under its agents that learns from real accept and reject reasons instead of keywords, so the shortlist gets better with each hire. Using those reasons as signal is the interesting part to me.
 
-I work on a similar loop. As AI Engineer at Project 990 I run an LLM pipeline that writes mission statements for 175,000+ nonprofits, with an LLM-as-judge layer scoring each output, and I build the funder-search web app in Flask and React that sits on top of it.
+I work on a similar loop. My LLM pipeline writes mission statements for 175,000+ nonprofits with an LLM-as-judge layer scoring each output, and I build the funder-search web app in Flask and React that sits on top of it.
 
 Would you be open to a 15-minute chat about engineering at Paraform?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-04 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

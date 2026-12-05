@@ -6,19 +6,19 @@
 - Vedant's angle: Multi-agent ticket resolution system on a PostgreSQL job queue, plus Project 990 GPU cluster LLM pipeline.
 
 ## People
-- David Zhao, Co-founder & CTO · LinkedIn: not found · source: https://theorg.com/org/livekit/org-chart/david-zhao (email: pending Apollo)
+- David Zhao, Co-founder & CTO · LinkedIn: not found · source: https://theorg.com/org/livekit/org-chart/david-zhao (email: dz@livekit.io, Apollo 2026-12-04)
 - Shivansh Vij, founder of Loophole Labs, now leading that team at LiveKit · LinkedIn: not found · source: https://fortune.com/press-releases/livekit-acquires-loophole-labs-ai-agent-infrastructure-2026-09-24/ (email: pending Apollo)
 - Notes: CEO: Russ d'Sa. Raised $100M Series C at $1B valuation (Jan 2026).
 
 ## Email draft
 To: David Zhao
-Subject: Agent cold starts after Loophole Labs
+Subject: AI Engineer reaching out about LiveKit's agent infrastructure
 
 Hi David,
 
-The Loophole Labs news caught my eye, especially the goal of getting agent startup under three seconds so customers stop paying for idle agents. Using Substrate to move running workloads between machines is a neat way to get there.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on LiveKit's agent infrastructure. When LiveKit acquired Loophole Labs in September, the goal stood out: use their Substrate hypervisor, which moves running workloads between machines, to get agent startup under three seconds so customers stop paying for idle agents.
 
-I'm an AI Engineer at Project 990, running an LLM pipeline on a GPU cluster for 175,000+ nonprofits. I also built a multi-agent ticket system on a PostgreSQL job queue, so agent infrastructure is the part of the stack I most want to work on.
+My LLM pipeline runs on a GPU cluster for 175,000+ nonprofits, and I built a multi-agent ticket system on a PostgreSQL job queue, so agent infrastructure is the part of the stack I most want to work on.
 
 Would you be open to a 15-minute chat about engineering roles at LiveKit?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-04 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

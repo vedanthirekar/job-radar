@@ -6,19 +6,19 @@
 - Vedant's angle: multi-agent ticket resolution project (LangGraph, PostgreSQL job queue, human approval), where agents mostly wait on model calls; plus the Project 990 GPU pipeline.
 
 ## People
-- Akshat Bubna, Co-founder & CTO · LinkedIn: not found · source: https://latent.space/wiki/akshat-bubna-6d4b6f6d/ (email: pending Apollo)
+- Akshat Bubna, Co-founder & CTO · LinkedIn: not found · source: https://latent.space/wiki/akshat-bubna-6d4b6f6d/ (email: akshat@modal.com, Apollo 2026-12-04)
 - Kevin Yang, Engineer (author of the Sandbox bursting post) · LinkedIn: not found · source: https://modal.com/blog/sandbox-bursting (email: pending Apollo)
 - Notes: CEO: Erik Bernhardsson (https://modal.com/company).
 
 ## Email draft
 To: Akshat Bubna
-Subject: Burst, don't reserve
+Subject: AI Engineer reaching out about Modal's Sandboxes
 
 Hi Akshat,
 
-Kevin Yang's post on Sandbox bursting had a striking number: a typical Sandbox spends more than half its life under 6% of peak CPU. For agents waiting on model calls, reserving is the wrong default.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Modal's Sandboxes and agent infrastructure. Kevin Yang's November post on Sandbox bursting had a striking number: a typical Sandbox spends more than half its life under 6% of peak CPU, so Sandboxes now start small and burst up to 16 cores. For agents waiting on model calls, that's the right default.
 
-I'm an AI Engineer at Project 990, running an LLM pipeline on a GPU cluster that writes mission statements for 175,000+ nonprofits. On the side I built a multi-agent ticket resolution system on a PostgreSQL job queue, and its agents sit idle most of the time, waiting on the model or a human approval.
+My LLM pipeline runs on a GPU cluster for 175,000+ nonprofits. I also built a multi-agent ticket resolution system on a PostgreSQL job queue, where agents spend much of their time waiting on the model or a human approval.
 
 Would you be open to a 15-minute chat about engineering roles at Modal?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-04 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 LLM-as-judge layer deciding which open-source model outputs ship.
 
 ## People
-- Amir Haghighat, Co-founder & CTO · LinkedIn: not found · source: https://latent.space/wiki/amir-haghighat/ (email: pending Apollo)
+- Amir Haghighat, Co-founder & CTO · LinkedIn: not found · source: https://latent.space/wiki/amir-haghighat/ (email: amir@baseten.co, Apollo 2026-12-04)
 - Charles O'Neill, Baseten Research (co-author of the Harvey legal agents post and the bison-1 post) · LinkedIn: not found · source: https://www.baseten.co/blog (author listing on "Open-weight models beat the closed frontier on legal tasks with Harvey") (email: pending Apollo)
 - Notes: CEO: Tuhin Srivastava. Raised $1.5B Series F at $13B in June 2026 and says it is hiring (https://baseten.co/blog/announcing-our-series-f/).
 
 ## Email draft
 To: Amir Haghighat
-Subject: The rubric-only reward in the Harvey legal agent work
+Subject: AI Engineer reaching out about Baseten's inference and research work
 
 Hi Amir,
 
-The Harvey and Baseten Research legal agents post stood out because the reward was rubric-only: an LLM judge grading each rollout against expert criteria. That took Qwen3.5-9B from 42.5% to 63.0% on criterion pass rate.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Baseten's inference and post-training work. In May, Baseten Research and Harvey post-trained an open model for legal agents using a rubric-only reward, where an LLM judge grades each rollout against expert criteria. That took Qwen3.5-9B from 42.5% to 63.0% on criterion pass rate.
 
-I'm an AI Engineer at Project 990. My pipeline runs open-source models on a GPU cluster to write mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer decides which outputs ship. I keep working on the question your team faced: does the judge agree with the experts?
+My pipeline runs open-source models on a GPU cluster to write mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer decides which outputs ship, so how far to trust the judge is a question I deal with too.
 
 Would you be open to a 15-minute chat about engineering roles at Baseten?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-04 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

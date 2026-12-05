@@ -6,19 +6,19 @@
 - Vedant's angle: healthcare ETL side project (Spark, Airflow, HL7 FHIR data) plus the Project 990 LLM pipeline.
 
 ## People
-- Saurabh Giri, Chief Product & Technology Officer · LinkedIn: not found · source: https://www.businesswire.com/news/home/20260121371691/en/Lightning-AI-and-Voltage-Park-Complete-Merger-to-Create-the-First-Cloud-Built-for-AI (email: pending Apollo)
+- Saurabh Giri, Chief Product & Technology Officer · LinkedIn: not found · source: https://www.businesswire.com/news/home/20260121371691/en/Lightning-AI-and-Voltage-Park-Complete-Merger-to-Create-the-First-Cloud-Built-for-AI (email: saurabh.giri@lightning.ai, Apollo 2026-12-04)
 - Engineer: not found
 - Notes: CEO: William Falcon. Former CTO Luca Antiga was named CTO of Domyn in April 2026 (https://www.domyn.com/news/orobix-joins-domyn-to-build-a-european-ai-leader-luca-antiga-named-cto), so Saurabh Giri is the technical lead to contact. President: Ozan Kaya.
 
 ## Email draft
 To: Saurabh Giri
-Subject: Kanza's clinical reasoning on GraphN
+Subject: AI Engineer reaching out about Lightning AI's GraphN platform
 
 Hi Saurabh,
 
-In the Kanza AI launch, you said Kanza's moat is its data access, knowledge graph, and reasoning layer, with GraphN as the layer that takes it to production. Clinical data is where that is hardest to get right.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Lightning AI's GraphN agentic platform. When Kanza AI's clinical reasoning system went live on GraphN in June, you said Kanza's moat is its data access, knowledge graph and reasoning layer, with GraphN as the layer that takes it to production. Clinical data is where that is hardest to get right.
 
-I built a healthcare ETL pipeline with Spark and Airflow on HL7 FHIR data as a side project. Today I'm an AI Engineer at Project 990, where my LLM pipeline runs on a GPU cluster and writes mission statements for 175,000+ nonprofits from IRS filings.
+I built a healthcare ETL pipeline with Spark and Airflow on HL7 FHIR data, and at Project 990 my LLM pipeline runs on a GPU cluster and writes mission statements for 175,000+ nonprofits from IRS filings.
 
 Would you be open to a 15-minute chat about engineering roles at Lightning AI?
 
@@ -31,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-04 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

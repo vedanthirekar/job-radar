@@ -49,7 +49,7 @@ Titan,1,ashby:titan,skipped,,2026-11-30 no Apollo match under 500 employees
 Treasury Prime,1,greenhouse:treasuryprime,skipped,,"newest hook May 20 2026, outside 6-month window"
 Tutor Intelligence,1,ashby:tutor-intelligence,skipped,,no Apollo match in 1-500 employee range
 Unit,1,ashby:unit,researched,,batch 2026-11-28; Doron Somech
-Warp,1,greenhouse:warp,researched,,batch 2026-11-27; Zach Lloyd
+Warp,1,greenhouse:warp,drafted,,batch 2026-11-27; Zach Lloyd
 Wealthsimple,1,ashby:wealthsimple,skipped,,no Apollo match under 500 employees
 15Five,2,lever:15five,researched,,
 Arch,2,ashby:arch,skipped,,no Apollo match under 500 employees
@@ -68,7 +68,7 @@ Hyperproof,2,greenhouse:hyperproof,researched,,batch 2026-11-28; Dave Brennen
 Juicebox,2,ashby:juicebox,sent,2026-12-04,batch 2026-11-26; Ishan Gupta
 Keebler Health,2,ashby:keebler-health,skipped,,no hook in last 6 months (latest Apr 2026 Series A)
 Khan Academy,2,greenhouse:khanacademy,researched,,batch 2026-12-03; Paul Morgan
-Lightning AI,2,greenhouse:lightningai,researched,,batch 2026-11-27; Saurabh Giri
+Lightning AI,2,greenhouse:lightningai,drafted,,batch 2026-11-27; Saurabh Giri
 Lithic,2,greenhouse:lithic,researched,,batch 2026-11-28; Jason Kruse
 Metabase,2,lever:metabase,sent,2026-12-04,batch 2026-11-26; Sameer Al-Sakran
 Mintlify,2,ashby:mintlify,sent,2026-12-04,batch 2026-11-26; Hahnbee Lee
@@ -102,7 +102,7 @@ Mercury,3,greenhouse:mercury,skipped,,no Apollo match under 500 employees
 MotherDuck,3,ashby:motherduck,researched,,batch 2026-11-26; Jordan Tigani
 Owner com,3,ashby:owner,skipped,,"2026-11-30 ~1,067 employees (Revelio Labs, Jun 2026), over 500"
 PagerDuty,3,greenhouse:pagerduty,skipped,,2026-12-03 no Apollo match under 500 employees
-Paraform,3,ashby:paraform,researched,,batch 2026-11-26; Jeffrey Li
+Paraform,3,ashby:paraform,drafted,,batch 2026-11-26; Jeffrey Li
 Redis,3,ashby:redis,skipped,,2026-12-03 no Apollo match under 500 employees
 Shield AI,3,greenhouse:shield,skipped,,2026-12-03 no Apollo match under 500 employees
 Tia,3,greenhouse:tia,skipped,,"healthcare provider, not a software company"
@@ -134,11 +134,11 @@ Rula Health,5,ashby:rula,skipped,,2026-11-30 no Apollo match under 500 employees
 Sendbird,5,greenhouse:sendbird,researched,,batch 2026-11-28; Harry Kim
 Unqork,5,greenhouse:unqork,researched,,batch 2026-11-29; Dave Ferrucci
 Abnormal Security,6,greenhouse:abnormalsecurity,skipped,,no Apollo match under 500 employees
-Baseten,6,ashby:baseten,researched,,batch 2026-11-27; Amir Haghighat
+Baseten,6,ashby:baseten,drafted,,batch 2026-11-27; Amir Haghighat
 Factory,6,ashby:factory,skipped,,no Apollo match for factory.ai under 500 employees
 Finch,6,ashby:finch,researched,,batch 2026-11-27; Jeremy Zhang
-Gamma,6,ashby:gamma,researched,,batch 2026-11-27; James Fox
-LiveKit,6,ashby:livekit,researched,,batch 2026-11-27; David Zhao
+Gamma,6,ashby:gamma,drafted,,batch 2026-11-27; James Fox
+LiveKit,6,ashby:livekit,drafted,,batch 2026-11-27; David Zhao
 Render,6,ashby:render,researched,,batch 2026-11-27; Anurag Goel
 StockX,6,greenhouse:stockx,skipped,,2026-12-03 no Apollo match under 500 employees
 "AcuityMD, Inc.",7,greenhouse:acuitymd,researched,,batch 2026-11-29; Robert Coe
@@ -158,7 +158,7 @@ Alloy,8,greenhouse:alloy,sent,2026-11-30,batch 2026-11-29; Charles Hearn; email 
 Atlan,8,ashby:atlan,researched,,batch 2026-11-27; Varun Banka
 "Avathon, Inc.",8,greenhouse:avathon,researched,,batch 2026-11-29; Sridhar Sudarsan
 "BetterUp, Inc.",8,ashby:betterup,skipped,,2026-12-03 no Apollo match under 500 employees
-Boson AI USA Inc.,8,lever:bosonai,researched,,batch 2026-11-27; Mu Li
+Boson AI USA Inc.,8,lever:bosonai,drafted,,batch 2026-11-27; Mu Li
 "Bracebridge Capital, LLC",8,greenhouse:bracebridgecapital,skipped,,"2026-12-03 hedge fund, not a software company"
 Capstone Investment Advisors LLC,8,greenhouse:capstoneinvestmentadvisors,skipped,,"2026-12-03 hedge fund, not a software company"
 Certa,8,ashby:certa,researched,,batch 2026-11-29; Vatsal Juneja
@@ -175,7 +175,7 @@ Finfare Financial Inc.,8,greenhouse:finfare-financial,skipped,,no Apollo match u
 Gopuff,8,lever:gopuff,skipped,,2026-12-03 no Apollo match under 500 employees
 Grow Therapy,8,ashby:grow-therapy,skipped,,no Apollo match under 500 employees
 Hoyoverse,8,greenhouse:hoyoverse,skipped,,2026-12-03 no Apollo match under 500 employees
-"Inferact, Inc.",8,ashby:inferact,researched,,batch 2026-11-27; Woosuk Kwon
+"Inferact, Inc.",8,ashby:inferact,drafted,,batch 2026-11-27; Woosuk Kwon
 Intercom,8,greenhouse:intercom,skipped,,2026-12-03 no Apollo match under 500 employees
 "iSpot.tv, Inc.",8,greenhouse:ispottv,researched,,2026-11-30 batch; companies/ispot-tv.md
 Kayak,8,ashby:kayak,skipped,,2026-12-03 no Apollo match under 500 employees
@@ -299,7 +299,7 @@ Palmetto,11,greenhouse:palmetto,researched,,
 "Seven AI, Inc.",11,ashby:sevenai,researched,,
 Sift,11,ashby:sift,sent,2026-11-30,batch 2026-11-29; Jason Fama; email scheduled in Gmail
 SoFi,11,greenhouse:sofi,skipped,,2026-12-03 no Apollo match under 500 employees
-Tavus Inc.,11,ashby:tavus,researched,,batch 2026-11-27; Hassaan Raza
+Tavus Inc.,11,ashby:tavus,drafted,,batch 2026-11-27; Hassaan Raza
 The Predictive Index LLC,11,greenhouse:predictiveindex,researched,,
 Traba Inc.,11,ashby:traba,skipped,,no Apollo match in 1-500 employee range
 viagogo Inc.,11,greenhouse:viagogo,skipped,,2026-12-03 no Apollo match under 500 employees
@@ -328,7 +328,7 @@ FalconX,12,greenhouse:falconx,researched,,
 "Liaison International, LLC",12,greenhouse:liaisoninternational,researched,,"Higher-ed admissions software (CAS, WebAdMIT, Othot); hook Aug 2026 experience: LIAISON recap on AI/Othot"
 Lightmatter,12,greenhouse:lightmatter,skipped,,"hardware (photonic chips), no software/AI angle"
 "Memx, Llc",12,greenhouse:memx,skipped,,"stock exchange operator, not a software product company"
-Modal,12,ashby:modal,researched,,batch 2026-11-27; Akshat Bubna
+Modal,12,ashby:modal,drafted,,batch 2026-11-27; Akshat Bubna
 Runway,12,ashby:runway,skipped,,2026-11-30 no Apollo match under 500 employees
 "Spreetail, LLC",12,lever:spreetail,skipped,,2026-12-03 no Apollo match under 500 employees
 Starburst,12,greenhouse:starburst,skipped,,no Apollo match in 1-500 employee range

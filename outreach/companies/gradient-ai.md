@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 LLM pipeline over large IRS filing data; Spark/Airflow ETL on HL7 FHIR data.
 
 ## People
-- Stan Smith, CEO · LinkedIn: not found · source: https://completeaitraining.com/news/gradient-ai-rebrands-to-reflect-expansion-as-an-insurance/ (email: pending Apollo)
+- Stan Smith, CEO · LinkedIn: not found · source: https://completeaitraining.com/news/gradient-ai-rebrands-to-reflect-expansion-as-an-insurance/ (email: not found in Apollo, 2026-12-04)
 - Notes: No CTO or engineering lead found in sources read (leadership page not fetched: https://www.gradientai.com/leadership-team/). Look for a CTO in Apollo before sending to the CEO.
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-26 researched
+- 2026-12-04 enrichment: no Apollo match for Stan Smith

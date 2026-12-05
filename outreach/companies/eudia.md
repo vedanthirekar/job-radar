@@ -6,7 +6,7 @@
 - Vedant's angle: Methix RAG over 100+ documents with a SQL search tool; Project 990 LLM-as-judge.
 
 ## People
-- Ashish Agrawal, Co-founder & CTO · LinkedIn: not found · source: https://www.googlecloudpresscorner.com/2026-08-25-Eudia-Accelerates-Enterprise-Legal-AI-Transformation-with-Google-Clouds-Gemini-Enterprise-for-Legal (email: pending Apollo)
+- Ashish Agrawal, Co-founder & CTO · LinkedIn: not found · source: https://www.googlecloudpresscorner.com/2026-08-25-Eudia-Accelerates-Enterprise-Legal-AI-Transformation-with-Google-Clouds-Gemini-Enterprise-for-Legal (email: not found in Apollo, 2026-12-04)
 - Notes: Offices in Palo Alto, New York, Irvine, Bengaluru, Dublin (https://www.eudia.com/company). Built In headcount of 75 may be low given the Bengaluru engineering hub.
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-04 enrichment: no Apollo match for Ashish Agrawal

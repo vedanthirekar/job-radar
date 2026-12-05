@@ -6,19 +6,19 @@
 - Vedant's angle: Methix, routing simple requests to a cheaper model (about 20% lower Azure costs).
 
 ## People
-- Mu Li, Co-founder & CTO · LinkedIn: not found · source: https://www.crunchbase.com/person/mu-li-afe2 (email: pending Apollo)
+- Mu Li, Co-founder & CTO · LinkedIn: not found · source: https://www.crunchbase.com/person/mu-li-afe2 (email: mu@boson.ai, Apollo 2026-12-04)
 - Alex Smola, Co-founder & CEO · LinkedIn: not found · source: https://audioxpress.com/news/boson-ai-previews-higgs-realtime-duplex-for-conversational-voice-and-video-agents (email: pending Apollo)
 - Notes: Both ex-AWS. Higgs Audio v3 TTS contributors listed at https://www.lmsys.org/blog/2026-06-04-higgs-audio-v3-tts (June 4, 2026). Raised $70M (Fortune, July 27, 2026).
 
 ## Email draft
 To: Mu Li
-Subject: The 45B front model in Higgs Realtime Duplex
+Subject: AI Engineer reaching out about Boson AI's voice models
 
 Hi Mu,
 
-The Higgs Realtime Duplex preview has a design choice I liked: a 45B mixture-of-experts front model that reasons and calls tools itself, handing harder requests to a larger backend model.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Boson AI's voice models. In November Boson previewed Higgs Realtime Duplex, with a design choice I liked: a 45B mixture-of-experts front model that reasons and calls tools itself, and hands harder requests to a larger backend model.
 
-I did a small version of that split at Methix, where I built an AI assistant for music artists on Azure OpenAI and routed simple requests to a cheaper model, which cut Azure costs about 20%. Now I'm an AI Engineer at Project 990, running open-source models on a GPU cluster for 175,000+ nonprofits.
+I did a small version of that split at Methix, where I built an AI assistant on Azure OpenAI and routed simple requests to a cheaper model, which cut Azure costs about 20%. At Project 990 I run open-source models on a GPU cluster for 175,000+ nonprofits.
 
 Would you be open to a 15-minute chat about engineering roles at Boson AI?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-04 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created

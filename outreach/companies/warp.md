@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 LLM-as-judge layer deciding which of 175,000+ generated outputs ship, the same "which agent output needs a human" question.
 
 ## People
-- Zach Lloyd, Founder & CEO (technical founder, ex-Google Sheets; company is under 50 people) · LinkedIn: not found · source: https://latent.space/wiki/warp-3041b44f/ (email: pending Apollo)
+- Zach Lloyd, Founder & CEO (technical founder, ex-Google Sheets; company is under 50 people) · LinkedIn: not found · source: https://latent.space/wiki/warp-3041b44f/ (email: zach.lloyd@warp.dev, Apollo 2026-12-04)
 - Ben Holmes, Engineer (author of the hook post; title not stated on page) · LinkedIn: not found · source: https://www.warp.dev/blog/agent-code-review-bottleneck (email: pending Apollo)
 - Notes: No CTO found. Size from https://builtin.com/company/warp (42 total, 27 in product and tech).
 
 ## Email draft
 To: Zach Lloyd
-Subject: The /merge-risk skill
+Subject: AI Engineer reaching out about Warp's coding agents
 
 Hi Zach,
 
-Ben Holmes's post on the code review bottleneck stuck with me, especially the /merge-risk skill that scores a PR on verification, alignment, impact, rollback cost and error detection before a human looks at it. Deciding which agent output deserves a person's attention is the part of this work I think about most.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Warp's coding agents. Ben Holmes's November post on the code review bottleneck stuck with me, especially the /merge-risk skill that scores a PR on verification, alignment, impact, rollback cost and error detection before a human looks at it. Deciding which agent output deserves a person's attention is the part of this work I think about most.
 
-I'm an AI Engineer at Project 990. My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer decides which outputs ship and which go back for another pass.
+My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer decides which outputs ship and which go back for another pass.
 
 Would you be open to a 15-minute chat about engineering roles at Warp?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-04 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created
