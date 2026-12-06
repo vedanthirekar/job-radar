@@ -6,7 +6,7 @@
 - Vedant's angle: multi-agent ticket resolution project built on FastAPI with a PostgreSQL job queue (retries, idempotency).
 
 ## People
-- Michael Grinich, CEO · LinkedIn: not found · source: https://sacra.com/research/michael-grinich-workos-enterprise-ready-at-launch/ (email: pending Apollo)
+- Michael Grinich, CEO · LinkedIn: not found · source: https://sacra.com/research/michael-grinich-workos-enterprise-ready-at-launch/ (email: not found in Apollo, 2026-12-06)
 - Yong Wang, Engineer (author of the events and webhooks post; title not shown) · LinkedIn: not found · source: https://workos.com/blog/events-webhooks-sync-to-async-in-order (email: pending Apollo)
 - Notes: No CTO found. CEO chosen because Built In lists under 50 people.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 enrichment: no Apollo match for Michael Grinich at WorkOS

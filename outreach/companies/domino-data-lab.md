@@ -6,20 +6,20 @@
 - Vedant's angle: Project 990: open-source models on a GPU cluster with an LLM-as-judge check before outputs ship.
 
 ## People
-- Nick Elprin, Co-founder, Chief Product Officer & President (leads product and engineering) · LinkedIn: not found · source: https://domino.ai/press-releases/thomas-robinson (email: pending Apollo)
+- Nick Elprin, Co-founder, Chief Product Officer & President (leads product and engineering) · LinkedIn: not found · source: https://domino.ai/press-releases/thomas-robinson (email: nick@dominodatalab.com, Apollo 2026-12-06)
 - Notes: CEO: Thomas Robinson (since Aug 27, 2026). Hook author Andrea Lowe is Product Marketing Director, not an engineer, so no second contact.
 
 ## Email draft
 To: Nick Elprin
-Subject: "Code generation is one step in eight"
+Subject: AI Engineer reaching out about Domino's enterprise AI platform
 
 Hi Nick,
 
-Domino's agentic engineering playbook from June has a line I keep coming back to: "Code generation is one step in eight." The parts about cross-model validation and testing agents for consistency and recovery match what I've learned the slow way.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Domino's enterprise AI platform. Andrea Lowe's June playbook on agentic engineering has a line I keep coming back to: "Code generation is one step in eight." The rest of the loop, including cross-model validation and testing agents for consistency and recovery, is where most of the work is.
 
-I'm an AI Engineer at Project 990. I run open-source models (Mistral, Gemma) on a GPU cluster to write mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer checks each output before it ships.
+I run open-source models like Mistral and Gemma on a GPU cluster to write mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer checks each output before it ships.
 
-Would you be open to a 15-minute chat about engineering roles at Domino, or point me to the right person?
+Would you be open to a 15-minute chat about engineering roles at Domino, or could you point me to the right person?
 
 I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created.

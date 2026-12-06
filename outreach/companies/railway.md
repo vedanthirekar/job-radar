@@ -6,7 +6,7 @@
 - Vedant's angle: Multi-agent ticket resolution side project (LangGraph, FastAPI, Postgres job queue, human approval for sensitive actions) maps directly onto a dashboard support agent.
 
 ## People
-- Jake Cooper, Founder & CEO (company under 50 people) · LinkedIn: not found · source: https://latent.space/wiki/railway-112e5682/ (email: pending Apollo)
+- Jake Cooper, Founder & CEO (company under 50 people) · LinkedIn: not found · source: https://latent.space/wiki/railway-112e5682/ (email: not looked up, 2026-12-06)
 - Angelo Saraceno, Solutions Engineer (author of the hook post) · LinkedIn: not found · source: https://blog.railway.com/p/railway-summer-update-2026 (email: pending Apollo)
 - Notes: Head of Engineering: Mark Imbriaco (https://theorg.com/org/railway). Cody De Arkland is GM, Agent Experience. Railway had a security incident on Oct 21, 2026 (report: https://blog.railway.com/p/incident-report-october-security-incident); do not bring it up.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 enrichment: Apollo's only Jake Cooper match works at Great Western Railway (UK), not Railway; skipped

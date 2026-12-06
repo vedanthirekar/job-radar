@@ -6,18 +6,18 @@
 - Vedant's angle: Project 990 coverage went from 50% to 93.5%, and the LLM-as-judge layer kept more output from meaning more bad output.
 
 ## People
-- Ganesh Datta, Co-founder & CTO (author of the hook post) · LinkedIn: not found · source: https://theorg.com/org/cortex (email: pending Apollo)
+- Ganesh Datta, Co-founder & CTO (author of the hook post) · LinkedIn: not found · source: https://theorg.com/org/cortex (email: ganesh.datta@cortex.io, Apollo 2026-12-06)
 - Notes: CEO: Anish Dhar. No individual engineer identified easily; the engineering blog (builders.cortex.io) could not be opened.
 
 ## Email draft
 To: Ganesh Datta
-Subject: PR throughput and incidents climbing together
+Subject: AI Engineer reaching out about Cortex's engineering platform
 
 Hi Ganesh,
 
-Your DRIVE framework post cited a finding from the 2026 benchmark report that stuck with me: as pull request throughput rose, incident volume rose with it, the two climbing in close step. More output without a check on quality is a pattern I see in LLM work too.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Cortex's engineering operations platform. Your June post introducing the DRIVE framework cited a finding from Cortex's 2026 benchmark report that stuck with me: as pull request throughput rose, incident volume rose with it. More output without a check on quality is a pattern I see in LLM work too.
 
-I'm an AI Engineer at Project 990. My pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and as we pushed coverage from 50% to 93.5%, an LLM-as-judge layer kept the extra volume from turning into extra bad output.
+My pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and as we pushed coverage from 50% to 93.5%, an LLM-as-judge layer kept the extra volume from turning into extra bad output.
 
 Would you be open to a 15-minute chat about engineering roles at Cortex?
 
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created.

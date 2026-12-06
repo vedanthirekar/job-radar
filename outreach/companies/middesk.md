@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 pipeline treats a missing record as something to resolve with backup sources (coverage 50% to 93.5%), with an LLM-as-judge layer deciding what ships. Close to Middesk's split between primary evidence and verified absence.
 
 ## People
-- Kurt Ruppel, Co-Founder & CTO (ex-Zendesk engineer, ex-Checkr EM) · LinkedIn: not found · source: https://yespress.io/kurt-ruppel (profile's latest dated entry is 2024-25, so current title is not freshly confirmed) (email: pending Apollo)
+- Kurt Ruppel, Co-Founder & CTO (ex-Zendesk engineer, ex-Checkr EM) · LinkedIn: not found · source: https://yespress.io/kurt-ruppel (profile's latest dated entry is 2024-25, so current title is not freshly confirmed) (email: kurt@middesk.com, Apollo 2026-12-06)
 - Kyle Mack, CEO & Co-founder (author of 2026 Middesk Agents posts) · LinkedIn: not found · source: https://www.middesk.com/blog/the-new-era-of-middesk (email: pending Apollo)
 - Notes: The Oct 9 release names no author. Size and HQ from https://builtin.com/company/middesk/faq/stability-growth (130 total, 65 in product and tech). Release list: https://www.middesk.com/product-releases
 
 ## Email draft
 To: Kurt Ruppel
-Subject: Verified absence of evidence
+Subject: AI Engineer reaching out about Middesk's verification agents
 
 Hi Kurt,
 
-In the October Middesk Agents release, findings now separate confirmed primary evidence from verified absence of evidence, and customers set the confidence threshold that sends a case to a human. Reading Street View signage instead of a 5 to 10 minute manual lookup is a good job for an agent too.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Middesk Agents. In Middesk's October release, address agents started reading Street View signage instead of a 5 to 10 minute manual lookup, and findings now separate confirmed evidence from verified absence of evidence, with customers setting the threshold that sends a case to a human.
 
-I'm an AI Engineer at Project 990. My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings. When a filing was missing what we needed, I added backup sources, and an LLM-as-judge layer decides what ships and what goes back.
+My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings. When a filing was missing what we needed, I added backup sources, and an LLM-as-judge layer decides what ships and what goes back.
 
 Would you be open to a 15-minute chat about engineering roles at Middesk?
 
@@ -31,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created.

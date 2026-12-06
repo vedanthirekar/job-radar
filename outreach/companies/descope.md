@@ -6,19 +6,19 @@
 - Vedant's angle: multi-agent ticket resolution project with human approval for sensitive actions, plus role-based access in the funder-search app.
 
 ## People
-- Slavik Markovich, Co-Founder and CEO · LinkedIn: not found · source: https://www.descope.com/blog/author/slavik-markovich (email: pending Apollo)
+- Slavik Markovich, Co-Founder and CEO · LinkedIn: not found · source: https://www.descope.com/blog/author/slavik-markovich (email: slavik@descope.com, Apollo 2026-12-06)
 - Rohit Ganguly (author of the Hub 3.0 launch blog post; title not shown) · LinkedIn: not found · source: https://www.plushcap.com/content/descope/blog/descope-introducing-descope-agentic-identity-hub-30-governance-and-control-for-ai-agents (email: pending Apollo)
 - Notes: No CTO named on https://descope.com/about (eight co-founders listed without titles: Markovich, Bhargava, Sarel, Rinat, Lichtenstadt, Sharon, Wahnon, Shriki). Kevin Gao writes many of the technical agent posts.
 
 ## Email draft
 To: Slavik Markovich
-Subject: An owner behind every agent
+Subject: AI Engineer reaching out about Descope's agent identity work
 
 Hi Slavik,
 
-Your line in the Agentic Identity Hub 3.0 announcement stuck with me: an owner, scoped access, policy controls, and audit trail behind every agent. Having reviewers approve an agent's access before it is provisioned is the step most teams skip.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Descope's identity platform for AI agents. When Descope released Agentic Identity Hub 3.0 in October, your line stuck with me: an owner, scoped access, policy controls and audit trail behind every agent. Having reviewers approve an agent's access before it is provisioned is the step most teams skip.
 
-I'm an AI Engineer at Project 990, where I also build role-based access for our funder-search app. On the side I built a multi-agent ticket system in LangGraph where sensitive actions wait for a human to approve them, so I've seen how quickly agents reach for access they shouldn't have.
+At Project 990 I build role-based access for our funder-search app, and I built a multi-agent ticket system in LangGraph where sensitive actions wait for a human to approve them.
 
 Would you be open to a 15-minute chat about engineering roles at Descope?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created. Apollo showed this email with a grey (possibly unverified) icon.

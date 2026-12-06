@@ -6,21 +6,21 @@
 - Vedant's angle: Built a multi-agent ticket resolution system on LangGraph (FastAPI, PostgreSQL job queue, human approval, 60-case golden test set, LangSmith tracing).
 
 ## People
-- Sagar Batchu, Co-founder & CEO (company under 50 people; no CTO listed) · LinkedIn: not found · source: https://www.speakeasy.com/company (email: pending Apollo)
+- Sagar Batchu, Co-founder & CEO (company under 50 people; no CTO listed) · LinkedIn: not found · source: https://www.speakeasy.com/company (email: sagar@speakeasyapi.dev, Apollo 2026-12-06)
 - Nolan Sullivan, Founding Developer Relations (author of the hook post) · LinkedIn: not found · source: https://www.speakeasy.com/company (email: pending Apollo)
 - Notes: Head of Engineering & Security: Thomas Rooney (same source). Recent launches: Shadow AI detection (Oct 16, 2026), private MCP Gateway on Tailscale (Oct 13, 2026).
 
 ## Email draft
 To: Sagar Batchu
-Subject: LangGraph and deep stack traces
+Subject: AI Engineer reaching out about Speakeasy's agent platform
 
 Hi Sagar,
 
-Nolan's agent framework comparison put it plainly: Python teams building stateful production agents should start with LangGraph, even though its stack traces run deep. I've lived both halves of that sentence.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Speakeasy's platform for managing AI agents and MCP servers. Nolan Sullivan's November post comparing agent frameworks put it plainly: Python teams building stateful production agents should start with LangGraph, even though its stack traces run deep.
 
-I'm an AI Engineer at Project 990, building LLM pipelines over IRS filings. On the side I built a multi-agent ticket resolution system on LangGraph with FastAPI, a PostgreSQL job queue, and human approval for sensitive actions. LangSmith tracing is how I got through those stack traces.
+I built a multi-agent ticket resolution system on LangGraph with FastAPI, a PostgreSQL job queue, human approval for sensitive actions and LangSmith tracing, so that advice matched my own experience of building with it.
 
-With Speakeasy now governing agents and MCP servers across whole companies, would you be open to a 15-minute chat about engineering roles there?
+Would you be open to a 15-minute chat about engineering roles at Speakeasy?
 
 I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created.

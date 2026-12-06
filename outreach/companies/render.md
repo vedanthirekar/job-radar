@@ -6,7 +6,7 @@
 - Vedant's angle: Multi-agent ticket resolution side project where agents act freely but sensitive actions wait for human approval, the same "where does the trust boundary sit" question as credential brokering.
 
 ## People
-- Anurag Goel, Founder & CEO (technical founder; no CTO found) · LinkedIn: not found · source: https://www.cbinsights.com/company/render-1/people (email: pending Apollo)
+- Anurag Goel, Founder & CEO (technical founder; no CTO found) · LinkedIn: not found · source: https://www.cbinsights.com/company/render-1/people (email: not found in Apollo, 2026-12-06)
 - Yaroslav Borets, Engineer (co-author of the Sandboxes launch post; title not stated on page) · LinkedIn: not found · source: https://render.com/blog/introducing-render-sandboxes (email: pending Apollo)
 - Notes: Company is over 50 people and no CTO was found, so the email goes to the founder. Other Sandboxes authors: Ammar Aijazi, Azzam Aijazi. Mac McCarthy wrote "How Render Workflows powers our internal data pipeline" (Aug 25, 2026), a possible backup contact.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 enrichment: no Apollo match for Anurag Goel at Render

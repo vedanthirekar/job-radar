@@ -6,18 +6,18 @@
 - Vedant's angle: multi-agent ticket resolution project (LangGraph, LangSmith tracing) plus the funder-search app's auth (sign-up, login, role-based access).
 
 ## People
-- Braden Sidoti, Co-founder (engineer per TechCrunch; CTO title not confirmed) · LinkedIn: not found · source: https://www.southparkcommons.com/companies/clerk , https://techcrunch.com/2024/01/23/clerk-the-authentication-startup-lands-30m-and-inks-a-strategic-deal-with-stripe (email: pending Apollo)
+- Braden Sidoti, Co-founder (engineer per TechCrunch; CTO title not confirmed) · LinkedIn: not found · source: https://www.southparkcommons.com/companies/clerk , https://techcrunch.com/2024/01/23/clerk-the-authentication-startup-lands-30m-and-inks-a-strategic-deal-with-stripe (email: braden@clerk.dev, Apollo 2026-12-06)
 - Notes: CEO: Colin Sidoti (co-founder, per TechCrunch). Blog and changelog have no author bylines, so no engineer author found.
 
 ## Email draft
 To: Braden Sidoti
-Subject: Agent feedback in the Clerk MCP server
+Subject: AI Engineer reaching out about Clerk's auth for AI agents
 
 Hi Braden,
 
-The Agent Feedback entry in your October 23 changelog is a smart idea: agents get a submit_feedback tool to report blockers, workarounds, and confusing tools, which land on a Feedback page in the Dashboard. Most teams only find out a tool is confusing when an agent fails.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Clerk's auth work for AI agents and MCP servers. In October Clerk added Agent Feedback, which gives agents a submit_feedback tool to report blockers, workarounds and confusing tools, with the reports landing on a Feedback page in the Dashboard. Most teams only find out a tool is confusing when an agent fails.
 
-I'm an AI Engineer at Project 990, where I build LLM pipelines and the auth side of our funder-search app (sign-up, login, role-based access). On the side I built a multi-agent ticket system in LangGraph where tool misuse showed up first in traces.
+At Project 990 I build LLM pipelines and the auth side of our funder-search app: sign-up, login and role-based access. I also built a multi-agent ticket system in LangGraph with LangSmith tracing.
 
 Would you be open to a 15-minute chat about engineering roles at Clerk?
 
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created.

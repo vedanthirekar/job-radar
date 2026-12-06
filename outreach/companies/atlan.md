@@ -6,20 +6,20 @@
 - Vedant's angle: Project 990 LLM-as-judge layer that decides what ships, like the agent's propose, block, review flow.
 
 ## People
-- Varun Banka, Co-founder (technical co-founder; focuses on product and long-term planning) · LinkedIn: not found · source: https://btw.media/en/who-is-varun-banka-the-atlan-co-founder (email: pending Apollo)
+- Varun Banka, Co-founder (technical co-founder; focuses on product and long-term planning) · LinkedIn: not found · source: https://btw.media/en/who-is-varun-banka-the-atlan-co-founder (email: varun@atlan.com, Apollo 2026-12-06)
 - Notes: Co-CEO and co-founder: Prukalpa Sankar (source: https://simplify.jobs/c/Atlan). No engineer found easily. Size 501-1,000 is above the usual under-500 target.
 
 ## Email draft
 To: Varun Banka
-Subject: Term Linker blocking mismatched pairs
+Subject: AI Engineer reaching out about Atlan's context agents
 
 Hi Varun,
 
-The Asset to Term Linker agent in Atlan's recent release notes made a choice I liked: it blocks mismatched term and column pairs, prefers column links, and holds everything for review before publishing. Proposing is cheap; deciding what gets written into the catalog is the hard part.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Atlan's context agents. Atlan's new Asset to Term Linker agent, which links glossary terms to tables and columns, made a choice I liked: it blocks mismatched pairs, prefers column links and holds everything for review before publishing. Proposing is cheap; deciding what gets written into the catalog is the hard part.
 
-I'm an AI Engineer at Project 990. My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer decides which outputs ship and which get held back.
+My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer decides which outputs ship and which get held back.
 
-Would you be open to a 15-minute chat about engineering roles at Atlan, or point me to the right person?
+Would you be open to a 15-minute chat about engineering roles at Atlan, or could you point me to the right person?
 
 I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created.

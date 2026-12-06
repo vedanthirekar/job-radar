@@ -6,7 +6,7 @@ Attention,1,ashby:attention,researched,,batch 2026-11-28; Matthias Wickenburg
 Branch,1,greenhouse:branch,researched,,
 Calendly,1,greenhouse:calendly,skipped,,no Apollo match under 500 employees
 Chainguard,1,greenhouse:chainguard,skipped,,no Apollo match under 500 employees
-Clerk,1,ashby:clerk,researched,,batch 2026-11-27; Braden Sidoti
+Clerk,1,ashby:clerk,drafted,,batch 2026-11-27; Braden Sidoti
 Clover Health,1,greenhouse:cloverhealth,skipped,,no Apollo match under 500 employees
 Column,1,ashby:column,researched,,
 Comet,1,greenhouse:comet,sent,2026-12-02,batch 2026-11-26; Nimrod Lahav
@@ -29,10 +29,10 @@ Loadsmart,1,lever:loadsmart,skipped,,no Apollo match under 500 employees
 LogRocket,1,lever:logrocket,researched,,batch 2026-11-28; Matt Arbesfeld
 Make,1,greenhouse:make,skipped,,no Apollo match under 500 employees
 Material Security,1,ashby:materialsecurity,researched,,batch 2026-11-28; Chris Park
-Middesk,1,ashby:middesk,researched,,batch 2026-11-28; Kurt Ruppel
+Middesk,1,ashby:middesk,drafted,,batch 2026-11-28; Kurt Ruppel
 Motive,1,greenhouse:motive,skipped,,2026-12-03 no Apollo match under 500 employees
 Mux,1,ashby:mux,researched,,batch 2026-11-28; Adam Brown
-Nabla,1,ashby:nabla,researched,,batch 2026-11-27; Martin Raison
+Nabla,1,ashby:nabla,drafted,,batch 2026-11-27; Martin Raison
 Olo,1,lever:olo,skipped,,no Apollo match under 500 employees
 Orca Security,1,greenhouse:orcasecurity,researched,,
 Pagaya,1,greenhouse:pagaya,researched,,
@@ -59,7 +59,7 @@ Atomic,2,ashby:atomic,skipped,,no Apollo match under 500 employees
 Braintrust,2,ashby:braintrust,researched,,batch 2026-11-26; Ankur Goyal
 Campfire,2,ashby:campfire,researched,,batch 2026-11-28; John Glasgow
 ChowNow,2,lever:chownow,skipped,,no verifiable hook since Jun 2026
-Cortex,2,greenhouse:cortex,researched,,batch 2026-11-27; Ganesh Datta
+Cortex,2,greenhouse:cortex,drafted,,batch 2026-11-27; Ganesh Datta
 Forter,2,greenhouse:forter,skipped,,no Apollo match under 500 employees
 Found,2,greenhouse:found,skipped,,2026-11-30 no Apollo match under 500 employees
 Foundry,2,greenhouse:foundry,researched,,
@@ -110,7 +110,7 @@ WorkOS,3,ashby:workos,researched,,batch 2026-11-27; Michael Grinich
 Anterior,4,ashby:anterior,sent,2026-12-04,batch 2026-11-26; Abdel Mahmoud
 Astronomer,4,ashby:astronomer,skipped,,no Apollo match under 500 employees
 At Bay,4,greenhouse:atbay,researched,,2026-11-30 batch; companies/at-bay.md
-Descope,4,greenhouse:descope,researched,,batch 2026-11-27; Slavik Markovich
+Descope,4,greenhouse:descope,drafted,,batch 2026-11-27; Slavik Markovich
 Etched,4,ashby:etched,skipped,,no Apollo match under 500 employees
 FullStory,4,ashby:fullstory,researched,,batch 2026-11-28; Claire Fang
 Garner Health,4,greenhouse:garnerhealth,researched,,batch 2026-11-29; Michi Kono
@@ -136,7 +136,7 @@ Unqork,5,greenhouse:unqork,researched,,batch 2026-11-29; Dave Ferrucci
 Abnormal Security,6,greenhouse:abnormalsecurity,skipped,,no Apollo match under 500 employees
 Baseten,6,ashby:baseten,drafted,,batch 2026-11-27; Amir Haghighat
 Factory,6,ashby:factory,skipped,,no Apollo match for factory.ai under 500 employees
-Finch,6,ashby:finch,researched,,batch 2026-11-27; Jeremy Zhang
+Finch,6,ashby:finch,drafted,,batch 2026-11-27; Jeremy Zhang
 Gamma,6,ashby:gamma,drafted,,batch 2026-11-27; James Fox
 LiveKit,6,ashby:livekit,drafted,,batch 2026-11-27; David Zhao
 Render,6,ashby:render,researched,,batch 2026-11-27; Anurag Goel
@@ -155,7 +155,7 @@ Self Financial,7,greenhouse:selffinancial,skipped,,Apollo match ambiguous (no do
 AccuWeather,8,greenhouse:accuweather,skipped,,2026-12-03 no Apollo match under 500 employees
 Alloy,8,greenhouse:alloy,sent,2026-11-30,batch 2026-11-29; Charles Hearn; email scheduled in Gmail
 "Assort Health, Inc.",8,ashby:assorthealth,researched,,
-Atlan,8,ashby:atlan,researched,,batch 2026-11-27; Varun Banka
+Atlan,8,ashby:atlan,drafted,,batch 2026-11-27; Varun Banka
 "Avathon, Inc.",8,greenhouse:avathon,researched,,batch 2026-11-29; Sridhar Sudarsan
 "BetterUp, Inc.",8,ashby:betterup,skipped,,2026-12-03 no Apollo match under 500 employees
 Boson AI USA Inc.,8,lever:bosonai,drafted,,batch 2026-11-27; Mu Li
@@ -165,7 +165,7 @@ Certa,8,ashby:certa,researched,,batch 2026-11-29; Vatsal Juneja
 "Clarkson Eyecare, LLC",8,greenhouse:clarksoneyecare,skipped,,2026-12-03 no Apollo match under 500 employees
 Coder,8,ashby:coder,skipped,,no Apollo match under 500 employees
 "Diligent Robotics, Inc.",8,greenhouse:diligentrobotics,researched,,2026-11-30 batch; companies/diligent-robotics.md
-Domino Data Lab,8,greenhouse:dominodatalab,researched,,batch 2026-11-27; Nick Elprin
+Domino Data Lab,8,greenhouse:dominodatalab,drafted,,batch 2026-11-27; Nick Elprin
 Dremio,8,greenhouse:dremio,skipped,,acquired by SAP (closed 2026-07-06)
 "DV01, Inc",8,greenhouse:dv01,researched,,batch 2026-11-29; Kevin Hsu
 Empower Pharmacy,8,greenhouse:empowerpharmacy,skipped,,2026-12-03 no Apollo match under 500 employees
@@ -241,7 +241,7 @@ SeekOut,9,greenhouse:seekout,researched,,batch 2026-11-28; Aravind Bala
 SmartAsset,9,greenhouse:smartasset,skipped,,no recent product or tech hook
 Span,9,ashby:span,skipped,,"2026-11-30 Apollo match is SPAN (span.io), smart electrical panel hardware, not software"
 Speak,9,ashby:speak,skipped,,no Apollo match under 500 employees
-Speakeasy,9,ashby:speakeasy,researched,,batch 2026-11-27; Sagar Batchu
+Speakeasy,9,ashby:speakeasy,drafted,,batch 2026-11-27; Sagar Batchu
 StackAdapt US Inc.,9,greenhouse:stackadapt,skipped,,no Apollo match under 500 employees
 Suno,9,ashby:suno,skipped,,no Apollo match in 1-500 employee range
 "Topaz Labs, Inc.",9,lever:topazlabs,skipped,,"2026-11-30 acquired by Adobe (closed Sep 23, 2026)"
@@ -289,7 +289,7 @@ Future Secure AI USA Inc.,11,greenhouse:futuresecureai,skipped,,"hook source unr
 "Galatea Associates, LLC",11,lever:galatea-associates,skipped,,2026-12-03 IT consulting firm
 Hooglee Corp.,11,ashby:hooglee,skipped,,no verifiable recent hook; site unreachable
 Maven Clinic,11,greenhouse:mavenclinic,skipped,,2026-12-03 no Apollo match under 500 employees
-Merge,11,greenhouse:merge,researched,,batch 2026-11-27; Gil Feig
+Merge,11,greenhouse:merge,drafted,,batch 2026-11-27; Gil Feig
 NeuraFlash,11,greenhouse:neuraflash,skipped,,2026-12-03 no Apollo match under 500 employees
 "NextRoll, Inc.",11,greenhouse:nextroll,researched,,"AdRoll ad platform; hook May 2026 MCP server beta (draft-first AI writes), Aug 2026 ChatGPT ads pilot"
 "NTT Data AIVista, Inc.",11,ashby:ntt-data-aivista,skipped,,2026-12-03 IT services/consulting subsidiary of NTT Data

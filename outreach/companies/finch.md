@@ -6,21 +6,21 @@
 - Vedant's angle: Project 990 pipeline over IRS filings: added backup data sources and reconciled them when they disagreed (coverage 50% to 93.5%).
 
 ## People
-- Jeremy Zhang, Co-founder & CEO · LinkedIn: not found · source: https://wellfound.com/company/tryfinch/people (email: pending Apollo)
+- Jeremy Zhang, Co-founder & CEO · LinkedIn: not found · source: https://wellfound.com/company/tryfinch/people (email: jzhang@tryfinch.com, Apollo 2026-12-06)
 - Alex Romano, Founding Engineer · LinkedIn: not found · source: https://wellfound.com/company/tryfinch/people (email: pending Apollo)
 - Notes: Other co-founder Ansel Parikh is COO (https://tryfinch.com/authors/ansel-parikh), not technical, so CEO is the first contact.
 
 ## Email draft
 To: Jeremy Zhang
-Subject: Write-back in the Benefits API
+Subject: AI Engineer reaching out about Finch's employment data APIs
 
 Hi Jeremy,
 
-The Benefits API launch in September stood out because it writes deductions back to payroll, not just reads enrollments. Replacing CSV uploads, EDI feeds, and SFTP drops with one employer-authorized connection, starting with ADP and Workday, is a real change for carriers.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Finch's employment data APIs. When Finch launched the Benefits API in September, what stood out was that it writes deductions back to payroll instead of only reading enrollments, replacing CSV uploads, EDI feeds and SFTP drops with one employer-authorized connection.
 
-I'm an AI Engineer at Project 990. My pipeline pulls data from IRS filings for 175,000+ nonprofits, and getting coverage from 50% to 93.5% meant adding backup sources and reconciling them when they disagreed.
+My pipeline pulls data from IRS filings for 175,000+ nonprofits, and getting coverage from 50% to 93.5% meant adding backup sources and reconciling them when they disagreed.
 
-Would you be open to a 15-minute chat about engineering roles at Finch, or point me to the right person?
+Would you be open to a 15-minute chat about engineering roles at Finch, or could you point me to the right person?
 
 I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created.

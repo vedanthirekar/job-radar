@@ -6,18 +6,18 @@
 - Vedant's angle: Multi-agent ticket resolution side project (LangGraph, FastAPI) where sensitive tool actions wait for human approval.
 
 ## People
-- Gil Feig, Co-founder & CTO · LinkedIn: not found · source: https://jam.dev/blog/how-merge-uses-ai-w-co-founder-cto-gil-feig/ (email: pending Apollo)
+- Gil Feig, Co-founder & CTO · LinkedIn: not found · source: https://jam.dev/blog/how-merge-uses-ai-w-co-founder-cto-gil-feig/ (email: gil.feig@merge.dev, Apollo 2026-12-06)
 - Matt Linehan, Product Manager (author of the passthrough post) · LinkedIn: not found · source: https://www.merge.dev/blog/merge-agent-handler-passthrough (email: pending Apollo)
 
 ## Email draft
 To: Gil Feig
-Subject: Passthrough auth in Agent Handler
+Subject: AI Engineer reaching out about Merge's Agent Handler
 
 Hi Gil,
 
-Passthrough auth for Agent Handler is a sensible call: the product keeps its own OAuth flows, sends the token in X-Tool-Auth, and Merge strips the header before logging. Dropping the authenticate tools from tools/list once it's on is a nice touch.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Merge's Agent Handler, which gives AI agents governed access to third-party apps. In November Merge added passthrough auth: a product keeps its own OAuth flows, sends the user's token in an X-Tool-Auth header, and Merge strips it before logging and never stores it. That's a sensible call.
 
-I'm an AI Engineer at Project 990. On the side I built a multi-agent ticket resolution system with LangGraph and FastAPI, where any sensitive tool action waits for human approval, so who an agent acts as and what it may touch is a question I've had to answer.
+I built a multi-agent ticket resolution system with LangGraph and FastAPI where any sensitive tool action waits for human approval, so who an agent acts as and what it may touch is a question I've had to answer.
 
 Would you be open to a 15-minute chat about engineering roles at Merge?
 
@@ -31,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created.

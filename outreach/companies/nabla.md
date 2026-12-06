@@ -6,18 +6,18 @@
 - Vedant's angle: Project 990: running open-source models on their own GPU cluster instead of a hosted API; plus HL7 FHIR healthcare ETL project.
 
 ## People
-- Martin Raison, Co-founder & CTO · LinkedIn: not found · source: https://nabla.com/team (email: pending Apollo)
+- Martin Raison, Co-founder & CTO · LinkedIn: not found · source: https://nabla.com/team (email: martin@nabla.com, Apollo 2026-12-06)
 - Notes: CEO Brian Manning (since Jul 2026); co-founders Alexandre LeBrun (Executive Chairman & Chief AI Scientist) and Delphine Groll (COO); CPO Laurent Landowski (all https://nabla.com/team). 100% of revenue is US (https://www.statnews.com/2026/07/21/ai-scribe-nabla-new-ceo-plan-gain-marketshare/).
 
 ## Email draft
 To: Martin Raison
-Subject: The on-device speech pipeline for Mac
+Subject: AI Engineer reaching out about Nabla's clinical AI
 
 Hi Martin,
 
-Moving Nabla's whole speech pipeline onto the Mac with Core ML and the Apple Neural Engine, while still working with Epic and PowerMic, is a bold decision. Keeping clinician audio on the device is a strong answer for health systems.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Nabla's clinical AI. In July Nabla launched Dictation for Mac, which runs the whole speech pipeline on-device with Core ML and the Apple Neural Engine while still working with Epic and PowerMic. Keeping clinician audio on the device is a strong answer for health systems.
 
-I'm an AI Engineer at Project 990. I run open-source models (Mistral, Gemma) on our own GPU cluster instead of a hosted API to write mission statements for 175,000+ nonprofits, so I've dealt with the tradeoffs of owning inference. I also built a healthcare ETL project on HL7 FHIR data.
+At Project 990 I run open-source models like Mistral and Gemma on our own GPU cluster instead of a hosted API, for 175,000+ nonprofits. I also built a healthcare ETL project on HL7 FHIR data.
 
 Would you be open to a 15-minute chat about engineering roles at Nabla?
 
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created.

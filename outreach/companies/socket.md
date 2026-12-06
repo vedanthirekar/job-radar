@@ -6,7 +6,7 @@
 - Vedant's angle: Python LLM stack at Project 990 and the LangGraph multi-agent project, both full of packages that sit next to API keys.
 
 ## People
-- Feross Aboukhadijeh, Founder and CEO · LinkedIn: not found · source: https://www.employbl.com/companies/socket (email: pending Apollo)
+- Feross Aboukhadijeh, Founder and CEO · LinkedIn: not found · source: https://www.employbl.com/companies/socket (email: not found in Apollo, 2026-12-06)
 - Karlo Zanki, Threat researcher (author of the LiteLLM and GitHub Actions hardening posts; title not shown) · LinkedIn: not found · source: https://www.plushcap.com/companies/socket/blog (email: pending Apollo)
 - Notes: No CTO found. CEO chosen because size is listed as 20-100. Recent news: $60M Series C at $1B valuation (May 20, 2026).
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-27 researched
+- 2026-12-06 enrichment: no Apollo match for Feross at Socket (search only returned a VP of Sales)
