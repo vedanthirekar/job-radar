@@ -27,9 +27,10 @@ I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
-- Michael Grinich (219 chars): Hi Michael, Yong Wang's post on keying WorkOS events by dependency root was a great read. I'm an AI Engineer at Project 990 and have built job queues where ordering and retries were the hard part. Would love to connect.
+- Michael Grinich (240 chars): Hi Michael, Yong Wang's post on keying WorkOS events by dependency root was a great read. I'm an AI Engineer at Project 990 and built a multi-agent system on a PostgreSQL job queue. Would love to connect and hear how WorkOS hires engineers.
 - Yong Wang (250 chars): Hi Yong, your post on moving WorkOS events to async while keeping order was great, especially keying memberships on the user to dodge hot keys. I'm an AI Engineer at Project 990. Would you be open to connecting, and maybe a referral if there's a fit?
 
 ## Log
 - 2026-11-27 researched
 - 2026-12-06 enrichment: no Apollo match for Michael Grinich at WorkOS
+- 2026-12-06 Michael Grinich LinkedIn note rewritten (old one claimed something Vedant never said)

@@ -26,8 +26,9 @@ I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
 Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
-- Braden Sidoti (266 chars): Hi Braden, letting agents report confusing tools through submit_feedback is a clever loop. I'm an AI Engineer at Project 990 building LLM pipelines and app auth, and I've built multi-agent systems where tool misuse was the hardest bug to spot. Would love to connect.
+- Braden Sidoti (269 chars): Hi Braden, letting agents report confusing tools through submit_feedback is a clever loop. I'm an AI Engineer at Project 990 building LLM pipelines and app auth, and I've built a multi-agent system in LangGraph. Would love to connect and hear how Clerk hires engineers.
 
 ## Log
 - 2026-11-27 researched
 - 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created.
+- 2026-12-06 Braden Sidoti LinkedIn note rewritten (old one claimed something Vedant never said)

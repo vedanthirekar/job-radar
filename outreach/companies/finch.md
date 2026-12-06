@@ -28,8 +28,9 @@ Vedant Hirekar · vedanthirekar.com
 
 ## LinkedIn notes
 - Jeremy Zhang (204 chars): Hi Jeremy, writing deductions back to payroll in the new Benefits API is the part that stood out to me. I reconcile messy, conflicting source data in an LLM pipeline at Project 990. Would love to connect.
-- Alex Romano (238 chars): Hi Alex, I've been reading about Finch's new Benefits API and the write-back to payroll. I'm an AI Engineer at Project 990 working on data pipelines over IRS filings. Would you be open to connecting, and maybe a referral if there's a fit?
+- Alex Romano (233 chars): Hi Alex, Finch's new Benefits API writing deductions back to payroll caught my eye. I'm an AI Engineer at Project 990 working on data pipelines over IRS filings. Would you be open to connecting, and maybe a referral if there's a fit?
 
 ## Log
 - 2026-11-27 researched
 - 2026-12-06 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created.
+- 2026-12-06 Alex Romano LinkedIn note rewritten (old one claimed something Vedant never said)
