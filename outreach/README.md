@@ -16,8 +16,8 @@ Everything about this lives in this folder, not in any chat. Any new chat can pi
 ## Daily flow
 
 1. **Night (automatic):** a scheduled task researches the next 20 companies, writes their files and a batch file, and marks them `researched`.
-2. **Morning (Vedant, 1 message):** open a new chat and say "enrich today's founder batch". Claude confirms the Apollo credit cost once, gets work emails (1 credit per person), puts every email in Gmail as a draft, and marks the companies `drafted`.
-3. **Vedant:** reads each draft, sends it (or schedules it for 8 to 9 am in the recipient's time zone), sends the LinkedIn notes, and says "sent" so status becomes `sent`.
+2. **Morning (Vedant, 1 message):** open a new chat and say "enrich today's founder batch". Claude picks the next 10 people in batch order (oldest batch first, skipping anyone already looked up), confirms once (Apollo reveals plus the send time), reveals work emails in Apollo through Chrome, creates each email as a Gmail draft with Vedant's Gmail signature, then schedules every draft in Gmail (Chrome) for **1:23 pm Eastern on the next weekday** (Friday, Saturday and Sunday runs go out Monday). All drafts in a batch share the same send time. Companies become `sent` with the scheduled date.
+3. **Vedant:** can review or cancel anything in Gmail's Scheduled folder before it goes out, and sends the LinkedIn notes.
 4. **Replies:** the twice-daily inbox check flags replies. Update the company file's log and `targets.csv`.
 
 **Apollo limits (found 2026-11-29):** the Apollo plan is Free. The API enrichment endpoints (people match, bulk match, people search, agent tasks) are blocked, so emails are revealed in the Apollo web app (People search, "Access email") through Chrome. The Free plan allows 10 verified email reveals per day, so each batch of 25 takes about 3 days. Searching "Lastname Company" finds people more often than the full name.
@@ -34,7 +34,9 @@ Every change to a person goes into `people.csv` in the same commit as the compan
 - Credit a post or quote to the right person. If the recipient didn't write it, say "the <name> post" or "<author>'s post", not "your post".
 - One relevant piece of Vedant's work, in plain words. No achievement lists, no boasting, no sales pitch.
 - Present Project 990 as his job: "AI Engineer at Project 990".
-- One ask: a 15-minute chat, or the right person to talk to. Engineers get a referral ask.
-- Close with: "I'm on STEM OPT, so no visa sponsorship is needed for up to three years."
+- One ask, always ending with the fallback: "Would you be open to a 15-minute chat about <...>, or could you point me to the right person?" Engineers get a referral ask.
+- No STEM OPT or visa line, and no typed name or website line. The email ends with the ask; Gmail adds Vedant's default signature (Regards, name, website, phone) through the draft tool's include-signature option.
+- Layout: the body starts on the line right after "Hi <name>," with no blank line in between. Keep one blank line between body paragraphs.
 - About 90 to 120 words. No em dashes. LinkedIn notes up to 300 characters.
-- Never send anything. Drafts only.
+- Never send immediately. Emails go out only through Gmail's Schedule send at the batch time above, after Vedant's one confirmation for that batch.
+- Older company files may still have drafts in the old format (hook-only subject, STEM OPT line, typed signature). Fix them to these rules when creating the Gmail draft.
