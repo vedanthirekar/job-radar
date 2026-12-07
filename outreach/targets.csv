@@ -2,7 +2,7 @@ company,tech_h1b_filings,job_board,status,contacted,notes
 1Password,1,ashby:1password,skipped,,2026-12-03 no Apollo match under 500 employees
 Algolia,1,greenhouse:algolia,skipped,,no Apollo match under 500 employees
 Anomalo,1,ashby:anomalo,researched,,batch 2026-11-26; Jeremy Stanley
-Attention,1,ashby:attention,researched,,batch 2026-11-28; Matthias Wickenburg
+Attention,1,ashby:attention,drafted,,batch 2026-11-28; Matthias Wickenburg
 Branch,1,greenhouse:branch,researched,,
 Calendly,1,greenhouse:calendly,skipped,,no Apollo match under 500 employees
 Chainguard,1,greenhouse:chainguard,skipped,,no Apollo match under 500 employees
@@ -26,12 +26,12 @@ Imbue,1,greenhouse:imbue,sent,2026-12-04,batch 2026-11-26; Josh Albrecht
 InfluxData,1,ashby:influxdata,researched,,batch 2026-11-28; Paul Dix
 Inngest,1,ashby:inngest,sent,2026-12-04,batch 2026-11-26; Dan Farrelly
 Loadsmart,1,lever:loadsmart,skipped,,no Apollo match under 500 employees
-LogRocket,1,lever:logrocket,researched,,batch 2026-11-28; Matt Arbesfeld
+LogRocket,1,lever:logrocket,drafted,,batch 2026-11-28; Matt Arbesfeld
 Make,1,greenhouse:make,skipped,,no Apollo match under 500 employees
-Material Security,1,ashby:materialsecurity,researched,,batch 2026-11-28; Chris Park
+Material Security,1,ashby:materialsecurity,drafted,,batch 2026-11-28; Chris Park
 Middesk,1,ashby:middesk,drafted,,batch 2026-11-28; Kurt Ruppel
 Motive,1,greenhouse:motive,skipped,,2026-12-03 no Apollo match under 500 employees
-Mux,1,ashby:mux,researched,,batch 2026-11-28; Adam Brown
+Mux,1,ashby:mux,drafted,,batch 2026-11-28; Adam Brown
 Nabla,1,ashby:nabla,drafted,,batch 2026-11-27; Martin Raison
 Olo,1,lever:olo,skipped,,no Apollo match under 500 employees
 Orca Security,1,greenhouse:orcasecurity,researched,,
@@ -57,7 +57,7 @@ Arize AI,2,greenhouse:arizeai,skipped,,acquired by Dynatrace (closed 2026-10-01)
 Artisan,2,ashby:artisan,researched,,batch 2026-11-28; Sam Stallings
 Atomic,2,ashby:atomic,skipped,,no Apollo match under 500 employees
 Braintrust,2,ashby:braintrust,researched,,batch 2026-11-26; Ankur Goyal
-Campfire,2,ashby:campfire,researched,,batch 2026-11-28; John Glasgow
+Campfire,2,ashby:campfire,drafted,,batch 2026-11-28; John Glasgow
 ChowNow,2,lever:chownow,skipped,,no verifiable hook since Jun 2026
 Cortex,2,greenhouse:cortex,drafted,,batch 2026-11-27; Ganesh Datta
 Forter,2,greenhouse:forter,skipped,,no Apollo match under 500 employees
@@ -81,7 +81,7 @@ Robinhood,2,greenhouse:robinhood,skipped,,2026-12-03 no Apollo match under 500 e
 SonderMind,2,ashby:sondermind,skipped,,no Apollo match under 500 employees
 Steel,2,ashby:steel,skipped,,roles posted in-person Toronto; OPT needs US work. Revisit if US roles
 Stream,2,ashby:stream,researched,,batch 2026-11-28; Tommaso Barbugli
-Tailscale,2,greenhouse:tailscale,researched,,batch 2026-11-28; Avery Pennarun
+Tailscale,2,greenhouse:tailscale,drafted,,batch 2026-11-28; Avery Pennarun
 Unstructured,2,ashby:unstructured,sent,2026-12-02,batch 2026-11-26; Crag Wolfe
 Arcadia,3,lever:arcadia,skipped,,Apollo match ambiguous (arcadia.io vs arcadia.com)
 Attentive,3,greenhouse:attentive,skipped,,2026-12-03 no Apollo match under 500 employees
@@ -112,10 +112,10 @@ Astronomer,4,ashby:astronomer,skipped,,no Apollo match under 500 employees
 At Bay,4,greenhouse:atbay,researched,,2026-11-30 batch; companies/at-bay.md
 Descope,4,greenhouse:descope,drafted,,batch 2026-11-27; Slavik Markovich
 Etched,4,ashby:etched,skipped,,no Apollo match under 500 employees
-FullStory,4,ashby:fullstory,researched,,batch 2026-11-28; Claire Fang
+FullStory,4,ashby:fullstory,drafted,,batch 2026-11-28; Claire Fang
 Garner Health,4,greenhouse:garnerhealth,researched,,batch 2026-11-29; Michi Kono
 Generate Biomedicines,4,greenhouse:generatebiomedicines,skipped,,2026-11-30 no Apollo match under 500 employees
-Hyperscience,4,ashby:hyperscience,researched,,batch 2026-11-28; Brian Weiss
+Hyperscience,4,ashby:hyperscience,drafted,,batch 2026-11-28; Brian Weiss
 JFrog,4,greenhouse:jfrog,skipped,,2026-12-03 no Apollo match under 500 employees
 Lyra Health,4,lever:lyrahealth,skipped,,2026-12-03 no Apollo match under 500 employees
 Observe AI,4,greenhouse:observeai,skipped,,no Apollo match under 500 employees
@@ -131,7 +131,7 @@ Layer Health,5,greenhouse:layerhealth,skipped,,no hook in last 6 months (latest 
 Nebius,5,greenhouse:nebius,skipped,,no Apollo match under 500 employees
 Qumulo,5,ashby:qumulo,skipped,,no Apollo match in 1-500 employee range
 Rula Health,5,ashby:rula,skipped,,2026-11-30 no Apollo match under 500 employees
-Sendbird,5,greenhouse:sendbird,researched,,batch 2026-11-28; Harry Kim
+Sendbird,5,greenhouse:sendbird,drafted,,batch 2026-11-28; Harry Kim
 Unqork,5,greenhouse:unqork,researched,,batch 2026-11-29; Dave Ferrucci
 Abnormal Security,6,greenhouse:abnormalsecurity,skipped,,no Apollo match under 500 employees
 Baseten,6,ashby:baseten,drafted,,batch 2026-11-27; Amir Haghighat
@@ -267,7 +267,7 @@ Payactiv,10,lever:payactiv,sent,2026-12-02,batch 2026-11-29; Sohail Aslam
 "Peregrine Technologies, Inc.",10,greenhouse:peregrinetechnologies,skipped,,no Apollo match in 1-500 employee range
 "Quanata, LLC",10,greenhouse:quanata,skipped,,State Farm telematics subsidiary; no verifiable recent hook found (quanata.com fetch blocked)
 Quince,10,greenhouse:quince,skipped,,2026-12-03 no Apollo match under 500 employees
-Semgrep,10,ashby:semgrep,researched,,batch 2026-11-28; Cathy Polinsky
+Semgrep,10,ashby:semgrep,drafted,,batch 2026-11-28; Cathy Polinsky
 Sentry,10,ashby:sentry,researched,,2026-11-30 batch; companies/sentry.md
 Slate,10,lever:slate,skipped,,no clear Apollo match (ambiguous name)
 Stackline,10,greenhouse:stackline,researched,,batch 2026-11-29; Raj Ramasamy

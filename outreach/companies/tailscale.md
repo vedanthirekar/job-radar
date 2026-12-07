@@ -6,20 +6,20 @@
 - Vedant's angle: Multi-agent ticket resolution system (LangGraph, FastAPI) with human approval for sensitive actions and LangSmith tracing: same approve-then-log pattern for agents.
 
 ## People
-- Avery Pennarun, Co-founder and CEO (technical founder) · LinkedIn: not found · source: https://betakit.com/tailscale-catches-ai-tailwinds-as-it-nears-40000-paid-business-customers/ (email: pending Apollo)
+- Avery Pennarun, Co-founder and CEO (technical founder) · LinkedIn: not found · source: https://betakit.com/tailscale-catches-ai-tailwinds-as-it-nears-40000-paid-business-customers/ (email: avery@tailscale.com, Apollo 2026-12-06)
 - Remy Guercio, author of the hook post (title not stated on page) · LinkedIn: not found · source: https://tailscale.com/blog/aperture-ga (email: pending Apollo)
 - Mike Shaver, VP of Engineering (joined July 2026; ex-Mozilla, Facebook, Shopify) · LinkedIn: not found · source: https://tailscale.com/blog/welcome-mike-shaver (email: pending Apollo)
 - Notes: No CTO found. Company is about 300 people, so Mike Shaver is a reasonable alternate To if Avery is too senior. Related Aperture post: https://tailscale.com/blog/aperture-audit-AI-agents (Kevin Purdy, Jun 30, 2026).
 
 ## Email draft
-To: Avery Pennarun
-Subject: Approving every machine Aperture adds
+To: Avery Pennarun <avery@tailscale.com>
+Subject: AI Engineer reaching out about Tailscale's Aperture work
 
 Hi Avery,
 
-Remy Guercio's Aperture GA post covers the new Tailscale and Tailscale SSH MCP endpoints. Coding agents can now add nodes to a tailnet, but the user approves every machine Aperture adds and every agent action is logged.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Aperture. In August Remy Guercio's post on Aperture going GA covered the new Tailscale and Tailscale SSH MCP endpoints: coding agents can now add nodes to a tailnet, but the user approves every machine Aperture adds and every agent action is logged.
 
-I built something with the same shape at a much smaller scale: a multi-agent ticket resolution system in LangGraph and FastAPI where sensitive actions wait for a person to approve them, with LangSmith tracing each step. Today I'm an AI Engineer at Project 990, running LLM pipelines over IRS filings for 175,000+ nonprofits.
+I built something with the same shape at a much smaller scale: a multi-agent ticket resolution system in LangGraph and FastAPI where sensitive actions wait for a person to approve them, with LangSmith tracing each step.
 
 Would you be open to a 15-minute chat about engineering roles at Tailscale?
 
@@ -33,3 +33,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-06 email found in Apollo (avery@tailscale.com); subject and opener rewritten to the new rule; Gmail draft created.

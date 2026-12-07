@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990's LLM-as-judge layer checks each generated mission statement and sends weak ones back for another pass, the same check-then-send-back loop Guardian runs on agent code.
 
 ## People
-- Cathy Polinsky, Co-CTO & VP of Engineering (author of the hook post) · LinkedIn: not found · source: https://www.businesswire.com/news/home/20260506373682/en/ (email: pending Apollo)
+- Cathy Polinsky, Co-CTO & VP of Engineering (author of the hook post) · LinkedIn: not found · source: https://www.businesswire.com/news/home/20260506373682/en/ (email: cathy@semgrep.com, Apollo 2026-12-06)
 - Milan Williams, author of "Introducing Semgrep Guardian" and "The Fastest Fix is the One Never Committed" (Nov 12, 2026); title not stated on page · LinkedIn: not found · source: https://semgrep.dev/blog/we-have-mythos-at-home (blog index) (email: pending Apollo)
 - Notes: Drew Dennison is co-founder and Co-CTO, Isaac Evans is CEO (same Business Wire release). Size from https://www.reveliolabs.com/companies/semgrep/employees.
 
 ## Email draft
-To: Cathy Polinsky
-Subject: Guardian waking the agent back up
+To: Cathy Polinsky <cathy@semgrep.com>
+Subject: AI Engineer reaching out about Semgrep's Guardian work
 
 Hi Cathy,
 
-In your October release notes, Guardian scans in the background, and if the coding agent has already stopped, it wakes the agent up to fix what it found. That turns security review into part of the agent's loop instead of a report someone reads later.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Semgrep Guardian. In your November post on what shipped in October, Guardian scans in the background and, if the coding agent has already stopped, wakes it up to fix what it found. That makes security review part of the agent's loop instead of a report someone reads later.
 
-I'm an AI Engineer at Project 990. My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer checks each one and sends weak outputs back for another pass.
+My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer checks each one and sends weak outputs back for another pass.
 
 Would you be open to a 15-minute chat about engineering roles at Semgrep?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-06 email found in Apollo (cathy@semgrep.com); Apollo title: Co-CTO and SVP of Engineering; subject and opener rewritten to the new rule; Gmail draft created.

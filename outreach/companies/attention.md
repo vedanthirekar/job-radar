@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 pipeline raised coverage from 50% to 93.5% by adding backup data sources when the main record was missing, and uses an LLM-as-judge layer to catch invented facts. Same two problems the post names: missing joins and made-up content in generated briefs.
 
 ## People
-- Matthias Wickenburg, Co-Founder & CTO · LinkedIn: not found · source: https://www.cbinsights.com/company/attention/people (also named co-founder and CTO in https://www.finanzwire.com/press-release/attention-raises-30m-series-b-to-build-the-ai-system-that-runs-revenue-teams-not-just-records-them-cV9qzDmTpFj, Jun 29, 2026) (email: pending Apollo)
+- Matthias Wickenburg, Co-Founder & CTO · LinkedIn: not found · source: https://www.cbinsights.com/company/attention/people (also named co-founder and CTO in https://www.finanzwire.com/press-release/attention-raises-30m-series-b-to-build-the-ai-system-that-runs-revenue-teams-not-just-records-them-cV9qzDmTpFj, Jun 29, 2026) (email: matthias@attention.com, Apollo 2026-12-06)
 - Anis Bennaceur, Co-Founder & CEO · LinkedIn: not found · source: https://www.finanzwire.com/press-release/attention-raises-30m-series-b-to-build-the-ai-system-that-runs-revenue-teams-not-just-records-them-cV9qzDmTpFj (email: pending Apollo)
 - Notes: The hook post has no named author. Raised a $30M Series B (press release Jun 29, 2026). Size from https://builtin.com/company/attention (87 total). Company is over 50 people, so the CTO is the first contact.
 
 ## Email draft
-To: Matthias Wickenburg
-Subject: The 63% CRM join rate
+To: Matthias Wickenburg <matthias@attention.com>
+Subject: AI Engineer reaching out about Attention's AI call prep work
 
 Hi Matthias,
 
-Attention's post on automated call prep was refreshingly honest, especially the finding that only about 63% of your external calls joined to a CRM opportunity, and the advice to grade briefs by hand for invented facts. Those are the two problems I spend most of my time on.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Attention's AI for revenue teams. In August Attention published a refreshingly honest post on automated sales call prep: only about 63% of your external calls linked to a CRM opportunity, and it advised grading briefs by hand for invented facts. Those are the two problems I spend most of my time on.
 
-I'm an AI Engineer at Project 990. My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings. When the main record was missing, I added backup data sources, and an LLM-as-judge layer checks each output for claims the sources don't support.
+My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings. When the main record was missing, I added backup sources, and an LLM-as-judge layer flags claims the sources don't support.
 
 Would you be open to a 15-minute chat about engineering roles at Attention?
 
@@ -31,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-06 email found in Apollo (matthias@attention.com); subject and opener rewritten to the new rule; Gmail draft created.

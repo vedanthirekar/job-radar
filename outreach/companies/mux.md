@@ -6,19 +6,19 @@
 - Vedant's angle: Project 990 LLM pipeline on open-source models with an LLM-as-judge layer; comparing runs and judging which change improved output is the same problem the playground's Compare view addresses.
 
 ## People
-- Adam Brown, Co-Founder & CTO · LinkedIn: not found · source: https://www.mux.com/team?selected=leadership (email: pending Apollo)
+- Adam Brown, Co-Founder & CTO · LinkedIn: not found · source: https://www.mux.com/team?selected=leadership (email: adam@mux.com, Apollo 2026-12-06)
 - Walker Frankenberg, Senior Software Engineer (author of the hook post) · LinkedIn: not found · source: https://www.mux.com/blog/tune-ai-workflows-before-you-build-introducing-mux-robots-playground (email: pending Apollo)
 - Notes: Also on the leadership page: Victor Boutté, AI Tech Lead; Ryan Grothouse, VP Engineering. GA post URL https://www.mux.com/blog/mux-robots-ga could not be fetched (blocked); GA date and "stable v1 API" come from the blog index https://mux.com/blog and the update note on the playground post. Size from https://builtinsf.com/company/mux.
 
 ## Email draft
-To: Adam Brown
-Subject: The Robots playground Compare view
+To: Adam Brown <adam@mux.com>
+Subject: AI Engineer reaching out about Mux Robots AI workflows
 
 Hi Adam,
 
-Walker Frankenberg's post on the Mux Robots playground made a point I liked: you should see exactly what a parameter change did before you build on it. Two jobs side by side, with the steering that produced each, is close to the problem I work on every week.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Mux Robots. In October Walker Frankenberg wrote about the new Robots playground, where you run a workflow more than once and the Compare view shows two jobs side by side with the settings that produced each.
 
-I'm an AI Engineer at Project 990. I run an LLM pipeline on open-source models that writes mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer checks each output before it ships. Much of my time goes into comparing runs and deciding which change actually helped.
+I run an LLM pipeline on open-source models that writes mission statements for 175,000+ nonprofits from IRS filings, with an LLM-as-judge layer checking each output. Much of my time goes into comparing runs and deciding which change actually helped.
 
 Would you be open to a 15-minute chat about engineering roles on Mux Robots?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-06 email found in Apollo (adam@mux.com); subject and opener rewritten to the new rule; Gmail draft created.

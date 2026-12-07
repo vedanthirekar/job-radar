@@ -6,18 +6,18 @@
 - Vedant's angle: Project 990 pipeline that reads IRS filings with open-source models (Mistral, Gemma) for 175,000+ nonprofits, with an LLM-as-judge layer checking output quality. Document-to-data work with model-based verification.
 
 ## People
-- Brian Weiss, CTO · LinkedIn: not found · source: https://www.hyperscience.ai/about-us/ (email: pending Apollo)
+- Brian Weiss, CTO · LinkedIn: not found · source: https://www.hyperscience.ai/about-us/ (email: brian.weiss@hyperscience.com, Apollo 2026-12-06)
 - Notes: Over 50 people, so CTO is the contact. Andrew Joiner is CEO. Boyan Kelchev (VP, Product) and Chip VonBurg (Field CTO) presented the Spring '26 release webinar (https://www.hyperscience.ai/?p=13895). No engineer author found. Size from https://builtin.com/company/hyperscience.
 
 ## Email draft
-To: Brian Weiss
-Subject: ORCA 2 and ground truth
+To: Brian Weiss <brian.weiss@hyperscience.com>
+Subject: AI Engineer reaching out about Hyperscience's ORCA 2 work
 
 Hi Brian,
 
-The Fall 2026 Hypercell release caught my attention because ORCA 2 can generate ground-truth data for downstream models, and Auto-Labeling pairs ORCA segmentation with frontier models to pre-annotate documents. Andrew's line that enterprise AI has a data problem, not a model problem, matches what I see every day.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Hyperscience's Hypercell platform. In the Fall 2026 release in September, ORCA 2 started generating ground-truth data for downstream models, and Auto-Labeling pairs ORCA segmentation with frontier models to pre-annotate documents. Andrew's line that enterprise AI has a data problem, not a model problem, matches what I see every day.
 
-I'm an AI Engineer at Project 990. My pipeline reads IRS filings and uses open-source models (Mistral, Gemma) to write mission statements for 175,000+ nonprofits, with an LLM-as-judge layer checking which outputs are good enough to keep.
+My pipeline reads IRS filings and uses open-source models (Mistral, Gemma) to write mission statements for 175,000+ nonprofits, with an LLM-as-judge layer checking which outputs are good enough to keep.
 
 Would you be open to a 15-minute chat about engineering roles at Hyperscience?
 
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-06 email found in Apollo (brian.weiss@hyperscience.com); subject and opener rewritten to the new rule; Gmail draft created.

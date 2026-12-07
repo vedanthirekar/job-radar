@@ -6,17 +6,17 @@
 - Vedant's angle: His multi-agent ticket resolution system (LangGraph, FastAPI) holds sensitive actions for human approval and is checked against a 60-case golden test set, the same "stop the agent before it does damage" idea as the plugin's hooks.
 
 ## People
-- Harry Kim, Co-founder & CTO · LinkedIn: https://www.linkedin.com/in/ysharrykim · source: https://siliconvalleyinvestclub.com/companies/sendbird/team/harry-kim/ (email: pending Apollo)
+- Harry Kim, Co-Founder & Chief Architect (Apollo, 2026-12-06; a third-party profile said CTO) · LinkedIn: https://www.linkedin.com/in/ysharrykim · source: https://siliconvalleyinvestclub.com/companies/sendbird/team/harry-kim/ (email: harry.kim@sendbird.com, Apollo 2026-12-06)
 - Tez Park, iOS Engineer (author of the hook post) · LinkedIn: not found · source: https://sendbird.com/blog/sendbird-client-plugin-vs-chat-sdk-agent-skills (email: pending Apollo)
 - Notes: John S. Kim is co-founder and CEO (https://www.cmswire.com/the-wire/sendbird-launches-agent-steward-to-bring-full-autonomy-and-ownership-to-ai-customer-experiences/). Harry Kim's CTO title comes from a third-party profile; confirm it is current before sending. Size and HQ from https://builtin.com/company/sendbird.
 
 ## Email draft
-To: Harry Kim
-Subject: Hooks in the Sendbird Client Plugin
+To: Harry Kim <harry.kim@sendbird.com>
+Subject: AI Engineer reaching out about Sendbird's coding agent plugin
 
 Hi Harry,
 
-Tez Park's post on the Sendbird Client Plugin made a point I agree with: instructions alone don't keep a coding agent honest. Blocking Sendbird API code that doesn't cite a source, and holding `delete --yes` until a person approves, is a real check, and the post found no hooks in the eight other vendors' repos it looked at.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Sendbird's AI agent tools. In November Tez Park wrote about the Sendbird Client Plugin for Claude Code and Codex. Its hooks block Sendbird API code that doesn't cite a source and hold destructive commands like delete --yes until a person approves, and the post found no hooks in the eight other vendors' repos it checked.
 
 I built a multi-agent ticket resolution system with LangGraph and FastAPI where sensitive actions wait for human approval, and a 60-case golden test set checks how it behaves.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-06 email found in Apollo (harry.kim@sendbird.com); Apollo title: Co-Founder & Chief Architect (not CTO); subject and opener rewritten to the new rule; Gmail draft created.

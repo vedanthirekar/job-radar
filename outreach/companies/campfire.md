@@ -6,19 +6,19 @@
 - Vedant's angle: Multi-agent ticket resolution system (LangGraph, FastAPI, PostgreSQL job queue) with human approval for sensitive actions and a 60-case golden test set: the same human-approves-every-write design.
 
 ## People
-- John Glasgow, CEO, CFO and founder · LinkedIn: not found · source: https://unite.ai/john-glasgow-ceo-cfo-and-founder-of-campfire-interview-series (email: pending Apollo)
+- John Glasgow, CEO, CFO and founder · LinkedIn: not found · source: https://unite.ai/john-glasgow-ceo-cfo-and-founder-of-campfire-interview-series (email: john@campfire.ai, Apollo 2026-12-06)
 - Brendan Doyle, Head of Product (author of the Migration Agent post) · LinkedIn: not found · source: https://www.cpapracticeadvisor.com/2026/09/08/campfire-introduces-migration-agent/189823/ (email: pending Apollo)
 - Notes: No CTO or engineering lead found. Campfire has an open AI Engineer posting (https://builtin.com/job/ai-engineer/7242750, seen in search results only, not opened). Brendan is product, not engineering, so his note asks for the right person rather than a referral.
 
 ## Email draft
-To: John Glasgow
-Subject: "Not autonomous, by design"
+To: John Glasgow <john@campfire.ai>
+Subject: AI Engineer reaching out about Campfire's Migration Agent
 
 Hi John,
 
-Brendan Doyle wrote this about Migration Agent: "It is not autonomous, by design." Every write needs human approval, it stops and asks on a duplicate account or a mapping conflict, and the reconciliation workbook traces every figure back to the source export.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Campfire's AI agents. In September Brendan Doyle wrote about Migration Agent, which moves a company's general ledger into Campfire: "It is not autonomous, by design." Every write needs human approval, and it stops and asks on a duplicate account or a mapping conflict.
 
-I built a multi-agent ticket resolution system in LangGraph and FastAPI on the same idea: sensitive actions wait for a person to approve them, and a 60-case golden test set checks the agents before changes go out. Today I'm an AI Engineer at Project 990, running LLM pipelines over IRS filings for 175,000+ nonprofits.
+I built a multi-agent ticket resolution system in LangGraph and FastAPI on the same idea: sensitive actions wait for a person to approve them, and a 60-case golden test set checks the agents before changes go out.
 
 Would you be open to a 15-minute chat about engineering roles at Campfire?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-06 email found in Apollo (john@campfire.ai); subject and opener rewritten to the new rule; Gmail draft created.

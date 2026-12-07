@@ -6,19 +6,19 @@
 - Vedant's angle: multi-agent ticket resolution project (LangGraph, FastAPI) where sensitive actions wait for human approval, the same "where must an agent stop and ask" question as Material's gating.
 
 ## People
-- Chris Park, Co-founder & VP, Engineering (technical co-founder; no CTO listed) · LinkedIn: not found · source: https://material.security/about (email: pending Apollo)
+- Chris Park, Co-founder & VP, Engineering (technical co-founder; no CTO listed) · LinkedIn: not found · source: https://material.security/about (email: chris@material.security, Apollo 2026-12-06)
 - Abhishek Agrawal, Co-founder & CEO (author of the hook post) · LinkedIn: not found · source: https://material.security/about (email: pending Apollo)
 - Notes: Ryan Noon is Co-founder & Chairman. Under 100 people, so the CEO is also a fair target. Size from https://builtin.com/company/material-security.
 
 ## Email draft
-To: Chris Park
-Subject: Gating agent access to the mailbox
+To: Chris Park <chris@material.security>
+Subject: AI Engineer reaching out about Material's agentic email security
 
 Hi Chris,
 
-Abhishek's post on securing agentic access to email laid out a hard problem clearly: Gmail and Outlook give an agent all of a mailbox or none of it, so Material gates sensitive messages and asks for human escalation before an agent can read them.
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Material's security for AI agents. In November Abhishek wrote about securing agentic access to email: Gmail and Outlook give an agent all of a mailbox or none of it, so Material gates sensitive messages and requires human escalation before an agent can read them.
 
-I'm an AI Engineer at Project 990. On my own time I built a multi-agent ticket resolution system with LangGraph and FastAPI, where any sensitive action waits for a human to approve it before it runs. Deciding where an agent must stop and ask is the same question your gating answers.
+I built a multi-agent ticket resolution system with LangGraph and FastAPI where any sensitive action waits for a person to approve it before it runs. Deciding where an agent must stop and ask is the same question your gating answers.
 
 Would you be open to a 15-minute chat about engineering roles at Material?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-06 email found in Apollo (chris@material.security); subject and opener rewritten to the new rule; Gmail draft created.

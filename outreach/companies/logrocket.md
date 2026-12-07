@@ -6,19 +6,19 @@
 - Vedant's angle: His multi-agent ticket resolution system (LangGraph, FastAPI, PostgreSQL job queue) routes tickets to agents and requires human approval for sensitive actions, tested on a 60-case golden set. Same shape as auto-dispatch with criteria and a human checkpoint.
 
 ## People
-- Matt Arbesfeld, CEO & Co-Founder (author of the hook post) · LinkedIn: not found · source: https://blog.logrocket.com/author/mattarbesfeld and https://www.cbinsights.com/company/logrocket/people (email: pending Apollo)
+- Matt Arbesfeld, CEO & Co-Founder (author of the hook post) · LinkedIn: not found · source: https://blog.logrocket.com/author/mattarbesfeld and https://www.cbinsights.com/company/logrocket/people (email: mata@logrocket.com, Apollo 2026-12-06)
 - Ben Edelstein, Founder (blog bio: "Founder @LogRocket, formerly @Google"; current title not confirmed) · LinkedIn: not found · source: https://blog.logrocket.com/@edelstein (email: pending Apollo)
 - Notes: No CTO found. Matt is the technical co-founder who writes the product posts, so he is the main contact. Size and HQ from https://builtin.com/company/logrocket (95 total). Founded 2016, 3,000+ customers per https://www.globenewswire.com/news-release/2026/06/23/3316370/0/en/the-era-of-self-improving-software-is-here-logrocket-now-auto-dispatches-coding-agents-to-fix-user-issues.html
 
 ## Email draft
-To: Matt Arbesfeld
-Subject: Auto-dispatch criteria
+To: Matt Arbesfeld <mata@logrocket.com>
+Subject: AI Engineer reaching out about LogRocket's agent auto-fix work
 
 Hi Matt,
 
-Your self-improving software post made a design choice I agree with: teams set the severity, surface area and issue types an agent may take a first pass at, and people keep the pull request review, the part that "actually required human judgment."
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on LogRocket's self-improving software. In your June post introducing it, teams set the severity, surface area and issue types an agent may take a first pass at, Galileo sends each issue to a coding agent, and people keep the pull request review, the part that "actually required human judgment."
 
-I built a smaller version of that loop: a multi-agent ticket resolution system in LangGraph and FastAPI with a PostgreSQL job queue, where agents handle routine tickets and anything sensitive waits for human approval. I test it against a 60-case golden set. Today I'm an AI Engineer at Project 990, running LLM pipelines in production.
+I built a smaller version of that loop: a multi-agent ticket resolution system in LangGraph and FastAPI where agents handle routine tickets, anything sensitive waits for human approval, and a 60-case golden set checks the results.
 
 Would you be open to a 15-minute chat about engineering roles at LogRocket?
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-06 email found in Apollo (mata@logrocket.com); subject and opener rewritten to the new rule; Gmail draft created.
