@@ -40,3 +40,22 @@ Every change to a person goes into `people.csv` in the same commit as the compan
 - About 90 to 120 words. No em dashes. LinkedIn notes up to 300 characters.
 - Never send immediately. Emails go out only through Gmail's Schedule send at the batch time above, after Vedant's one confirmation for that batch.
 - Older company files may still have drafts in the old format (hook-only subject, STEM OPT line, typed signature). Fix them to these rules when creating the Gmail draft.
+
+## Follow-ups (automatic)
+
+A scheduled task ("Founder outreach follow-ups") runs Monday, Tuesday and Wednesday at about 1:30 pm Eastern and sends follow-ups directly from Gmail as replies in the original thread, with Vedant's Gmail signature. No browser needed.
+
+- Only founder-outreach emails: addresses in `people.csv` that have an email, confirmed as actually sent in Gmail (`in:sent to:<address>`). The send date comes from Gmail.
+- Two follow-ups per person, then stop.
+- Follow-up 1 goes the week after the original was sent (weeks run Monday to Sunday): sent Monday or Tuesday → next Monday; Wednesday or Thursday → next Tuesday; Friday, Saturday or Sunday → next Wednesday.
+- Follow-up 2 goes one week after follow-up 1, on the same weekday.
+- If a run was missed, anything overdue goes out on the next run.
+- Skip anyone who replied (in the thread or in a new email from their address), anyone whose email bounced, and any company marked `replied`, `interview` or `no`. Out-of-office auto-replies don't count as replies. A real reply sets the company to `replied` and gets flagged to Vedant.
+- Follow-up 1 text:
+  "Hi <first name>,
+  Just following up on my email from last week about <Company>'s <work>. Would you have 15 minutes for a quick chat, or could you point me to the right person?"
+- Follow-up 2 text:
+  "Hi <first name>,
+  Checking in once more on my note about <Company>'s <work>. Would you have 15 minutes sometime soon, or could you point me to the right person?"
+- <work> is the short phrase from the original subject ("AI Engineer reaching out about <Company>'s <work>"). For older hook-style subjects, use a short plain phrase for the same work from the company file.
+- Record in `people.csv` `followup` ("FU1 sent YYYY-MM-DD; FU2 sent YYYY-MM-DD") and a Log line in the company file. Commit and push.
