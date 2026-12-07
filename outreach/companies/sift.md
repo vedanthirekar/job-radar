@@ -35,3 +35,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-29 email found in Apollo; Gmail draft created. Note: email is on the siftscience.com domain.
 - 2026-11-30 added 1 LinkedIn contact(s) from Vedant: Sim W.
 - 2026-11-30 email scheduled in Gmail by Vedant (counts as sent; follow-up due 5 business days after it goes out)
+- 2026-12-07 follow-up 1 sent to Jason Fama

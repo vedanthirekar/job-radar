@@ -43,3 +43,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-30 Vedant held this draft back (subject and opener too vague); rewrote both in the file and the Gmail draft. Not sent yet.
 - 2026-11-30 Vedant: "the Highlights post" needed context; added what Highlights is and when it launched (file and Gmail draft)
 - 2026-11-30 email to Saahil Jain sent (confirmed in Gmail Sent)
+- 2026-12-07 follow-up 1 sent to Saahil Jain

@@ -34,3 +34,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-26 researched
 - 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created
 - 2026-12-02 email sent (confirmed in Gmail Sent)
+- 2026-12-02 reply: Char Delapena (Talent & People) asked for resume (Vedant sent it); no open eng roles now, working through 2027 hiring plans. Status set to replied 2026-12-07.

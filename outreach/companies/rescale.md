@@ -38,3 +38,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-30 added 1 LinkedIn contact(s) from Vedant: Nathan Langlois
 - 2026-11-30 Vedant held this draft back (subject and opener too vague); rewrote both in the file and the Gmail draft. Not sent yet.
 - 2026-11-30 email to Adam McKenzie sent (confirmed in Gmail Sent)
+- 2026-12-07 follow-up 1 sent to Adam McKenzie
