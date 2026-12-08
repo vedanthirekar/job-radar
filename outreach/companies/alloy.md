@@ -36,3 +36,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-29 email found in Apollo; Gmail draft created
 - 2026-11-30 email scheduled in Gmail by Vedant (counts as sent; follow-up due 5 business days after it goes out)
 - 2026-12-07 follow-up 1 sent to Charles Hearn
+- 2026-12-08 LinkedIn connection request with note sent to Charles Hearn.

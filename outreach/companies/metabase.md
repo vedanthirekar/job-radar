@@ -35,3 +35,5 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created
 - 2026-12-03 Sameer Al-Sakran LinkedIn note rewritten (old one claimed something Vedant never said)
 - 2026-12-04 email sent (confirmed in Gmail Sent)
+- 2026-12-08 LinkedIn connection request with note sent to Sameer Al-Sakran.
+- 2026-12-08 LinkedIn connection request with note sent to Aleksandr Lesnenko.

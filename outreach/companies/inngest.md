@@ -36,3 +36,5 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-01 Duc Nguyen note rewritten (old one claimed Vedant follows the changelog, which he never said)
 - 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created
 - 2026-12-04 email sent (confirmed in Gmail Sent)
+- 2026-12-08 LinkedIn connection request with note sent to Dan Farrelly.
+- 2026-12-08 LinkedIn request to Duc Nguyen not sent: no matching profile found on LinkedIn.
