@@ -35,3 +35,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-29 enrichment: not looked up yet (daily Apollo reveal limit reached).
 - 2026-12-01 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created
 - 2026-12-02 email sent (confirmed in Gmail Sent)
+- 2026-12-08 follow-up 1 sent to Sohail Aslam

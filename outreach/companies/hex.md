@@ -36,3 +36,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-02 email sent (confirmed in Gmail Sent)
 - 2026-12-07 LinkedIn connection request with note sent to Caitlin Colgrove.
 - 2026-12-07 LinkedIn connection request with note sent to Charlie Imhoff.
+- 2026-12-08 follow-up 1 sent to Caitlin Colgrove

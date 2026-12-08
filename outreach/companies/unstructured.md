@@ -36,3 +36,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-02 email sent (confirmed in Gmail Sent)
 - 2026-12-08 LinkedIn connection request with note sent to Crag Wolfe.
 - 2026-12-08 LinkedIn connection request with note sent to Brian S. Raymond.
+- 2026-12-08 follow-up 1 sent to Crag Wolfe
