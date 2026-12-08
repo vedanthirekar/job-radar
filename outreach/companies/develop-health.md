@@ -34,3 +34,5 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-26 researched
 - 2026-12-03 email found in Apollo; subject and opener rewritten to the new rule; Gmail draft created
 - 2026-12-04 email sent (confirmed in Gmail Sent)
+- 2026-12-07 LinkedIn connection request with note sent to Ben Easton.
+- 2026-12-07 LinkedIn connection request with note sent to Mel van Londen.

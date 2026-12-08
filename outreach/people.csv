@@ -1,14 +1,14 @@
 company,person,title,linkedin_url,email,email_status,email_outreach,email_subject,followup,linkedin_status,reply,notes,updated
 AcuityMD,Robert Coe,CTO & Co-Founder,,,not found in Apollo,,,,"note ready, not sent",,,2026-11-30
 AcuityMD,Adam Berger,SVP of Engineering,,,not looked up,,,,"note ready, not sent",,,2026-11-30
-Airbyte,Michel Tricot,CEO & Co-Founder,,micheltricot@airbyte.com,found (Apollo),sent 2026-12-04,AI Engineer reaching out about Airbyte's data infrastructure for AI,due 2026-12-11 if no reply,"note ready, not sent",,Vedant changed the address from michel.tricot@airbyte.com before sending,2026-12-04
-Airbyte,Rodi Reich-Zilberman,Engineer (author of the performance post),,,not looked up,,,,"note ready, not sent",,,2026-11-30
+Airbyte,Michel Tricot,CEO & Co-Founder,https://www.linkedin.com/in/micheltricot/,micheltricot@airbyte.com,found (Apollo),sent 2026-12-04,AI Engineer reaching out about Airbyte's data infrastructure for AI,due 2026-12-11 if no reply,sent 2026-12-07,,Vedant changed the address from michel.tricot@airbyte.com before sending,2026-12-07
+Airbyte,Rodi Reich-Zilberman,Engineer (author of the performance post),,,not looked up,,,,sent 2026-12-07,,,2026-12-07
 Alloy,Charles Hearn,Co-founder & CTO,https://www.linkedin.com/in/charleshearn,charles@alloy.com,found (Apollo),sent 2026-11-30,The 98% precision on watchlist reviews,FU1 sent 2026-12-07,"note ready, not sent",,,2026-12-07
 Alloy,Sam Swift,"VP of Engineering, Intelligence",,,not looked up,,,,"note ready, not sent",,,2026-11-30
 Anomalo,Jeremy Stanley,Co-founder & Chief Scientist,,,not found in Apollo,,,,"note ready, not sent",,no Apollo match for Jeremy Stanley at Anomalo,2026-12-01
 Anomalo,Elliot Shmukler,Co-founder & CEO,,,not looked up,,,,"note ready, not sent",,,2026-11-30
-Anterior,Abdel Mahmoud,Co-founder & CEO,https://www.linkedin.com/in/abdelmahmoud/,abdel@anterior.com,found (Apollo),sent 2026-12-04,AI Engineer reaching out about Anterior's prior auth AI,due 2026-12-11 if no reply,"note ready, not sent",,,2026-12-04
-Anterior,Saul Howard,VP of Engineering,https://linkedin.com/in/saulhoward,,not looked up,,,,"note ready, not sent",,,2026-11-30
+Anterior,Abdel Mahmoud,Co-founder & CEO,https://www.linkedin.com/in/abdelmahmoud/,abdel@anterior.com,found (Apollo),sent 2026-12-04,AI Engineer reaching out about Anterior's prior auth AI,due 2026-12-11 if no reply,sent 2026-12-07,,,2026-12-07
+Anterior,Saul Howard,VP of Engineering,https://linkedin.com/in/saulhoward,,not looked up,,,,sent 2026-12-07,,,2026-12-07
 AppZen,Kunal Verma,Co-founder & CTO,https://www.linkedin.com/in/kunalv/,kverma@appzen.com,found (Apollo),sent 2026-11-30,ZenLM Plus and picking the model per task,FU1 sent 2026-12-07,"note ready, not sent",,,2026-12-07
 AppZen,Anant Kale,Co-founder & CEO,https://www.linkedin.com/in/anantkale/,,not looked up,,,,no note,,,2026-11-30
 AppZen,Debashish Panigrahi,"VP of AI / Machine Learning, AppZen",https://www.linkedin.com/in/debashish-panigrahi-70b2194/,,not looked up,,,,"note ready, not sent",,,2026-11-30
@@ -31,17 +31,17 @@ Certa,Vatsal Juneja,Chief Technology Officer,https://www.linkedin.com/in/vatsalj
 Certa,Rahul Sunil,"AI Engineer (GenAI Product Lead), based in India",,,not looked up,,,,"note ready, not sent",,,2026-11-30
 Check Technologies,Vivek Patel,Co-Founder & CTO,,,not looked up,,,,"note ready, not sent",,,2026-11-30
 Clerk,Braden Sidoti,Co-founder (engineer per TechCrunch; CTO title not confirmed),,braden@clerk.dev,found (Apollo),"Gmail draft, not sent",AI Engineer reaching out about Clerk's auth for AI agents,,"note ready, not sent",,,2026-12-06
-Comet,Nimrod Lahav,Co-founder & CTO,https://www.linkedin.com/in/nimrod-lahav-59805724/,nimrod@comet.com,found (Apollo),sent 2026-12-02,AI Engineer reaching out about Comet's Opik team,due 2026-12-09 if no reply,"note ready, not sent",,,2026-12-03
-Comet,Gideon Mendels,Co-founder & CEO,https://www.linkedin.com/in/gideon-mendels/,,not looked up,,,,"note ready, not sent",,,2026-11-30
+Comet,Nimrod Lahav,Co-founder & CTO,https://www.linkedin.com/in/nimrod-lahav-59805724/,nimrod@comet.com,found (Apollo),sent 2026-12-02,AI Engineer reaching out about Comet's Opik team,due 2026-12-09 if no reply,sent 2026-12-07,,,2026-12-07
+Comet,Gideon Mendels,Co-founder & CEO,https://www.linkedin.com/in/gideon-mendels/,,not looked up,,,,sent 2026-12-07,,,2026-12-07
 Cortex,Ganesh Datta,Co-founder & CTO (author of the hook post),,ganesh.datta@cortex.io,found (Apollo),"Gmail draft, not sent",AI Engineer reaching out about Cortex's engineering platform,,"note ready, not sent",,,2026-12-06
-Cube,Pavel Tiunov,Co-founder & CTO,,pavel@cube.dev,found (Apollo),sent 2026-12-02,AI Engineer reaching out about Cube's agent-built apps,due 2026-12-09 if no reply,"note ready, not sent",,,2026-12-03
-Cube,Artyom Keydunov,Co-founder & CEO,,,not looked up,,,,"note ready, not sent",,,2026-11-30
+Cube,Pavel Tiunov,Co-founder & CTO,https://www.linkedin.com/in/paveltiunov/,pavel@cube.dev,found (Apollo),sent 2026-12-02,AI Engineer reaching out about Cube's agent-built apps,due 2026-12-09 if no reply,sent 2026-12-07,,,2026-12-07
+Cube,Artyom Keydunov,Co-founder & CEO,https://www.linkedin.com/in/keydunov/,,not looked up,,,,sent 2026-12-07,,,2026-12-07
 Descope,Slavik Markovich,Co-Founder and CEO,,slavik@descope.com,found (Apollo),"Gmail draft, not sent",AI Engineer reaching out about Descope's agent identity work,,"note ready, not sent",,"Apollo showed the email with a grey icon, possibly unverified",2026-12-06
 Descope,Rohit Ganguly (author of the Hub 3.0 launch blog post; title not shown),,,,not looked up,,,,"note ready, not sent",,,2026-11-30
 Descript,Laura Burkhauser,CEO (succeeded founder Andrew Mason),,,not looked up,,,,"note ready, not sent",,,2026-11-30
 Descript,Helen Zeng,"Product Lead (author of the engineering post ""Don't ship your API as an MCP"")",,,not looked up,,,,"note ready, not sent",,,2026-11-30
-Develop Health,Mel van Londen,Co-founder & CEO,,mel@develophealth.ai,found (Apollo),sent 2026-12-04,AI Engineer reaching out about Develop Health's prior auth automation,due 2026-12-11 if no reply,"note ready, not sent",,,2026-12-04
-Develop Health,Ben Easton,Co-founder (title not confirmed),,,not looked up,,,,"note ready, not sent",,,2026-11-30
+Develop Health,Mel van Londen,Co-founder & CEO,https://www.linkedin.com/in/mvanlonden/,mel@develophealth.ai,found (Apollo),sent 2026-12-04,AI Engineer reaching out about Develop Health's prior auth automation,due 2026-12-11 if no reply,sent 2026-12-07,,,2026-12-07
+Develop Health,Ben Easton,Co-founder (title not confirmed),https://www.linkedin.com/in/benjamineaston/,,not looked up,,,,sent 2026-12-07,,,2026-12-07
 Domino Data Lab,Nick Elprin,"Co-founder, Chief Product Officer & President (leads product and engineering)",,nick@dominodatalab.com,found (Apollo),"Gmail draft, not sent",AI Engineer reaching out about Domino's enterprise AI platform,,"note ready, not sent",,,2026-12-06
 Doppel,Rahul Madduluri,CTO & Co-Founder (ex-Uber ML engineer),https://www.linkedin.com/in/rahulmadduluri/,,not looked up,,,,"note ready, not sent",,,2026-11-30
 dv01,Kevin Hsu,"VP, Engineering",,,not found in Apollo,,,,"note ready, not sent",,,2026-11-30
@@ -61,17 +61,17 @@ Fullstory,Irv Salisbury,"Director, Solutions Architecture (author of the hook po
 Gamma,James Fox,Co-founder & CTO,https://www.linkedin.com/in/james-f-fox,james.fox@gamma.app,found (Apollo),"Gmail draft, not sent",AI Engineer reaching out about Gamma's AI agent,,"note ready, not sent",,,2026-12-04
 Garner Health,Michi Kono,Chief Technology Officer,,,not found in Apollo,,,,"note ready, not sent",,,2026-11-30
 Gradient AI,Stan Smith,CEO,,,not found in Apollo,,,,"note ready, not sent",,,2026-12-04
-Health Gorilla,Ryan Smith,Chief Technology Officer (appointed Aug 2026),,rsmith@healthgorilla.com,found (Apollo),sent 2026-12-04,AI Engineer reaching out about Health Gorilla's data platform,due 2026-12-11 if no reply,"note ready, not sent",,,2026-12-04
-Health Gorilla,Carolyn Groessl,Developer changelog author (title unknown),,,not looked up,,,,"note ready, not sent",,,2026-11-30
-Hex,Caitlin Colgrove,Co-founder & CTO,,ccolgrove@hex.tech,found (Apollo),sent 2026-12-02,AI Engineer reaching out about Hex's Knowledge Engine,due 2026-12-09 if no reply,"note ready, not sent",,,2026-12-03
-Hex,Charlie Imhoff,Engineer (author of the Hex 4.0 rewrite post),,,not looked up,,,,"note ready, not sent",,,2026-11-30
+Health Gorilla,Ryan Smith,Chief Technology Officer (appointed Aug 2026),https://www.linkedin.com/in/rysmit/,rsmith@healthgorilla.com,found (Apollo),sent 2026-12-04,AI Engineer reaching out about Health Gorilla's data platform,due 2026-12-11 if no reply,sent 2026-12-07,,,2026-12-07
+Health Gorilla,Carolyn Groessl,Developer changelog author (title unknown),https://www.linkedin.com/in/carolyn-g-15b13418/,,not looked up,,,,sent 2026-12-07,,,2026-12-07
+Hex,Caitlin Colgrove,Co-founder & CTO,https://www.linkedin.com/in/colgrove/,ccolgrove@hex.tech,found (Apollo),sent 2026-12-02,AI Engineer reaching out about Hex's Knowledge Engine,due 2026-12-09 if no reply,sent 2026-12-07,,,2026-12-07
+Hex,Charlie Imhoff,Engineer (author of the Hex 4.0 rewrite post),https://www.linkedin.com/in/charlie-imhoff-a89837b0/,,not looked up,,,,sent 2026-12-07,,,2026-12-07
 Honeycomb,Charity Majors,Co-founder & CTO,,,not found in Apollo,,,,"note ready, not sent",,no Apollo match for Charity Majors at Honeycomb,2026-12-06
 Honeycomb,Fred Hebert,"Engineer (author of ""How Honeycomb Private Cloud Drinks From the Fire Hose,"" Oct 5, 2026; title not shown)",,,not looked up,,,,"note ready, not sent",,,2026-11-30
 Hyperproof,Dave Brennen,"Vice President, Engineering (name also spelled ""Brennan"" in a photo caption on the same page; confirm spelling in Apollo)",,,not looked up,,,,"note ready, not sent",,,2026-11-30
 Hyperproof,Craig Unger,CEO and Founder,,,not looked up,,,,"note ready, not sent",,,2026-11-30
 Hyperscience,Brian Weiss,CTO,,brian.weiss@hyperscience.com,found (Apollo),"Gmail draft, not sent",AI Engineer reaching out about Hyperscience's ORCA 2 work,,"note ready, not sent",,,2026-12-06
 Imbue,Josh Albrecht,Co-founder & CTO (title confirmed as of 2024),,josh@imbue.com,found (Apollo),sent 2026-12-04,AI Engineer reaching out about Imbue's research agents,due 2026-12-11 if no reply,"note ready, not sent",,,2026-12-04
-Imbue,Daniel Mewes,Engineer (Catalyst post author),,,not looked up,,,,"note ready, not sent",,,2026-11-30
+Imbue,Daniel Mewes,Engineer (Catalyst post author),https://www.linkedin.com/in/danielmewes/,,not looked up,,,,do not send,,"Left Imbue; Member of Technical Staff at Anthropic since Oct 2026 (LinkedIn, 2026-12-07)",2026-12-07
 Inferact,Woosuk Kwon,Co-founder & CTO,,woosuk@inferact.ai,found (Apollo),"Gmail draft, not sent",AI Engineer reaching out about Inferact's vLLM work,,"note ready, not sent",,,2026-12-04
 Inferact,Simon Mo,Co-founder & CEO,,,not looked up,,,,"note ready, not sent",,,2026-11-30
 Inflection AI,Sean White,CEO,,sean@inflection.ai,found (Apollo),sent 2026-11-30,Pi Journeys and the memory prosthetic,FU1 sent 2026-12-07,"note ready, not sent",,,2026-12-07
