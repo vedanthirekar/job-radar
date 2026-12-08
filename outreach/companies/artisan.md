@@ -6,27 +6,23 @@
 - Vedant's angle: His multi-agent ticket resolution project (LangGraph, FastAPI, PostgreSQL job queue) where sensitive actions wait for human approval, tested on a 60-case golden set with LangSmith tracing. Same "when does the agent stop and ask a human" design question.
 
 ## People
-- Sam Stallings, Founder & CPTO · LinkedIn: not found · source: https://www.crunchbase.com/person/sam-stallings (also listed as Founder on https://www.ycombinator.com/companies/artisan) (email: pending Apollo)
+- Sam Stallings, Founder & CPTO · LinkedIn: not found · source: https://www.crunchbase.com/person/sam-stallings (also listed as Founder on https://www.ycombinator.com/companies/artisan) (email: sam@artisan.co, Apollo 2026-12-07)
 - Notes: Jaspar Carmichael-Jack is Founder/CEO and wrote the hook post (https://www.ycombinator.com/companies/artisan), a fallback contact. YC also lists a Samantha Stallings as founder; confirm which Stallings is the CPTO before sending. TechCrunch (Apr 2025) had 35 employees; YC page now shows 50.
 
 ## Email draft
-To: Sam Stallings
-Subject: Ava's approval gates
+To: Sam Stallings <sam@artisan.co>
+Subject: AI Engineer reaching out about Artisan's Ava agent work
 
 Hi Sam,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Ava. In the Ava 2.0 launch post, Jaspar wrote that approval gates can sit at any stage of the outbound workflow, with escalation rules deciding when a human steps in. Getting that line right seems like most of the hard work in an autonomous BDR.
 
-The Ava 2.0 launch post says approval gates can sit at any stage, with escalation rules deciding when a human steps in. Getting that line right seems like most of the hard work in an autonomous BDR.
+I built something similar on a smaller scale: a multi-agent ticket resolution system in LangGraph and FastAPI where sensitive actions wait for human approval, checked against a 60-case golden test set.
 
-I built something similar on a smaller scale: a multi-agent ticket resolution system in LangGraph and FastAPI where sensitive actions wait for human approval, checked against a 60-case golden test set. Day to day I'm an AI Engineer at Project 990, running LLM pipelines in production.
-
-Would you be open to a 15-minute chat about engineering roles at Artisan?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+Would you be open to a 15-minute chat about engineering roles at Artisan, or could you point me to the right person?
 
 ## LinkedIn notes
 - Sam Stallings (244 chars): Hi Sam, the approval gates and escalation rules in Ava 2.0 are the part I'd most like to hear about. I built a LangGraph ticket agent where sensitive actions wait for human approval, and I'm an AI Engineer at Project 990. Would love to connect.
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-07 email found in Apollo (sam@artisan.co); draft rewritten to the current rules; Gmail draft scheduled for 2026-12-08 13:23 ET.

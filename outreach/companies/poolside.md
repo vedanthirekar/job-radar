@@ -6,25 +6,20 @@
 - Vedant's angle: Project 990 LLM pipeline on a GPU cluster running open models (Mistral, Gemma) with an LLM-as-judge layer; closest match to a model-building company's eval and data work.
 
 ## People
-- Eiso Kant, Co-founder and co-CEO (was CTO as of Dec 2024; described as co-CEO in July 2026 Latent Space interview) · LinkedIn: not found · source: https://latent.space/wiki/eiso-kant-1933835e/ (email: pending Apollo)
+- Eiso Kant, Co-founder and co-CEO (was CTO as of Dec 2024; described as co-CEO in July 2026 Latent Space interview) · LinkedIn: not found · source: https://latent.space/wiki/eiso-kant-1933835e/ (email: eiso@pic.inc, Apollo 2026-12-07)
 - Pengming Wang, Co-head of Applied Research (quoted in the hook post) · LinkedIn: not found · source: https://poolside.ai/blog/introducing-laguna-s-2-1 (email: pending Apollo)
 - Notes: Jason Warner is the other co-founder (ex-GitHub CTO), title at Poolside not confirmed. No current CTO found. Size is technical staff only, not total headcount.
 
 ## Email draft
-To: Eiso Kant
-Subject: Rollouts across several harnesses
+To: Eiso Kant <eiso@pic.inc>
+Subject: AI Engineer reaching out about Poolside's Laguna models
 
 Hi Eiso,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Poolside's Laguna models. In July Poolside released Laguna S 2.1, and the post describes running RL rollouts across several agent harnesses so the model doesn't overfit to one scaffold, going from the start of pre-training to launch in under nine weeks.
 
-The Laguna S 2.1 post describes running RL rollouts across several agent harnesses so the model doesn't overfit to one scaffold. Going from the start of pre-training on May 22 to launch in under nine weeks says a lot about the Model Factory.
+I run an LLM pipeline on a GPU cluster that writes mission statements for 175,000+ nonprofits from IRS filings with open models like Mistral and Gemma, and an LLM-as-judge layer decides which outputs ship and which go back for another pass.
 
-I'm an AI Engineer at Project 990. I run an LLM pipeline on a GPU cluster that writes mission statements for 175,000+ nonprofits from IRS filings with open models like Mistral and Gemma, and an LLM-as-judge layer decides which outputs ship and which go back for another pass.
-
-Would you be open to a 15-minute chat about engineering roles at Poolside?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+Would you be open to a 15-minute chat about engineering roles at Poolside, or could you point me to the right person?
 
 ## LinkedIn notes
 - Eiso Kant (253 chars): Hi Eiso, the Laguna S 2.1 detail about RL rollouts across several agent harnesses to avoid overfitting one scaffold was great. I'm an AI Engineer at Project 990 running open models with an LLM-as-judge layer over 175,000+ outputs. Would love to connect.
@@ -32,3 +27,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-07 email found in Apollo (eiso@pic.inc); Apollo has only eiso@pic.inc (Poolside Infrastructure Company, catch-all, unverified); draft left unscheduled for Vedant to decide; draft rewritten to the current rules; Gmail draft created, NOT scheduled.

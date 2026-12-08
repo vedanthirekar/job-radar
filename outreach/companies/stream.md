@@ -6,25 +6,20 @@
 - Vedant's angle: Methix AI assistant (Azure OpenAI, LangChain, tools) where routing simple requests to a cheaper model cut costs about 20%: the same per-turn model and cost tradeoffs a voice agent framework deals with.
 
 ## People
-- Tommaso Barbugli, Co-founder and CTO · LinkedIn: not found · source: https://hackernoon.com/thierry-schellenbach-co-founded-stream-after-struggling-to-scale-activity-feeds (email: pending Apollo)
+- Tommaso Barbugli, Co-founder and CTO · LinkedIn: not found · source: https://hackernoon.com/thierry-schellenbach-co-founded-stream-after-struggling-to-scale-activity-feeds (email: tommaso@getstream.io, Apollo 2026-12-07)
 - Sarah Lindauer, author of the hook post (title not stated on page) · LinkedIn: not found · source: https://dev.to/getstreamhq/how-to-build-an-ai-voice-agent-with-python-and-webrtc-step-by-step-guide-5ge4 (email: pending Apollo)
 - Notes: Thierry Schellenbach is Co-founder and CEO (same hackernoon source). Sarah writes many Stream posts and may be content/devrel rather than an engineer; skip her LinkedIn note if so. getstream.io blog pages were blocked during research, so the hook was read on the dev.to cross-post.
 
 ## Email draft
-To: Tommaso Barbugli
-Subject: eager_turn_detection
+To: Tommaso Barbugli <tommaso@getstream.io>
+Subject: AI Engineer reaching out about Stream's Vision Agents work
 
 Hi Tommaso,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Vision Agents. In August Sarah Lindauer's voice agent guide laid out a clear latency budget across transport, speech-to-text, the LLM's first token and text-to-speech, aimed at a reply gap under about a second. Starting the LLM early with eager turn detection is a neat way to win time back.
 
-Stream's August voice agent guide for Vision Agents lays out a clear latency budget: transport, STT and turn detection, LLM first token and TTS first byte, aimed at a reply gap under about a second. Starting the LLM early with eager_turn_detection is a neat way to win time back.
+At Methix I built an AI assistant for music artists with Azure OpenAI and LangChain, and sending simple requests to a cheaper model cut our Azure costs about 20%.
 
-I'm an AI Engineer at Project 990. Before that, at Methix, I built an AI assistant for music artists with Azure OpenAI and LangChain, and sending simple requests to a cheaper model cut our Azure costs about 20%. Picking which model handles which turn is the kind of tradeoff I like working on.
-
-Would you be open to a 15-minute chat about engineering roles at Stream?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+Would you be open to a 15-minute chat about engineering roles at Stream, or could you point me to the right person?
 
 ## LinkedIn notes
 - Tommaso Barbugli (276 chars): Hi Tommaso, the latency budget in Stream's Vision Agents voice guide was really clear, and eager_turn_detection is a smart trick. I'm an AI Engineer at Project 990 and built a LangChain assistant at Methix that routed simple requests to a cheaper model. Would love to connect.
@@ -32,3 +27,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-07 email found in Apollo (tommaso@getstream.io); draft rewritten to the current rules; Gmail draft scheduled for 2026-12-08 13:23 ET.

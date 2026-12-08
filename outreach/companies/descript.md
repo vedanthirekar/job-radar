@@ -6,7 +6,7 @@
 - Vedant's angle: Methix AI assistant for music artists (Azure OpenAI, LangChain, RAG over 100+ documents, a SQL search tool over 200+ artist profiles), the same "give an AI assistant reliable tools for creators" problem.
 
 ## People
-- Laura Burkhauser, CEO (succeeded founder Andrew Mason) · LinkedIn: not found · source: https://launchpod.logrocket.com/from-hostile-rewired-how-descript-ceo-drives-ai-adoption-laura-burkhauser (email: pending Apollo)
+- Laura Burkhauser, CEO (succeeded founder Andrew Mason) · LinkedIn: not found · source: https://launchpod.logrocket.com/from-hostile-rewired-how-descript-ceo-drives-ai-adoption-laura-burkhauser (email: not found in Apollo 2026-12-07)
 - Helen Zeng, Product Lead (author of the engineering post "Don't ship your API as an MCP") · LinkedIn: not found · source: https://www.descript.com/blog/author/helen-zeng (email: pending Apollo)
 - Notes: No CTO found (CB Insights and the About page name none). Company is over 50 people, so the CEO is a fallback. Size from https://builtin.com/company/descript. The MCP post itself could not be fetched (permission timeout), so only its title and teaser were used.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-07 enrichment: no Apollo match for Laura Burkhauser

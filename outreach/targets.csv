@@ -15,7 +15,7 @@ DailyPay,1,ashby:dailypay,skipped,,no Apollo match under 500 employees
 Develop Health,1,ashby:develop-health,sent,2026-12-04,batch 2026-11-26; Mel van Londen
 Fathom,1,ashby:fathom,skipped,,no Apollo match under 500 employees
 Filevine,1,lever:filevine,skipped,,no Apollo match under 500 employees
-FlutterFlow,1,ashby:flutterflow,researched,,batch 2026-11-28; Alex Greaves
+FlutterFlow,1,ashby:flutterflow,sent,2026-12-08,batch 2026-11-28; Alex Greaves
 Forward,1,greenhouse:forward,skipped,,Forward (goforward.com) shut down in Nov 2024; no clear Apollo match
 Gradient,1,ashby:gradient,skipped,,Apollo match ambiguous
 Gradient AI,1,greenhouse:gradientai,researched,,batch 2026-11-26; Stan Smith
@@ -23,7 +23,7 @@ Grafana Labs,1,greenhouse:grafanalabs,skipped,,no Apollo match under 500 employe
 Greenhouse,1,greenhouse:greenhouse,skipped,,no Apollo match under 500 employees
 Hex,1,ashby:hex,sent,2026-12-02,batch 2026-11-26; Caitlin Colgrove
 Imbue,1,greenhouse:imbue,sent,2026-12-04,batch 2026-11-26; Josh Albrecht
-InfluxData,1,ashby:influxdata,researched,,batch 2026-11-28; Paul Dix
+InfluxData,1,ashby:influxdata,sent,2026-12-08,batch 2026-11-28; Paul Dix
 Inngest,1,ashby:inngest,sent,2026-12-04,batch 2026-11-26; Dan Farrelly
 Loadsmart,1,lever:loadsmart,skipped,,no Apollo match under 500 employees
 LogRocket,1,lever:logrocket,drafted,,batch 2026-11-28; Matt Arbesfeld
@@ -48,13 +48,13 @@ Tines,1,greenhouse:tines,skipped,,no Apollo match under 500 employees
 Titan,1,ashby:titan,skipped,,2026-11-30 no Apollo match under 500 employees
 Treasury Prime,1,greenhouse:treasuryprime,skipped,,"newest hook May 20 2026, outside 6-month window"
 Tutor Intelligence,1,ashby:tutor-intelligence,skipped,,no Apollo match in 1-500 employee range
-Unit,1,ashby:unit,researched,,batch 2026-11-28; Doron Somech
+Unit,1,ashby:unit,sent,2026-12-08,batch 2026-11-28; Doron Somech
 Warp,1,greenhouse:warp,drafted,,batch 2026-11-27; Zach Lloyd
 Wealthsimple,1,ashby:wealthsimple,skipped,,no Apollo match under 500 employees
 15Five,2,lever:15five,researched,,
 Arch,2,ashby:arch,skipped,,no Apollo match under 500 employees
 Arize AI,2,greenhouse:arizeai,skipped,,acquired by Dynatrace (closed 2026-10-01)
-Artisan,2,ashby:artisan,researched,,batch 2026-11-28; Sam Stallings
+Artisan,2,ashby:artisan,sent,2026-12-08,batch 2026-11-28; Sam Stallings
 Atomic,2,ashby:atomic,skipped,,no Apollo match under 500 employees
 Braintrust,2,ashby:braintrust,researched,,batch 2026-11-26; Ankur Goyal
 Campfire,2,ashby:campfire,drafted,,batch 2026-11-28; John Glasgow
@@ -69,24 +69,24 @@ Juicebox,2,ashby:juicebox,sent,2026-12-04,batch 2026-11-26; Ishan Gupta
 Keebler Health,2,ashby:keebler-health,skipped,,no hook in last 6 months (latest Apr 2026 Series A)
 Khan Academy,2,greenhouse:khanacademy,researched,,batch 2026-12-03; Paul Morgan
 Lightning AI,2,greenhouse:lightningai,drafted,,batch 2026-11-27; Saurabh Giri
-Lithic,2,greenhouse:lithic,researched,,batch 2026-11-28; Jason Kruse
+Lithic,2,greenhouse:lithic,sent,2026-12-08,batch 2026-11-28; Jason Kruse
 Metabase,2,lever:metabase,sent,2026-12-04,batch 2026-11-26; Sameer Al-Sakran
 Mintlify,2,ashby:mintlify,sent,2026-12-04,batch 2026-11-26; Hahnbee Lee
 Openly,2,ashby:openly,researched,,
 Pacaso,2,greenhouse:pacaso,skipped,,"Skipped: luxury home co-ownership/real estate company, not a software product; no recent engineering hook (2026 news is homes, credit facility, partnerships)"
-Poolside,2,ashby:poolside,researched,,batch 2026-11-28; Eiso Kant
+Poolside,2,ashby:poolside,drafted,,batch 2026-11-28; Eiso Kant
 Rain,2,ashby:rain,skipped,,Apollo match ambiguous
 Reducto,2,ashby:reducto,sent,2026-12-02,batch 2026-11-26; Raunak Chowdhuri
 Robinhood,2,greenhouse:robinhood,skipped,,2026-12-03 no Apollo match under 500 employees
 SonderMind,2,ashby:sondermind,skipped,,no Apollo match under 500 employees
 Steel,2,ashby:steel,skipped,,roles posted in-person Toronto; OPT needs US work. Revisit if US roles
-Stream,2,ashby:stream,researched,,batch 2026-11-28; Tommaso Barbugli
+Stream,2,ashby:stream,sent,2026-12-08,batch 2026-11-28; Tommaso Barbugli
 Tailscale,2,greenhouse:tailscale,drafted,,batch 2026-11-28; Avery Pennarun
 Unstructured,2,ashby:unstructured,sent,2026-12-02,batch 2026-11-26; Crag Wolfe
 Arcadia,3,lever:arcadia,skipped,,Apollo match ambiguous (arcadia.io vs arcadia.com)
 Attentive,3,greenhouse:attentive,skipped,,2026-12-03 no Apollo match under 500 employees
 Bubble,3,ashby:bubble,skipped,,no Apollo match under 500 employees
-Check Technologies,3,ashby:check-technologies,researched,,batch 2026-11-28; Vivek Patel
+Check Technologies,3,ashby:check-technologies,sent,2026-12-08,batch 2026-11-28; Vivek Patel
 Clair,3,ashby:clair,skipped,,no Apollo match under 500 employees
 ClassDojo,3,ashby:classdojo,skipped,,no Apollo match under 500 employees
 Cooper AI,3,ashby:cooper-ai,skipped,,no Apollo match under 500 employees
@@ -233,11 +233,11 @@ Mosaic,9,ashby:mosaic,skipped,,Apollo match ambiguous
 "Pattern, Inc.",9,lever:pattern,skipped,,2026-12-03 no Apollo match under 500 employees
 "PayJoy, Inc.",9,lever:payjoy,skipped,,no Apollo match under 500 employees (only a fund LLC)
 "Philo, Inc.",9,ashby:philo,researched,,TV streaming service; hook Jun 2026 pause ads built into own ad server; no tech leader found; weak AI fit
-"Quantifind, Inc.",9,greenhouse:quantifind,researched,,batch 2026-11-28; John Stockton
+"Quantifind, Inc.",9,greenhouse:quantifind,sent,2026-12-08,batch 2026-11-28; John Stockton
 "Redwood Materials, Inc.",9,greenhouse:redwoodmaterials,skipped,,2026-12-03 no Apollo match under 500 employees
 Roadie,9,greenhouse:roadie,skipped,,delivery logistics (UPS); Apollo match roadie.io is a different company
 Sahaj Software Inc,9,greenhouse:sahajsoftware,skipped,,2026-12-03 software consulting firm
-SeekOut,9,greenhouse:seekout,researched,,batch 2026-11-28; Aravind Bala
+SeekOut,9,greenhouse:seekout,sent,2026-12-08,batch 2026-11-28; Aravind Bala
 SmartAsset,9,greenhouse:smartasset,skipped,,no recent product or tech hook
 Span,9,ashby:span,skipped,,"2026-11-30 Apollo match is SPAN (span.io), smart electrical panel hardware, not software"
 Speak,9,ashby:speak,skipped,,no Apollo match under 500 employees

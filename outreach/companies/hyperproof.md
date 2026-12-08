@@ -6,7 +6,7 @@
 - Vedant's angle: Methix AI assistant (Azure OpenAI, LangChain) with a tool that searched an Azure SQL database of 200+ artist profiles: letting a model query structured data through tools, same as the MCP server.
 
 ## People
-- Dave Brennen, Vice President, Engineering (name also spelled "Brennan" in a photo caption on the same page; confirm spelling in Apollo) · LinkedIn: not found · source: https://hyperproof.io/about-us/ (email: pending Apollo)
+- Dave Brennen, Vice President, Engineering (name also spelled "Brennan" in a photo caption on the same page; confirm spelling in Apollo) · LinkedIn: not found · source: https://hyperproof.io/about-us/ (email: not found in Apollo 2026-12-07)
 - Craig Unger, CEO and Founder · LinkedIn: not found · source: https://hyperproof.io/about-us/ (email: pending Apollo)
 - Notes: No CTO listed. Company is 160 people, so the VP of Engineering is the To. Hook is from release notes, so there is no individual author.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-07 enrichment: no Apollo match for Dave Brennen

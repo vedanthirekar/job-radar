@@ -6,27 +6,23 @@
 - Vedant's angle: Project 990 LLM-as-judge layer that decides which generated outputs ship; same question of making a model's evaluation visible and controllable.
 
 ## People
-- Aravind Bala, Co-founder & CTO (leads product, engineering and innovation) · LinkedIn: not found · source: https://techintelpro.com/news/ai/agentic-ai/seekout-appoints-sean-thompson-as-ceo-to-lead-agentic-ai-recruiting
+- Aravind Bala, Co-founder & CTO (leads product, engineering and innovation) · LinkedIn: not found · source: https://techintelpro.com/news/ai/agentic-ai/seekout-appoints-sean-thompson-as-ceo-to-lead-agentic-ai-recruiting (email: aravind@seekout.com, Apollo 2026-12-07; Apollo title: CEO)
 - Notes: Sean Thompson became CEO on May 4, 2026; co-founder Anoop Gupta moved to Executive Chairman (same source). No engineer found. Size from https://builtin.com/company/seekout.
 
 ## Email draft
-To: Aravind Bala
-Subject: SeekOut in ChatGPT
+To: Aravind Bala <aravind@seekout.com>
+Subject: AI Engineer reaching out about SeekOut's AI recruiting work
 
 Hi Aravind,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on SeekOut's AI products. In SeekOut's June release notes, SeekOut started running inside ChatGPT, with a shortlist that shows the matched skills behind each ranking instead of an opaque score, plus an admin switch to turn off automatic AI evaluation. That felt like a careful choice for a product that judges people.
 
-I noticed in your June release notes that SeekOut now runs inside ChatGPT, and that the shortlist shows the matched skills behind each ranking instead of an opaque score. Pairing that with an admin switch to turn off automatic AI evaluation felt like a careful choice for a product that judges people.
+My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer decides which outputs ship and which get another pass.
 
-I'm an AI Engineer at Project 990. My LLM pipeline writes mission statements for 175,000+ nonprofits from IRS filings, and an LLM-as-judge layer decides which outputs ship and which get another pass.
-
-Would you be open to a 15-minute chat about engineering roles at SeekOut?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+Would you be open to a 15-minute chat about engineering roles at SeekOut, or could you point me to the right person?
 
 ## LinkedIn notes
 - Aravind Bala (222 chars): Hi Aravind, showing the matched skills behind each ranking in SeekOut's ChatGPT app is a thoughtful call. I run an LLM-as-judge layer over 175,000+ generated outputs as an AI Engineer at Project 990. Would love to connect.
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-07 email found in Apollo (aravind@seekout.com); Apollo title: CEO; draft rewritten to the current rules; Gmail draft scheduled for 2026-12-08 13:23 ET.
