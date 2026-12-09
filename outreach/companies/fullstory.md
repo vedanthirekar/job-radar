@@ -33,3 +33,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-28 researched
 - 2026-12-06 email found in Apollo (clairefang@fullstory.com); subject and opener rewritten to the new rule; Gmail draft created.
+- 2026-12-07 email sent (confirmed in Gmail Sent)
