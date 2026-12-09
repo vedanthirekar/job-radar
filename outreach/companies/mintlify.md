@@ -36,3 +36,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-04 email sent (confirmed in Gmail Sent)
 - 2026-12-08 LinkedIn connection request with note sent to Hahnbee Lee.
 - 2026-12-08 LinkedIn connection request with note sent to Han Wang.
+- 2026-12-09 follow-up 1 sent to Hahnbee Lee
