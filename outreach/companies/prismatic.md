@@ -7,24 +7,21 @@
 
 ## People
 - Tanner Burson, CTO · LinkedIn: https://linkedin.com/in/tannerburson · source: https://prismatic.io/about (email: not found in Apollo, 2026-12-03)
-- Taylor Reece, Developer Experience Engineer · LinkedIn: not found · source: https://prismatic.io/blog/prismatic-connect-2026-recap/ (email: pending Apollo)
+- Taylor Reece, Developer Experience Engineer · LinkedIn: not found · source: https://prismatic.io/blog/prismatic-connect-2026-recap/ (email: taylor.reece@prismatic.io)
 - Notes: CEO: Michael Zuercher.
 
 ## Email draft
-To: Tanner Burson
-Subject: The MCP flow server
+To: Taylor Reece <taylor.reece@prismatic.io>
+Subject: AI Engineer reaching out about Prismatic's MCP flow server
 
-Hi Tanner,
+Hi Taylor,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Prismatic's agent tooling. Prismatic's Connect 2026 recap in September described the MCP flow server, which turns an existing flow into a tool an agent can call while the flow itself handles auth, sequencing and guardrails.
 
-From the Connect 2026 recap, the MCP flow server stood out: exposing flows as tools agents can discover and call, next to FIFO queues and batch triggers. That's the plumbing agents actually need.
+I built a multi-agent ticket system with LangGraph, FastAPI and a Postgres job queue that uses a similar split: the agent decides what to do, and any sensitive action waits for a human to approve it.
 
-I built a multi-agent ticket resolution system in LangGraph and FastAPI with a PostgreSQL job queue and a human approval step before sensitive actions, traced in LangSmith. At Methix I connected an LLM assistant to Azure SQL as a tool. Today I'm an AI Engineer at Project 990.
+If you think I'd be a fit, would you be open to referring me, or could you point me to the right person?
 
-Would you have 15 minutes to talk about engineering at Prismatic? I'm happy to work remotely.
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Tanner Burson (216 chars): Hi Tanner, the MCP flow server from Connect 2026 is a smart way to give agents real integrations. I built a LangGraph agent system on a Postgres job queue and I'm an AI Engineer at Project 990. Would love to connect.
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-26 researched
 - 2026-12-03 enrichment: no Apollo match for Tanner Burson
+- 2026-12-08 email found in Apollo for Taylor Reece (taylor.reece@prismatic.io); draft rewritten for Taylor to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET

@@ -7,7 +7,7 @@
 
 ## People
 - Jeremy Stanley, Co-founder & Chief Scientist · LinkedIn: not found · source: https://anomalo.com/about (email: not found in Apollo, 2026-12-01)
-- Elliot Shmukler, Co-founder & CEO · LinkedIn: not found · source: https://anomalo.com/about (email: pending Apollo)
+- Elliot Shmukler, Co-founder & CEO · LinkedIn: not found · source: https://anomalo.com/about (email: not found in Apollo, 2026-12-08)
 - Notes: No CTO listed. No engineer found.
 
 ## Email draft
@@ -33,3 +33,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-26 researched
 - 2026-12-01 enrichment: no Apollo match for Jeremy Stanley at Anomalo
+- 2026-12-08 enrichment: no Apollo match for Elliot Shmukler

@@ -7,24 +7,21 @@
 
 ## People
 - Jordan Tigani, Co-founder ("chief duck-herder", CEO) · LinkedIn: not found · source: https://motherduck.com/about-us/ (email: not found in Apollo, 2026-12-03)
-- Jacob Matson, Author of the Azure post (title not confirmed) · LinkedIn: not found · source: https://www.motherduck.com/blog (email: pending Apollo)
+- Jacob Matson, Author of the Azure post (title not confirmed) · LinkedIn: not found · source: https://www.motherduck.com/blog (email: matson@motherduck.com)
 - Notes: No CTO found.
 
 ## Email draft
-To: Jordan Tigani
-Subject: MotherDuck on Azure
+To: Jacob Matson <matson@motherduck.com>
+Subject: AI Engineer reaching out about MotherDuck's Azure launch
 
-Hi Jordan,
+Hi Jacob,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on MotherDuck's AI and Azure integrations. Your November 18 post on MotherDuck coming to Azure covered the MCP server for GitHub Copilot and Copilot Studio, where someone asks a question in plain English and MotherDuck writes and runs the SQL.
 
-I saw MotherDuck launch on Azure last week, with an MCP server for Copilot Studio and that Excel pane loading 50,000 rows in under two seconds. Azure is where I did a lot of my AI work.
+At Methix I built an assistant on Azure OpenAI and LangChain with a tool that searched 200+ artist profiles in Azure SQL, and routing simple requests to a cheaper model cut costs about 20%.
 
-At Methix I built an assistant on Azure OpenAI and LangChain, with RAG over 100+ documents and a tool that searched 200+ artist profiles in Azure SQL. Routing simple requests to a cheaper model cut costs about 20%. Now I'm an AI Engineer at Project 990, running an LLM pipeline over IRS filings.
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-Would you be open to a 15-minute chat about engineering roles at MotherDuck?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Jordan Tigani (174 chars): Hi Jordan, congrats on the Azure launch. I built an Azure OpenAI assistant with an Azure SQL tool at Methix and now run an LLM pipeline at Project 990. Would love to connect.
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-26 researched
 - 2026-12-03 enrichment: no Apollo match for Jordan Tigani
+- 2026-12-08 email found in Apollo for Jacob Matson (matson@motherduck.com); draft rewritten for Jacob to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET

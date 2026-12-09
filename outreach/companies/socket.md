@@ -7,7 +7,7 @@
 
 ## People
 - Feross Aboukhadijeh, Founder and CEO · LinkedIn: not found · source: https://www.employbl.com/companies/socket (email: not found in Apollo, 2026-12-06)
-- Karlo Zanki, Threat researcher (author of the LiteLLM and GitHub Actions hardening posts; title not shown) · LinkedIn: not found · source: https://www.plushcap.com/companies/socket/blog (email: pending Apollo)
+- Karlo Zanki, Threat researcher (author of the LiteLLM and GitHub Actions hardening posts; title not shown) · LinkedIn: not found · source: https://www.plushcap.com/companies/socket/blog (email: not found in Apollo, 2026-12-08)
 - Notes: No CTO found. CEO chosen because size is listed as 20-100. Recent news: $60M Series C at $1B valuation (May 20, 2026).
 
 ## Email draft
@@ -33,3 +33,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-27 researched
 - 2026-12-06 enrichment: no Apollo match for Feross at Socket (search only returned a VP of Sales)
+- 2026-12-08 enrichment: no Apollo match for Karlo Zanki

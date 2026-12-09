@@ -6,7 +6,7 @@
 - Vedant's angle: Methix assistant (Azure OpenAI, LangChain) with a tool that searched 200+ profiles in Azure SQL and model routing that cut costs about 20%; natural-language questions answered from structured data is what the Analytics Agent does.
 
 ## People
-- Srini Venkatramani, Head of Product, Technology and Customer Operations · LinkedIn: not found · source: https://blend.com/?p=37824 (email: pending Apollo)
+- Srini Venkatramani, Head of Product, Technology and Customer Operations · LinkedIn: not found · source: https://blend.com/?p=37824 (email: not found in Apollo, 2026-12-08)
 - Nima Ghamsari, Co-founder and Head of Blend · LinkedIn: not found · source: https://blend.com/?p=47582 (email: pending Apollo)
 
 ## Email draft
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - Public company but 419 employees (under the 500 cutoff). No CTO title found; Srini Venkatramani's Head of Product, Technology and Customer Operations role is the top tech role on blend.com (joined Dec 2024).
+- 2026-12-08 enrichment: no Apollo match for Srini Venkatramani (Nima Ghamsari (Founder & Head of Blend) is in Apollo; not revealed, was not in the approved list)

@@ -6,25 +6,22 @@
 - Vedant's angle: Methix assistant where the model calls tools, including an Azure SQL search over 200+ artist profiles; the same pattern of an agent querying a structured people dataset through tools.
 
 ## People
-- Raghu Venkat, Co-founder & CTO · LinkedIn: not found · source: https://findem.ai/about-us (email: pending Apollo)
+- Raghu Venkat, Co-founder & CTO · LinkedIn: not found · source: https://findem.ai/about-us (email: raghu@findem.ai)
 - Satish Kumar, Recruiting AI (team page lists area only, exact title not stated) · LinkedIn: not found · source: https://findem.ai/about-us (email: pending Apollo)
 - Notes: Hari Kolam is Co-founder & CEO (quoted in the hook). Size from https://builtin.com/company/findem. Findem also acquired Glider AI (March 2026, outside the hook window).
 
 ## Email draft
-To: Raghu Venkat
-Subject: Findem MCP on ServiceNow
+To: Raghu Venkat <raghu@findem.ai>
+Subject: AI Engineer reaching out about Findem's Talent Graph MCP
 
 Hi Raghu,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Findem's AI and Talent Graph. In June, Findem brought its MCP server to the ServiceNow AI Platform, so agents inside ServiceNow can query and reason over the Talent Graph without users switching systems.
 
-I saw that Findem's MCP is now live on the ServiceNow AI Platform, so agents there can query and act on the Talent Graph as tools without anyone switching systems. Exposing 1.6 trillion data points on people and companies to outside agents seems like a hard design problem, from what each tool returns to how it stays governed.
+At Methix I built an Azure OpenAI and LangChain assistant that called a SQL search tool over 200+ artist profiles, an agent querying a people dataset through a tool. At Project 990 I run an LLM pipeline over IRS filings for 175,000+ nonprofits, with an LLM-as-judge layer checking the outputs.
 
-Last year at Methix I built an AI assistant with Azure OpenAI and LangChain where the model called tools, including an Azure SQL search over 200+ artist profiles.
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-Would you be open to a 15-minute chat about engineering roles at Findem?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Raghu Venkat (240 chars): Hi Raghu, putting the Talent Graph behind MCP tools on ServiceNow is a neat move. I built a tool-calling assistant at Methix that searched 200+ artist profiles in Azure SQL, and now build LLM pipelines at Project 990. Would love to connect.
@@ -32,3 +29,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-28 researched
+- 2026-12-08 email found in Apollo for Raghu Venkat (raghu@findem.ai); draft rewritten for Raghu to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET

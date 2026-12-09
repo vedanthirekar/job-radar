@@ -7,7 +7,7 @@
 
 ## People
 - Laura Burkhauser, CEO (succeeded founder Andrew Mason) · LinkedIn: not found · source: https://launchpod.logrocket.com/from-hostile-rewired-how-descript-ceo-drives-ai-adoption-laura-burkhauser (email: not found in Apollo 2026-12-07)
-- Helen Zeng, Product Lead (author of the engineering post "Don't ship your API as an MCP") · LinkedIn: not found · source: https://www.descript.com/blog/author/helen-zeng (email: pending Apollo)
+- Helen Zeng, Product Lead (author of the engineering post "Don't ship your API as an MCP") · LinkedIn: not found · source: https://www.descript.com/blog/author/helen-zeng (email: not found in Apollo, 2026-12-08)
 - Notes: No CTO found (CB Insights and the About page name none). Company is over 50 people, so the CEO is a fallback. Size from https://builtin.com/company/descript. The MCP post itself could not be fetched (permission timeout), so only its title and teaser were used.
 
 ## Email draft
@@ -33,3 +33,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-28 researched
 - 2026-12-07 enrichment: no Apollo match for Laura Burkhauser
+- 2026-12-08 enrichment: no Apollo match for Helen Zeng (Apollo lists Helen Zeng as Product Manager at Linear (may have left Descript))

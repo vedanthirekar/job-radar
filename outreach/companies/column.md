@@ -6,7 +6,7 @@
 - Vedant's angle: YANCK, his no-code RAG chatbot builder (widget, iframe, REST API) that answers from a company's own documents; same goal of models reading current docs instead of guessing.
 
 ## People
-- William Hockey, Co-founder & CEO · LinkedIn: not found · source: https://column.com/blog/full-stack/ (email: pending Apollo)
+- William Hockey, Co-founder & CEO · LinkedIn: not found · source: https://column.com/blog/full-stack/ (email: not found in Apollo, 2026-12-08)
 - Ryan Miyoshi, Head of Design · LinkedIn: not found · source: https://column.com/blog/rebuilding-columns-documentation/ (email: pending Apollo)
 - Notes: Column names no CTO; company page names only William Hockey (https://column.com/company/). Careers page lists no AI-focused roles, so fit is weaker. Treated as fintech infrastructure per instructions, but note it is a chartered bank (Column N.A., Member FDIC).
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-01 researched
+- 2026-12-08 enrichment: no Apollo match for William Hockey

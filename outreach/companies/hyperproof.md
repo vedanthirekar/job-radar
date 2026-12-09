@@ -7,24 +7,21 @@
 
 ## People
 - Dave Brennen, Vice President, Engineering (name also spelled "Brennan" in a photo caption on the same page; confirm spelling in Apollo) · LinkedIn: not found · source: https://hyperproof.io/about-us/ (email: not found in Apollo 2026-12-07)
-- Craig Unger, CEO and Founder · LinkedIn: not found · source: https://hyperproof.io/about-us/ (email: pending Apollo)
+- Craig Unger, CEO and Founder · LinkedIn: not found · source: https://hyperproof.io/about-us/ (email: craig@hyperproof.io)
 - Notes: No CTO listed. Company is 160 people, so the VP of Engineering is the To. Hook is from release notes, so there is no individual author.
 
 ## Email draft
-To: Dave Brennen
-Subject: The read-only MCP server
+To: Craig Unger <craig@hyperproof.io>
+Subject: AI Engineer reaching out about Hyperproof's MCP server
 
-Hi Dave,
+Hi Craig,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Hyperproof's AI features. Hyperproof's November 18 release notes added a read-only MCP server so AI clients can query live compliance data, along with Policy AI suggesting controls for each section of a policy.
 
-I saw in the November 18 release notes that Hyperproof now ships a read-only MCP server, so AI clients can query live compliance data, plus MCP access to the self-service reporting warehouse. Starting read-only feels like the right call for data that auditors depend on.
+At Methix I built an Azure OpenAI and LangChain assistant with a tool that searched an Azure SQL database of 200+ artist profiles, the same pattern of letting a model query structured data through a tool. Today I run an LLM pipeline over IRS filings for 175,000+ nonprofits.
 
-At Methix I built an AI assistant with Azure OpenAI and LangChain, and one of its tools let the model search an Azure SQL database of 200+ artist profiles. Giving a model careful access to real data is the part of that work I enjoyed most. Today I'm an AI Engineer at Project 990.
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-Would you be open to a 15-minute chat about engineering roles at Hyperproof?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Dave Brennen (258 chars): Hi Dave, saw the read-only Hyperproof MCP server in the Nov 18 release notes, a smart way to let AI clients query live compliance data. I'm an AI Engineer at Project 990 and built a LangChain assistant with a SQL search tool at Methix. Would love to connect.
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-28 researched
 - 2026-12-07 enrichment: no Apollo match for Dave Brennen
+- 2026-12-08 email found in Apollo for Craig Unger (craig@hyperproof.io); draft rewritten for Craig to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET

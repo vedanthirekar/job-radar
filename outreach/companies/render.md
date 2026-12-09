@@ -7,24 +7,21 @@
 
 ## People
 - Anurag Goel, Founder & CEO (technical founder; no CTO found) · LinkedIn: not found · source: https://www.cbinsights.com/company/render-1/people (email: not found in Apollo, 2026-12-06)
-- Yaroslav Borets, Engineer (co-author of the Sandboxes launch post; title not stated on page) · LinkedIn: not found · source: https://render.com/blog/introducing-render-sandboxes (email: pending Apollo)
+- Yaroslav Borets, Engineer (co-author of the Sandboxes launch post; title not stated on page) · LinkedIn: not found · source: https://render.com/blog/introducing-render-sandboxes (email: yaroslav.borets@render.com)
 - Notes: Company is over 50 people and no CTO was found, so the email goes to the founder. Other Sandboxes authors: Ammar Aijazi, Azzam Aijazi. Mac McCarthy wrote "How Render Workflows powers our internal data pipeline" (Aug 25, 2026), a possible backup contact.
 
 ## Email draft
-To: Anurag Goel
-Subject: Credential brokering in Render Sandboxes
+To: Yaroslav Borets <yaroslav.borets@render.com>
+Subject: AI Engineer reaching out about Render Sandboxes
 
-Hi Anurag,
+Hi Yaroslav,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Render's agent infrastructure. In the November 4 post introducing Render Sandboxes, which you co-wrote, the detail I kept coming back to was credential brokering: code in the sandbox sends requests without keys, and a broker outside adds them, so a prompt injection can't leak them.
 
-In the Render Sandboxes launch, the detail I kept coming back to was credential brokering: the agent gets its own Firecracker microVM where it can do almost anything, but the API keys never enter it.
+On the side I built a multi-agent ticket system with LangGraph and FastAPI where agents act on their own, but any sensitive action waits for a human to approve it.
 
-I'm an AI Engineer at Project 990, building LLM pipelines. On the side I built a multi-agent ticket resolution system with LangGraph and FastAPI, where agents act on their own but any sensitive action stops and waits for a human to approve it. Deciding where that boundary sits was the hardest design call.
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-Would you be open to a 15-minute chat about engineering roles at Render?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Anurag Goel (218 chars): Hi Anurag, keeping API keys out of the sandbox entirely with credential brokering is a smart line to draw for agents. I built a multi-agent system where sensitive actions wait for human approval. Would love to connect.
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-27 researched
 - 2026-12-06 enrichment: no Apollo match for Anurag Goel at Render
+- 2026-12-08 email found in Apollo for Yaroslav Borets (yaroslav.borets@render.com); draft rewritten for Yaroslav to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET

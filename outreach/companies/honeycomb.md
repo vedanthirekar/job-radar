@@ -7,7 +7,7 @@
 
 ## People
 - Charity Majors, Co-founder & CTO · LinkedIn: not found · source: https://www.honeycomb.io/author/charity?page=1 (email: not found in Apollo, 2026-12-06)
-- Fred Hebert, Engineer (author of "How Honeycomb Private Cloud Drinks From the Fire Hose," Oct 5, 2026; title not shown) · LinkedIn: not found · source: https://www.honeycomb.io/blog?page=1 (email: pending Apollo)
+- Fred Hebert, Engineer (author of "How Honeycomb Private Cloud Drinks From the Fire Hose," Oct 5, 2026; title not shown) · LinkedIn: not found · source: https://www.honeycomb.io/blog?page=1 (email: not found in Apollo, 2026-12-08)
 - Notes: CEO: Christine Yen (co-founder). SVP Product: Graham Siener.
 
 ## Email draft
@@ -33,3 +33,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-27 researched
 - 2026-12-06 enrichment: no Apollo match for Charity Majors at Honeycomb
+- 2026-12-08 enrichment: no Apollo match for Fred Hebert

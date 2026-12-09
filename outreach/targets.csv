@@ -38,9 +38,9 @@ Orca Security,1,greenhouse:orcasecurity,researched,,
 Pagaya,1,greenhouse:pagaya,researched,,
 Paradox,1,ashby:paradox,skipped,,acquired by Workday (closed Oct 2025)
 Patch,1,greenhouse:patch,skipped,,could not confirm which Patch owns filings; no recent hook
-Prismatic,1,greenhouse:prismatic,researched,,batch 2026-11-26; Tanner Burson
+Prismatic,1,greenhouse:prismatic,sent,2026-12-09,batch 2026-11-26; Taylor Reece
 Pulley,1,greenhouse:pulley,skipped,,shutting down (last day Dec 8 2026)
-Railway,1,ashby:railway,researched,,batch 2026-11-27; Jake Cooper
+Railway,1,ashby:railway,sent,2026-12-09,batch 2026-11-27; Angelo Saraceno
 Revi,1,lever:revi,skipped,,no Apollo match under 500 employees
 Riskified,1,greenhouse:riskified,skipped,,no Apollo match under 500 employees
 Socket,1,greenhouse:socket,researched,,batch 2026-11-27; Feross Aboukhadijeh
@@ -64,7 +64,7 @@ Forter,2,greenhouse:forter,skipped,,no Apollo match under 500 employees
 Found,2,greenhouse:found,skipped,,2026-11-30 no Apollo match under 500 employees
 Foundry,2,greenhouse:foundry,researched,,
 Honeycomb,2,greenhouse:honeycomb,researched,,batch 2026-11-27; Charity Majors
-Hyperproof,2,greenhouse:hyperproof,researched,,batch 2026-11-28; Dave Brennen
+Hyperproof,2,greenhouse:hyperproof,sent,2026-12-09,batch 2026-11-28; Craig Unger
 Juicebox,2,ashby:juicebox,sent,2026-12-04,batch 2026-11-26; Ishan Gupta
 Keebler Health,2,ashby:keebler-health,skipped,,no hook in last 6 months (latest Apr 2026 Series A)
 Khan Academy,2,greenhouse:khanacademy,researched,,batch 2026-12-03; Paul Morgan
@@ -99,14 +99,14 @@ Ladder,3,ashby:ladder,skipped,,2026-11-30 no Apollo match under 500 employees
 LaunchDarkly,3,greenhouse:launchdarkly,skipped,,no Apollo match under 500 employees
 Locus Robotics,3,greenhouse:locusrobotics,skipped,,no Apollo match under 500 employees
 Mercury,3,greenhouse:mercury,skipped,,no Apollo match under 500 employees
-MotherDuck,3,ashby:motherduck,researched,,batch 2026-11-26; Jordan Tigani
+MotherDuck,3,ashby:motherduck,sent,2026-12-09,batch 2026-11-26; Jacob Matson
 Owner com,3,ashby:owner,skipped,,"2026-11-30 ~1,067 employees (Revelio Labs, Jun 2026), over 500"
 PagerDuty,3,greenhouse:pagerduty,skipped,,2026-12-03 no Apollo match under 500 employees
 Paraform,3,ashby:paraform,sent,2026-12-07,batch 2026-11-26; Jeffrey Li
 Redis,3,ashby:redis,skipped,,2026-12-03 no Apollo match under 500 employees
 Shield AI,3,greenhouse:shield,skipped,,2026-12-03 no Apollo match under 500 employees
 Tia,3,greenhouse:tia,skipped,,"healthcare provider, not a software company"
-WorkOS,3,ashby:workos,researched,,batch 2026-11-27; Michael Grinich
+WorkOS,3,ashby:workos,sent,2026-12-09,batch 2026-11-27; Yong Wang
 Anterior,4,ashby:anterior,sent,2026-12-04,batch 2026-11-26; Abdel Mahmoud
 Astronomer,4,ashby:astronomer,skipped,,no Apollo match under 500 employees
 At Bay,4,greenhouse:atbay,researched,,2026-11-30 batch; companies/at-bay.md
@@ -139,7 +139,7 @@ Factory,6,ashby:factory,skipped,,no Apollo match for factory.ai under 500 employ
 Finch,6,ashby:finch,sent,2026-12-07,batch 2026-11-27; Jeremy Zhang
 Gamma,6,ashby:gamma,sent,2026-12-07,batch 2026-11-27; James Fox
 LiveKit,6,ashby:livekit,sent,2026-12-07,batch 2026-11-27; David Zhao
-Render,6,ashby:render,researched,,batch 2026-11-27; Anurag Goel
+Render,6,ashby:render,sent,2026-12-09,batch 2026-11-27; Yaroslav Borets
 StockX,6,greenhouse:stockx,skipped,,2026-12-03 no Apollo match under 500 employees
 "AcuityMD, Inc.",7,greenhouse:acuitymd,researched,,batch 2026-11-29; Robert Coe
 Aurora Solar,7,ashby:aurorasolar,researched,,
@@ -214,7 +214,7 @@ Doran Jones Inc.,9,lever:doranjones,skipped,,2026-12-03 IT consulting firm
 "Entrata, Inc.",9,lever:entrata,skipped,,2026-12-03 no Apollo match under 500 employees
 Extend,9,greenhouse:extend,skipped,,no Apollo match in 1-500 employee range
 Fig Llc,9,ashby:fig,skipped,,no Apollo match under 500 employees
-Findem,9,lever:findem,researched,,batch 2026-11-28; Raghu Venkat
+Findem,9,lever:findem,sent,2026-12-09,batch 2026-11-28; Raghu Venkat
 Flock Freight,9,ashby:flock,skipped,,no Apollo match under 500 employees
 "FormativGroup, LLC",9,greenhouse:formativgroup,skipped,,2026-12-03 no Apollo match under 500 employees
 "Formlabs, Inc.",9,greenhouse:formlabs,skipped,,no Apollo match under 500 employees (only subsidiaries)
@@ -340,7 +340,7 @@ Bright It Inc,13,greenhouse:brightit,skipped,,2026-12-03 no Apollo match under 5
 Dandy,13,ashby:dandy,skipped,,2026-11-30 no Apollo match under 500 employees
 Headway,13,ashby:headway,skipped,,2026-11-30 no Apollo match under 500 employees
 Housecall Pro,13,greenhouse:housecall,skipped,,no Apollo match under 500 employees
-Kestra,13,ashby:kestra,researched,,batch 2026-11-26; Ludovic Dehon
+Kestra,13,ashby:kestra,sent,2026-12-09,batch 2026-11-26; François Delbrayelle
 Lattice,13,greenhouse:lattice,skipped,,no Apollo match under 500 employees
 Lead Bank,13,ashby:leadbank,skipped,,no Apollo match under 500 employees
 MCA Connect LLC,13,lever:mcaconnect,skipped,,2026-12-03 IT consulting firm

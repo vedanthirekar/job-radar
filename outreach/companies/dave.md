@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 pipeline that turns messy IRS financial filings into reliable output at scale, with backup data sources and an LLM-as-judge check; relevant to AI built on financial data across Dave's functions.
 
 ## People
-- Gopi Kuchimanchi, Chief Technology Officer · LinkedIn: not found · source: https://investingnews.com/dave-appoints-gopi-kuchimanchi-as-chief-technology-officer/ (email: pending Apollo)
+- Gopi Kuchimanchi, Chief Technology Officer · LinkedIn: not found · source: https://investingnews.com/dave-appoints-gopi-kuchimanchi-as-chief-technology-officer/ (email: not found in Apollo, 2026-12-08)
 - Jason Wilk, Founder & CEO · LinkedIn: not found · source: https://www.prnewswire.com/news-releases/dave-reports-second-quarter-2026-financial-results-302844186.html (email: pending Apollo)
 
 ## Email draft
@@ -31,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-01 researched
+- 2026-12-08 enrichment: no Apollo match for Gopi Kuchimanchi
