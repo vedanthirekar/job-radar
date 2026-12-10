@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 pipeline. Pagaya's pitch is giving more borrowers a decision instead of a dead end; Vedant's pipeline raised nonprofit coverage from 50% to 93.5% by falling back to backup data sources and checking outputs with an LLM-as-judge layer.
 
 ## People
-- Kumar Ghosh, Chief Technology Officer · LinkedIn: not found · source: https://investor.pagaya.com/corporate-governance/management (email: pending Apollo)
+- Kumar Ghosh, Chief Technology Officer · LinkedIn: not found · source: https://investor.pagaya.com/corporate-governance/management (email: not found in Apollo, 2026-12-09)
 - Avital Pardo, Co-Founder and Deputy CEO (former CTO, designed Pagaya's AI credit model) · LinkedIn: not found · source: https://investor.pagaya.com/corporate-governance/management (email: pending Apollo)
 
 ## Email draft
@@ -31,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-01 researched
+- 2026-12-09 enrichment: no Apollo match for Kumar Ghosh

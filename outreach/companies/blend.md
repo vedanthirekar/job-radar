@@ -7,23 +7,20 @@
 
 ## People
 - Srini Venkatramani, Head of Product, Technology and Customer Operations · LinkedIn: not found · source: https://blend.com/?p=37824 (email: not found in Apollo, 2026-12-08)
-- Nima Ghamsari, Co-founder and Head of Blend · LinkedIn: not found · source: https://blend.com/?p=47582 (email: pending Apollo)
+- Nima Ghamsari, Co-founder and Head of Blend · LinkedIn: not found · source: https://blend.com/?p=47582 (email: nima@blend.com)
 
 ## Email draft
-To: Srini Venkatramani
+To: Nima Ghamsari <nima@blend.com>
 Subject: AI Engineer reaching out about Blend's Autopilot Analytics Agent
 
-Hi Srini,
+Hi Nima,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Blend's Autopilot agents. In August, Blend launched the Autopilot Analytics Agent, which lets lenders ask questions in plain English and get dashboards, charts and alerts built from their Blend POS data. Your line that seeing a business should be as immediate as running it stuck with me.
 
-I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Blend's Autopilot agents. In August, Blend launched the Autopilot Analytics Agent, which lets lenders ask questions in plain English and get dashboards and charts built from their Blend POS data.
+At Methix I built an Azure OpenAI and LangChain assistant with a tool that searched 200+ artist profiles in Azure SQL, and I cut costs about 20% by routing simple requests to a cheaper model.
 
-At Methix, I built an Azure OpenAI and LangChain assistant with a tool that searched 200+ artist profiles in Azure SQL, and I cut costs about 20% by routing simple requests to a cheaper model.
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-Would you have 15 minutes to chat, or could you point me to the right person?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Srini Venkatramani (234 chars): Hi Srini, I saw Blend's August launch of the Autopilot Analytics Agent. I'm an AI Engineer at Project 990 and built an LLM assistant with an Azure SQL search tool at Methix. Would you be open to a 15-minute chat about Blend's AI work?
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-01 researched
 - Public company but 419 employees (under the 500 cutoff). No CTO title found; Srini Venkatramani's Head of Product, Technology and Customer Operations role is the top tech role on blend.com (joined Dec 2024).
 - 2026-12-08 enrichment: no Apollo match for Srini Venkatramani (Nima Ghamsari (Founder & Head of Blend) is in Apollo; not revealed, was not in the approved list)
+- 2026-12-09 email found in Apollo for Nima Ghamsari (nima@blend.com); draft updated to current rules; scheduled in Gmail for 2026-12-10 1:23 pm ET

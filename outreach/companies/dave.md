@@ -7,7 +7,7 @@
 
 ## People
 - Gopi Kuchimanchi, Chief Technology Officer · LinkedIn: not found · source: https://investingnews.com/dave-appoints-gopi-kuchimanchi-as-chief-technology-officer/ (email: not found in Apollo, 2026-12-08)
-- Jason Wilk, Founder & CEO · LinkedIn: not found · source: https://www.prnewswire.com/news-releases/dave-reports-second-quarter-2026-financial-results-302844186.html (email: pending Apollo)
+- Jason Wilk, Founder & CEO · LinkedIn: not found · source: https://www.prnewswire.com/news-releases/dave-reports-second-quarter-2026-financial-results-302844186.html (email: not found in Apollo, 2026-12-09)
 
 ## Email draft
 To: Gopi Kuchimanchi
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - 2026-12-08 enrichment: no Apollo match for Gopi Kuchimanchi
+- 2026-12-09 enrichment: no Apollo match for Jason Wilk

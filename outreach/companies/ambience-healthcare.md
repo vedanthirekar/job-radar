@@ -6,25 +6,22 @@
 - Vedant's angle: Multi-agent ticket resolution project (LangGraph, FastAPI) with human approval for sensitive actions and a 60-case golden test set: guardrails plus checking that agents take the right steps, the same concerns Chorus handles.
 
 ## People
-- Nikhil Buduma, Co-founder & CEO (previously Chief Scientist; technical co-founder) · LinkedIn: not found · source: https://www.ambiencehealthcare.com/blog/ambience-healthcare-announces-nikhil-buduma-as-new-chief-executive-officer (email: not looked up)
+- Nikhil Buduma, Co-founder & CEO (previously Chief Scientist; technical co-founder) · LinkedIn: not found · source: https://www.ambiencehealthcare.com/blog/ambience-healthcare-announces-nikhil-buduma-as-new-chief-executive-officer (email: nikhil@ambiencehealthcare.com)
 - Mike Ng, Co-founder & President · LinkedIn: not found · source: https://hitconsultant.net/2026/08/19/ambience-healthcare-introduces-the-ambience-standard-outcome-based-ai/ (email: not looked up)
 - Notes: No CTO named publicly (CB Insights hides the exec list). No individual engineer found.
 
 ## Email draft
-To: Nikhil Buduma
+To: Nikhil Buduma <nikhil@ambiencehealthcare.com>
 Subject: AI Engineer reaching out about Ambience's Chorus agent harness
 
 Hi Nikhil,
-
 I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Ambience Chorus. In August, Ambience introduced The Ambience Standard, which ties its fees to measured results, along with Chorus, a healthcare agent harness that manages context and clinical guardrails as agents work across 200+ specialties.
 
-I built a smaller version: a multi-agent ticket resolution system in LangGraph and FastAPI where sensitive actions wait for human approval, and a 60-case golden test set checks that agents take the right steps.
+On the side I built a multi-agent ticket resolution system in LangGraph and FastAPI where sensitive actions wait for human approval, and a 60-case golden test set checks that agents take the right steps.
 
-Would you be open to a 15-minute chat, or point me to whoever hires for Chorus?
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Nikhil Buduma (236 chars): Hi Nikhil, Chorus and the choice to put Ambience's fees at risk against results stood out. I built a LangGraph multi-agent system with human approval for sensitive actions and a golden test set. Would love 15 minutes on the Chorus team.
@@ -32,3 +29,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-30 researched
+- 2026-12-09 email found in Apollo for Nikhil Buduma (nikhil@ambiencehealthcare.com); draft updated to current rules; scheduled in Gmail for 2026-12-10 1:23 pm ET

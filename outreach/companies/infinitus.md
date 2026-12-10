@@ -6,25 +6,22 @@
 - Vedant's angle: Multi-agent ticket resolution project (LangGraph, FastAPI) where sensitive actions stop for human approval, with a 60-case golden test set: the same handoff-to-a-human pattern FieldForce uses for clinical and safety questions.
 
 ## People
-- Shyam Rajagopalan, Co-founder & CTO · LinkedIn: not found · source: https://komo.ai/directory/infinitus-systems-leadership and https://employbl.com/companies/infinitus-systems-inc (email: not looked up)
+- Shyam Rajagopalan, Co-founder & CTO · LinkedIn: not found · source: https://komo.ai/directory/infinitus-systems-leadership and https://employbl.com/companies/infinitus-systems-inc (email: shyam@infinitus.ai)
 - Ankit Jain, Co-founder & CEO · LinkedIn: not found · source: https://www.webull.com/news/15706728766522368 (email: not looked up)
 - Notes: No individual engineer found publicly.
 
 ## Email draft
-To: Shyam Rajagopalan
+To: Shyam Rajagopalan <shyam@infinitus.ai>
 Subject: AI Engineer reaching out about Infinitus's FieldForce agents
 
 Hi Shyam,
-
 I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Infinitus's FieldForce agents. In October, Infinitus launched FieldForce, agents that prep pharma reps, take provider calls around the clock, and hand clinical or safety questions to the Medical Information team with full context.
 
-That handoff is the part I know best. I built a multi-agent ticket resolution system in LangGraph and FastAPI where sensitive actions stop and wait for a human, with a 60-case golden test set to catch wrong routing.
+On the side I built a multi-agent ticket resolution system in LangGraph and FastAPI where sensitive actions stop and wait for a human, with a 60-case golden test set to catch wrong routing.
 
-Would you be open to a 15-minute chat, or point me to the right hiring manager?
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Shyam Rajagopalan (260 chars): Hi Shyam, FieldForce handing clinical and safety questions to Medical Information with full context stood out. I built a LangGraph multi-agent system where sensitive actions wait for a human, with a golden test set. Would love 15 minutes on Infinitus's agents.
@@ -32,3 +29,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-30 researched
+- 2026-12-09 email found in Apollo for Shyam Rajagopalan (shyam@infinitus.ai); draft updated to current rules; scheduled in Gmail for 2026-12-10 1:23 pm ET

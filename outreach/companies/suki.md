@@ -6,25 +6,22 @@
 - Vedant's angle: Project 990 LLM pipeline with an LLM-as-judge layer that checks generated text before it is used. Fits a company that now refunds fees when outcomes miss targets.
 
 ## People
-- Joe Chang, Chief Technology Officer · LinkedIn: not found · source: https://www.suki.ai/news/suki-expands-executive-leadership-team-to-accelerate-the-future-of-ambient-ai-in-healthcare/ (email: not looked up)
+- Joe Chang, Chief Technology Officer · LinkedIn: not found · source: https://www.suki.ai/news/suki-expands-executive-leadership-team-to-accelerate-the-future-of-ambient-ai-in-healthcare/ (email: joechang@suki.ai)
 - Punit Soni, Founder & CEO · LinkedIn: not found · source: https://www.fiercehealthcare.com/ai-and-machine-learning/suki-launches-agentic-operating-system (email: not looked up)
 - Notes: Joe Chang joined July 2025 (ex Uber, Google, Primer.ai). Company is over 50 people, so CEO is a secondary contact. No individual engineer found publicly. Suki raised a $90M Series E in October 2026.
 
 ## Email draft
-To: Joe Chang
+To: Joe Chang <joechang@suki.ai>
 Subject: AI Engineer reaching out about Suki's agent platform
 
 Hi Joe,
-
 I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on the agents behind Suki OS. In November, Suki launched Suki OS with a prior authorization agent and a clinical documentation agent, plus a guarantee that refunds fees if agreed results aren't met. That only works if output quality is measured.
 
 At Project 990 I run an LLM pipeline that writes mission statements for 175,000+ nonprofits from IRS filings, with an LLM-as-judge layer that checks each one.
 
-Would you be open to a 15-minute chat, or could you point me to the right person on the agents team?
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Joe Chang (232 chars): Hi Joe, Suki OS and the prior authorization agent caught my eye, especially the guarantee tied to results. I run an LLM pipeline with an LLM-as-judge check on every output at Project 990. Would love 15 minutes on Suki's agents work.
@@ -32,3 +29,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-30 researched
+- 2026-12-09 email found in Apollo for Joe Chang (joechang@suki.ai); draft updated to current rules; scheduled in Gmail for 2026-12-10 1:23 pm ET

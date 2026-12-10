@@ -6,8 +6,8 @@
 - Vedant's angle: Multi-agent ticket resolution project (LangGraph, FastAPI) where sensitive actions wait for human approval: the same request, agent work, human approve loop as Junior.
 
 ## People
-- David Cramer, Co-founder & CPO · LinkedIn: not found · source: https://review.firstround.com/podcast/building-sentry/ and https://blog.sentry.io/slopware-factory/ (email: not looked up)
-- Indragie Karunaratne, Senior Director of Engineering · LinkedIn: not found · source: https://sentry.io/about/press-releases/sentry-launches-seer-agent/ (email: not looked up)
+- David Cramer, Co-founder & CPO · LinkedIn: not found · source: https://review.firstround.com/podcast/building-sentry/ and https://blog.sentry.io/slopware-factory/ (email: not found in Apollo, 2026-12-09)
+- Indragie Karunaratne, Senior Director of Engineering · LinkedIn: not found · source: https://sentry.io/about/press-releases/sentry-launches-seer-agent/ (email: not found in Apollo, 2026-12-09)
 - Notes: Milin Desai is CEO. Other recent AI posts: "MCP or CLI? Yes." (Cramer, Nov 10, 2026), "Five things you can do with Sentry's Agent Tracing" (Anton Bjorkman, Oct 28, 2026). Seer Agent launched Apr 28, 2026 (blog by Rahul Chhabria). Built In headcount may be stale.
 
 ## Email draft
@@ -32,3 +32,5 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-11-30 researched
+- 2026-12-09 enrichment: no Apollo match for David Cramer
+- 2026-12-09 enrichment: no Apollo match for Indragie Karunaratne

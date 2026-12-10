@@ -7,24 +7,21 @@
 
 ## People
 - Raj Ramasamy, CTO (since 2015; previously software development at Amazon) · LinkedIn: https://www.linkedin.com/in/rajanram/ · source: https://www.stackline.com/team-members/raj-ramasamy (email: not found yet, 2026-11-29)
-- Michael Lagoni, Founder & CEO · LinkedIn: https://www.linkedin.com/in/lagoni/ · source: https://www.stackline.com/team-members/michael-lagoni (email: pending Apollo)
+- Michael Lagoni, Founder & CEO · LinkedIn: https://www.linkedin.com/in/lagoni/ · source: https://www.stackline.com/team-members/michael-lagoni (email: mlagoni@stackline.com)
 - Notes: No individual engineer found publicly. Company is ~248 people, so CTO is the main contact.
 
 ## Email draft
-To: Raj Ramasamy
-Subject: Gemini data in AI Visibility
+To: Michael Lagoni <mlagoni@stackline.com>
+Subject: AI Engineer reaching out about Stackline's AI Visibility
 
-Hi Raj,
+Hi Michael,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Stackline's AI tools. In October, Stackline added Google Gemini data to AI Visibility, so brands can see the shopping questions people ask Gemini, how often they come up, and which products Gemini recommends against their competitors.
 
-I saw Stackline added Google Gemini data to AI Visibility in October, so brands can see the shopping questions people ask Gemini, how often, and which products it recommends, next to ChatGPT. Tracking what an LLM says about a product across platforms seems like a hard data problem.
+At Methix I built an AI assistant on Azure OpenAI and LangChain with a SQL search tool over 200+ artist profiles, and sent simple requests to a cheaper model to cut costs about 20%.
 
-At Methix I built an AI assistant on Azure OpenAI and LangChain with a SQL search tool over 200+ artist profiles, and sent simple requests to a cheaper model to cut costs about 20%. Advisor looks like the same idea at a larger scale, joined to sales data.
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-Would you be open to a 15-minute chat, or could you point me to the right person on your engineering team?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Raj Ramasamy (242 chars): Hi Raj, I saw the Gemini data launch in AI Visibility. I built an LLM assistant with a SQL search tool and cheaper-model routing at Methix, and I'm now an AI Engineer at Project 990. Would love a 15-minute chat about engineering at Stackline.
@@ -32,3 +29,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-11-29 researched
 - 2026-11-29 enrichment: Apollo has him as Rajan R., CTO at Stackline, but marks his email unavailable, so no reveal.
+- 2026-12-09 email found in Apollo for Michael Lagoni (mlagoni@stackline.com); draft updated to current rules; scheduled in Gmail for 2026-12-10 1:23 pm ET

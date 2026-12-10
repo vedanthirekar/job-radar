@@ -3,7 +3,7 @@ company,tech_h1b_filings,job_board,status,contacted,notes
 Algolia,1,greenhouse:algolia,skipped,,no Apollo match under 500 employees
 Anomalo,1,ashby:anomalo,researched,,batch 2026-11-26; Jeremy Stanley
 Attention,1,ashby:attention,sent,2026-12-07,batch 2026-11-28; Matthias Wickenburg
-Branch,1,greenhouse:branch,researched,,
+Branch,1,greenhouse:branch,sent,2026-12-10,David Karnstedt
 Calendly,1,greenhouse:calendly,skipped,,no Apollo match under 500 employees
 Chainguard,1,greenhouse:chainguard,skipped,,no Apollo match under 500 employees
 Clerk,1,ashby:clerk,sent,2026-12-07,batch 2026-11-27; Braden Sidoti
@@ -34,7 +34,7 @@ Motive,1,greenhouse:motive,skipped,,2026-12-03 no Apollo match under 500 employe
 Mux,1,ashby:mux,sent,2026-12-07,batch 2026-11-28; Adam Brown
 Nabla,1,ashby:nabla,sent,2026-12-07,batch 2026-11-27; Martin Raison
 Olo,1,lever:olo,skipped,,no Apollo match under 500 employees
-Orca Security,1,greenhouse:orcasecurity,researched,,
+Orca Security,1,greenhouse:orcasecurity,sent,2026-12-10,Yoav Alon
 Pagaya,1,greenhouse:pagaya,researched,,
 Paradox,1,ashby:paradox,skipped,,acquired by Workday (closed Oct 2025)
 Patch,1,greenhouse:patch,skipped,,could not confirm which Patch owns filings; no recent hook
@@ -51,7 +51,7 @@ Tutor Intelligence,1,ashby:tutor-intelligence,skipped,,no Apollo match in 1-500 
 Unit,1,ashby:unit,sent,2026-12-08,batch 2026-11-28; Doron Somech
 Warp,1,greenhouse:warp,sent,2026-12-07,batch 2026-11-27; Zach Lloyd
 Wealthsimple,1,ashby:wealthsimple,skipped,,no Apollo match under 500 employees
-15Five,2,lever:15five,researched,,
+15Five,2,lever:15five,sent,2026-12-10,Guy Dassa
 Arch,2,ashby:arch,skipped,,no Apollo match under 500 employees
 Arize AI,2,greenhouse:arizeai,skipped,,acquired by Dynatrace (closed 2026-10-01)
 Artisan,2,ashby:artisan,sent,2026-12-08,batch 2026-11-28; Sam Stallings
@@ -270,7 +270,7 @@ Quince,10,greenhouse:quince,skipped,,2026-12-03 no Apollo match under 500 employ
 Semgrep,10,ashby:semgrep,sent,2026-12-07,batch 2026-11-28; Cathy Polinsky
 Sentry,10,ashby:sentry,researched,,2026-11-30 batch; companies/sentry.md
 Slate,10,lever:slate,skipped,,no clear Apollo match (ambiguous name)
-Stackline,10,greenhouse:stackline,researched,,batch 2026-11-29; Raj Ramasamy
+Stackline,10,greenhouse:stackline,sent,2026-12-10,batch 2026-11-29; Michael Lagoni
 Sygna LLC,10,greenhouse:sygna,skipped,,not software (building commissioning services)
 Upshop LLC,10,greenhouse:upshop,researched,,
 Weee! Inc.,10,greenhouse:weee,skipped,,2026-12-03 no Apollo match under 500 employees
@@ -303,7 +303,7 @@ Tavus Inc.,11,ashby:tavus,sent,2026-12-07,batch 2026-11-27; Hassaan Raza
 The Predictive Index LLC,11,greenhouse:predictiveindex,researched,,
 Traba Inc.,11,ashby:traba,skipped,,no Apollo match in 1-500 employee range
 viagogo Inc.,11,greenhouse:viagogo,skipped,,2026-12-03 no Apollo match under 500 employees
-Waabi,11,lever:waabi,researched,,2026-11-30 batch; companies/waabi.md
+Waabi,11,lever:waabi,sent,2026-12-10,2026-11-30 batch; Raquel Urtasun
 Watershed,11,greenhouse:watershed,skipped,,no Apollo match in 1-500 employee range
 Wealthfront,11,lever:wealthfront,researched,,batch 2026-12-03; Julien Wetterwald
 "Wisdom AI, Inc.",11,ashby:wisdom-ai,researched,,
@@ -311,7 +311,7 @@ Wealthfront,11,lever:wealthfront,researched,,batch 2026-12-03; Julien Wetterwald
 "Zimperium, Inc.",11,lever:zimperium,researched,,Mobile security; hook Aug 2026 Deep Insights launch
 "66Degrees, Llc",12,greenhouse:66degrees,skipped,,2026-12-03 no Apollo match under 500 employees
 "Artera, Inc.",12,lever:artera,researched,,2026-11-30 batch; companies/artera.md
-Blend,12,greenhouse:blend,researched,,
+Blend,12,greenhouse:blend,sent,2026-12-10,Nima Ghamsari
 "Ceribell, Inc.",12,greenhouse:ceribell,researched,,"AI point-of-care EEG (public, ~327); hook Aug 2026 FDA clearance of AI artifact reduction + epileptiform detection"
 Claritas Rx Inc.,12,greenhouse:claritasrx,researched,,2026-11-30 batch; companies/claritas-rx.md
 ConcertAI,12,greenhouse:concertai,skipped,,no Apollo match in 1-500 employee range
@@ -399,7 +399,7 @@ Spire Inc.,15,greenhouse:spire,skipped,,"2026-12-03 H-1B filer name matches Spir
 Twist Bioscience Corporation,15,greenhouse:twistbioscience,skipped,,2026-12-03 no Apollo match under 500 employees
 Verra Mobility,15,greenhouse:verramobility,skipped,,2026-12-03 no Apollo match under 500 employees
 "ActiveCampaign, LLC",16,lever:activecampaign,skipped,,2026-12-03 no Apollo match under 500 employees
-Ambience Healthcare,16,ashby:ambiencehealthcare,researched,,2026-11-30 batch; companies/ambience-healthcare.md
+Ambience Healthcare,16,ashby:ambiencehealthcare,sent,2026-12-10,2026-11-30 batch; Nikhil Buduma
 CaseGuard Inc.,16,greenhouse:caseguard,researched,,2026-11-30 batch; companies/caseguard.md
 "DigiCert, Inc.",16,greenhouse:digicert,skipped,,2026-12-03 no Apollo match under 500 employees
 "Meter, Inc.",16,ashby:meter,researched,,2026-11-30 batch; companies/meter.md
@@ -455,7 +455,7 @@ Lambda,20,ashby:lambda,skipped,,2026-11-30 no Apollo match under 500 employees
 Mettel,20,greenhouse:mettel,skipped,,"2026-12-03 telecom services provider, not a software company"
 Monster Energy US LLC,20,greenhouse:monsterenergy,skipped,,2026-12-03 no Apollo match under 500 employees
 Smarsh  Inc.,20,lever:smarsh,skipped,,no Apollo match under 500 employees
-Suki,20,greenhouse:suki,researched,,2026-11-30 batch; companies/suki.md
+Suki,20,greenhouse:suki,sent,2026-12-10,2026-11-30 batch; Joe Chang
 "Twin Health, Inc.",20,greenhouse:twinhealth,skipped,,2026-11-30 Apollo matched only Twin Health India under 500
 Walleye Capital LLC,20,greenhouse:walleyecapital,skipped,,"2026-12-03 hedge fund, not a software company"
 "AlixPartners, LLP",21,greenhouse:alixpartners,skipped,,2026-12-03 no Apollo match under 500 employees
@@ -483,7 +483,7 @@ Iterable,22,ashby:iterable,skipped,,no Apollo match under 500 employees
 "Cribl, Inc.",23,greenhouse:cribl,skipped,,2026-12-03 no Apollo match under 500 employees
 Decagon,23,ashby:decagon,skipped,,2026-11-30 no Apollo match under 500 employees
 Included Health,23,lever:includedhealth,skipped,,2026-12-03 no Apollo match under 500 employees
-Infinitus,23,ashby:infinitus,researched,,2026-11-30 batch; companies/infinitus.md
+Infinitus,23,ashby:infinitus,sent,2026-12-10,2026-11-30 batch; Shyam Rajagopalan
 Keystone Strategy LLC,23,greenhouse:keystonestrategy,skipped,,2026-12-03 no Apollo match under 500 employees
 "LivePerson, Inc.",23,greenhouse:liveperson,skipped,,2026-12-03 no Apollo match under 500 employees
 Poshmark,23,greenhouse:poshmark,skipped,,2026-12-03 no Apollo match under 500 employees
@@ -500,7 +500,7 @@ Komodo Health,25,greenhouse:komodohealth,skipped,,no Apollo match under 500 empl
 "Mapbox, Inc.",25,ashby:mapbox,skipped,,2026-12-03 no Apollo match under 500 employees
 "Zocdoc, Inc.",25,greenhouse:zocdoc,skipped,,2026-12-03 no Apollo match under 500 employees
 Belvedere Trading,26,lever:belvederetrading,skipped,,"2026-12-03 trading firm, not a software company"
-LangChain,26,ashby:langchain,researched,,2026-11-30 batch; companies/langchain.md
+LangChain,26,ashby:langchain,sent,2026-12-10,2026-11-30 batch; Ankush Gola
 "Lila Sciences, Inc.",26,greenhouse:lilasciences,researched,,AI + autonomous labs for science; hook Aug 2026 RNA discovery engine post; ~569 people (above 500 guideline)
 "Sysdig, Inc.",26,lever:sysdig,skipped,,no Apollo match under 500 employees
 The Wonderful Company LLC,26,ashby:wonderful,skipped,,2026-12-03 no Apollo match under 500 employees
