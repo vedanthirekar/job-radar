@@ -6,7 +6,7 @@
 - Vedant's angle: Multi-agent ticket resolution system (LangGraph, FastAPI, human approval for sensitive actions, 60-case golden test set, LangSmith tracing) maps directly to Recursion's coordinator/specialist agents plus grader loop.
 
 ## People
-- Manu Sharma, Co-founder & CEO · LinkedIn: not found · source: https://labelbox.com/company/about/ (email: pending Apollo)
+- Manu Sharma, Co-founder & CEO · LinkedIn: not found · source: https://labelbox.com/company/about/ (email: manu@labelbox.com)
 - Notes: No current CTO found. Co-founder and former CTO Dan Rasmuson no longer lists Labelbox as current (https://siliconvalleyinvestclub.com/companies/labelbox/team/dan-rasmuson/), so not used. The about page names only Manu Sharma. No engineer or EM name found quickly (open Senior Engineering Manager and Forward Deployed Engineering Manager roles on Greenhouse).
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-01 researched
+- 2026-12-11 email found in Apollo for Manu Sharma (manu@labelbox.com); no draft yet, Vedant is editing the email content

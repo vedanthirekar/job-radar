@@ -6,7 +6,7 @@
 - Vedant's angle: multi-agent ticket resolution project (LangGraph, FastAPI, PostgreSQL job queue, human approval for sensitive actions) fits AI agents running brokerage back-office processes where approvals matter.
 
 ## People
-- Bhavesh Khator, Co-Chief Technology Officer, Brokerage and Data · LinkedIn: not found · source: https://www.drivewealth.com/company/leadership (email: pending Apollo)
+- Bhavesh Khator, Co-Chief Technology Officer, Brokerage and Data · LinkedIn: not found · source: https://www.drivewealth.com/company/leadership (email: bkhator@drivewealth.tech)
 - Aaron Sokasian, President, Technology & Product · LinkedIn: not found · source: https://www.drivewealth.com/company/leadership (email: pending Apollo)
 
 ## Email draft
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - Leadership page lists two Co-CTOs (Robert Corti, Trading and Platform; Bhavesh Khator, Brokerage and Data). Khator chosen because his bio mentions AI agents. Headcount not found; check in Apollo against the 500 cutoff.
+- 2026-12-11 email found in Apollo for Bhavesh Khator (bkhator@drivewealth.tech); no draft yet, Vedant is editing the email content

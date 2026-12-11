@@ -6,8 +6,8 @@
 - Vedant's angle: Project 990 pipeline running open-source models (Mistral, Gemma) on a GPU cluster with an LLM-as-judge check, close to Griptape's local-model, studio-GPU setup.
 
 ## People
-- Kyle Roche, Chief AI Officer (Griptape co-founder) · LinkedIn: not found · source: https://foundry.com/about-us (email: pending Apollo)
-- Steven Shapiro, Chief Technology Officer · LinkedIn: not found · source: https://foundry.com/about-us (email: pending Apollo)
+- Kyle Roche, Chief AI Officer (Griptape co-founder) · LinkedIn: not found · source: https://foundry.com/about-us (email: not found in Apollo, 2026-12-11)
+- Steven Shapiro, Chief Technology Officer · LinkedIn: not found · source: https://foundry.com/about-us (email: not found in Apollo, 2026-12-11)
 
 ## Email draft
 To: Kyle Roche
@@ -31,3 +31,5 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-01 researched
+- 2026-12-11 enrichment: no Apollo match for Kyle Roche
+- 2026-12-11 enrichment: no Apollo match for Steven Shapiro

@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 LLM-as-judge evaluation layer. The hook is about knowing where AI output is wrong; Vedant built a layer that checks each generated output before it ships.
 
 ## People
-- Matt Wielbut, Chief Technology Officer and Co-Founder · LinkedIn: not found · source: https://openly.com/leadership-team/matt-wielbut (email: pending Apollo)
+- Matt Wielbut, Chief Technology Officer and Co-Founder · LinkedIn: not found · source: https://openly.com/leadership-team/matt-wielbut (email: matt@openly.com)
 
 ## Email draft
 To: Matt Wielbut
@@ -29,3 +29,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-01 researched
+- 2026-12-11 email found in Apollo for Matt Wielbut (matt@openly.com); no draft yet, Vedant is editing the email content

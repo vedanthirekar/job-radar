@@ -6,8 +6,8 @@
 - Vedant's angle: IU independent study training RL agents (Stable-Baselines3, RLlib) for sequential decisions; deciding when to hold or spend battery charge is a sequential decision problem. Fit is moderate.
 
 ## People
-- Emily Pastewka, VP, Data & AI · LinkedIn: not found · source: https://www.distributech.com/speakers/emily-pastewka (email: pending Apollo) (no CTO found; listed as DistribuTECH 2026 speaker, Feb 2026)
-- Chris Kemper, Founder and CEO · LinkedIn: https://linkedin.com/in/cchristopherkemper · source: https://www.solarpowerworldonline.com/2026/07/palmetto-opens-battery-only-lease-plan-to-all-residential-contractors/ (email: pending Apollo)
+- Emily Pastewka, VP, Data & AI · LinkedIn: not found · source: https://www.distributech.com/speakers/emily-pastewka (email: not found in Apollo, 2026-12-11) (no CTO found; listed as DistribuTECH 2026 speaker, Feb 2026)
+- Chris Kemper, Founder and CEO · LinkedIn: https://linkedin.com/in/cchristopherkemper · source: https://www.solarpowerworldonline.com/2026/07/palmetto-opens-battery-only-lease-plan-to-all-residential-contractors/ (email: chris@palmetto.com)
 
 ## Email draft
 To: Emily Pastewka
@@ -31,3 +31,5 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-01 researched
+- 2026-12-11 enrichment: no Apollo match for Emily Pastewka
+- 2026-12-11 email found in Apollo for Chris Kemper (chris@palmetto.com); no draft yet, Vedant is editing the email content

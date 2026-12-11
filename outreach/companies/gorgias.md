@@ -6,8 +6,8 @@
 - Vedant's angle: Project 990 LLM-as-judge evaluation layer. Measuring whether a prompt/model change actually made outputs better is the same problem as tracking skill versions against handover rate and CSAT.
 
 ## People
-- Alex Plugaru, CTO & Co-founder · LinkedIn: not found · source: https://gorgias.com/author/alex-plugaru (email: pending Apollo)
-- Mehdi Dellagi, Software Engineer · LinkedIn: not found · source: https://updates.gorgias.com/ (author of "Request a callback now works anywhere in your call flow") (email: pending Apollo)
+- Alex Plugaru, CTO & Co-founder · LinkedIn: not found · source: https://gorgias.com/author/alex-plugaru (email: not found in Apollo, 2026-12-11)
+- Mehdi Dellagi, Software Engineer · LinkedIn: not found · source: https://updates.gorgias.com/ (author of "Request a callback now works anywhere in your call flow") (email: mehdi@gorgias.com)
 
 ## Email draft
 To: Alex Plugaru
@@ -32,3 +32,5 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - Note: The Org lists Alex Plugaru as "Board Member"; Gorgias's own author page still says CTO & Co-founder. Confirm current role before sending.
+- 2026-12-11 enrichment: no Apollo match for Alex Plugaru
+- 2026-12-11 email found in Apollo for Mehdi Dellagi (mehdi@gorgias.com); no draft yet, Vedant is editing the email content

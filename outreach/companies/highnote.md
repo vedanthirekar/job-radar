@@ -6,7 +6,7 @@
 - Vedant's angle: Multi-agent ticket resolution system (LangGraph, FastAPI) that gates sensitive actions behind human approval in code rather than trusting the model, with a 60-case golden test set; same principle as the post.
 
 ## People
-- Kin Kee, Co-Founder & CTO · LinkedIn: https://www.linkedin.com/in/kkkee · source: https://fintechmeetup.com/2026-speakers/kin-kee (email: pending Apollo)
+- Kin Kee, Co-Founder & CTO · LinkedIn: https://www.linkedin.com/in/kkkee · source: https://fintechmeetup.com/2026-speakers/kin-kee (email: kkee@highnote.com)
 - Notes: John MacIlwaine is co-founder (CEO) per https://highnote.com/blog/highnote-the-bare-metal-bet-on-embedded-finance. No engineer/EM found quickly. API changelog roundup (Oct 14, 2026): https://highnote.com/blog/what-shipped-on-the-highnote-api-july-to-october-2026
 
 ## Email draft
@@ -30,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-01 researched
+- 2026-12-11 email found in Apollo for Kin Kee (kkee@highnote.com); no draft yet, Vedant is editing the email content

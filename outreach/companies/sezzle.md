@@ -6,7 +6,7 @@
 - Vedant's angle: His multi-agent ticket resolution system (LangGraph, FastAPI, PostgreSQL job queue, human approval for sensitive actions) maps directly onto Sezzle's AI support chatbot work.
 
 ## People
-- Charlie Youakim (Charles Youakim), Co-Founder, Executive Chairman & CEO · LinkedIn: not found · source: https://simplywall.st/stocks/us/diversified-financials/nasdaq-sezl/sezzle/management (email: pending Apollo)
+- Charlie Youakim (Charles Youakim), Co-Founder, Executive Chairman & CEO · LinkedIn: not found · source: https://simplywall.st/stocks/us/diversified-financials/nasdaq-sezl/sezzle/management (email: charlie.youakim@sezzle.com)
 - Sarah Hill, SVP of Product · LinkedIn: not found · source: https://www.globenewswire.com/news-release/2026/06/03/3306060/0/en/Sezzle-Expands-Super-App-Platform-Following-Strong-1Q26-Results.html (email: pending Apollo)
 - Note: no CTO found in Sezzle's management listings; Chad Smith appears as VP of Engineering on theorg.com (https://theorg.com/org/sezzle/org-chart/chad-smith) but could not be confirmed as current.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-01 researched
+- 2026-12-11 email found in Apollo for Charlie Youakim (charlie.youakim@sezzle.com); no draft yet, Vedant is editing the email content

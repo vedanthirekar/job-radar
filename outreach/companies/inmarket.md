@@ -6,7 +6,7 @@
 - Vedant's angle: multi-agent ticket resolution project (LangGraph, FastAPI, human approval for sensitive actions, 60-case golden test set, LangSmith tracing) matches Maestrø's agent recommendations gated by human approval.
 
 ## People
-- Art Haedike, Chief Technology Officer · LinkedIn: not found · source: https://inmarket.com/team (email: pending Apollo)
+- Art Haedike, Chief Technology Officer · LinkedIn: not found · source: https://inmarket.com/team (email: ahaedike@inmarket.com)
 - Todd Dipaola, Chief Executive Officer, Co-Founder & Executive Chairman · LinkedIn: not found · source: https://inmarket.com/team (email: pending Apollo)
 
 ## Email draft
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - Austin, TX from the Maestrø press release dateline. Other 2026 news: Yahoo DSP partnership (Apr 23), Basis partnership expansion (May 27).
+- 2026-12-11 email found in Apollo for Art Haedike (ahaedike@inmarket.com); no draft yet, Vedant is editing the email content

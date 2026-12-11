@@ -6,7 +6,7 @@
 - Vedant's angle: Project 990 LLM pipeline on a GPU cluster with backup data sources and an LLM-as-judge layer; reliability work on a large data pipeline is the nearest fit, though FalconX's AI need is unclear.
 
 ## People
-- Prathab Murugesan, VP of Engineering · LinkedIn: not found · source: https://www.falconx.io/about (email: pending Apollo)
+- Prathab Murugesan, VP of Engineering · LinkedIn: not found · source: https://www.falconx.io/about (email: prathab@falconx.io)
 - Raghu Yarlagadda, Co-founder and CEO · LinkedIn: not found · source: https://www.falconx.io/about (email: pending Apollo)
 
 ## Email draft
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - No CTO listed on falconx.io/about; VP of Engineering is the top engineering leader named there (The Org lists him as Head of Engineering, unverified). HQ not stated on falconx.io; San Francisco is the location The Org gives for the engineering lead. Weak AI fit; crypto downturn layoffs in Aug 2026.
+- 2026-12-11 email found in Apollo for Prathab Murugesan (prathab@falconx.io); no draft yet, Vedant is editing the email content

@@ -6,7 +6,7 @@
 - Vedant's angle: Multi-agent ticket resolution project. It keeps a human approval step for sensitive actions and is scored against a 60-case golden test set, the same "prove it before you scale it" loop the SmartRoof pilot describes.
 
 ## People
-- Charlie Herche, CEO · LinkedIn: not found · source: https://www.solarpowerworldonline.com/2026/09/aurora-solar-updates-services-expands-to-uk/ (email: pending Apollo) (no CTO found; VP Engineering role was posted as open)
+- Charlie Herche, CEO · LinkedIn: not found · source: https://www.solarpowerworldonline.com/2026/09/aurora-solar-updates-services-expands-to-uk/ (email: cherche@aurorasolar.com) (no CTO found; VP Engineering role was posted as open)
 - Elia Magari, Product Manager, Aurora AI · LinkedIn: not found · source: https://aurorasolar.com/solar-design-ai-cut-soft-costs-without-replacing-designers/ (email: pending Apollo)
 
 ## Email draft
@@ -31,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-01 researched
+- 2026-12-11 email found in Apollo for Charlie Herche (cherche@aurorasolar.com); no draft yet, Vedant is editing the email content
