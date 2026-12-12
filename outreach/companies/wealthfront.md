@@ -6,8 +6,8 @@
 - Vedant's angle: Methix assistant (Azure OpenAI, LangChain) with tools including an Azure SQL search over 200+ artist profiles: same problem of giving a model tools over real user data.
 
 ## People
-- Julien Wetterwald, Chief Technology Officer · LinkedIn: not found · source: https://ir.wealthfront.com/corporate-governance/management-team (email: not looked up)
-- Calvin Li, Engineer (author of the MCP post; title not stated) · LinkedIn: not found · source: https://eng.wealthfront.com/2026/11/02/learnings-from-building-our-public-mcp-server/ (email: not looked up)
+- Julien Wetterwald, Chief Technology Officer · LinkedIn: not found · source: https://ir.wealthfront.com/corporate-governance/management-team (email: not found in Apollo, 2026-12-11)
+- Calvin Li, Engineer (author of the MCP post; title not stated) · LinkedIn: not found · source: https://eng.wealthfront.com/2026/11/02/learnings-from-building-our-public-mcp-server/ (email: not found in Apollo, 2026-12-11)
 - Notes: Kal Iyer is VP of Engineering (same IR page), a backup contact. CEO David Fortunato not targeted (company over 50 people).
 
 ## Email draft
@@ -32,3 +32,5 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-03 researched
+- 2026-12-11 enrichment: no Apollo match for Julien Wetterwald
+- 2026-12-11 enrichment: no Apollo match for Calvin Li

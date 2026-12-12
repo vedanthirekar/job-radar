@@ -24,11 +24,11 @@ Baseten,Amir Haghighat,Co-founder & CTO,,amir@baseten.co,found (Apollo),sent 202
 Baseten,Charles O'Neill,Baseten Research (co-author of the Harvey legal agents post and the bison-1 post),,,not looked up,,,,"note ready, not sent",,,2026-11-30
 Boson AI,Mu Li,Co-founder & CTO,,mu@boson.ai,found (Apollo),sent 2026-12-07,AI Engineer reaching out about Boson AI's voice models,,"note ready, not sent",,,2026-12-08
 Boson AI,Alex Smola,Co-founder & CEO,,,not looked up,,,,"note ready, not sent",,,2026-11-30
-Braintrust,Ankur Goyal,Co-founder & CEO,,,not looked up,,,,"note ready, not sent",,"Apollo shows an Ankur G. at Braintrust titled Customer Service, likely a different Braintrust or bad data; skipped",2026-12-01
+Braintrust,Ankur Goyal,Co-founder & CEO,,,not found in Apollo,,,,"note ready, not sent",,"Apollo shows an Ankur G. at Braintrust titled Customer Service, likely a different Braintrust or bad data; skipped; only Apollo match is a Customer Service role, likely a different Braintrust (2026-12-11)",2026-12-11
 Campfire,John Glasgow,"CEO, CFO and founder",,john@campfire.ai,found (Apollo),sent 2026-12-07,AI Engineer reaching out about Campfire's Migration Agent,,"note ready, not sent",,,2026-12-08
 Campfire,Brendan Doyle,Head of Product (author of the Migration Agent post),,,not looked up,,,,"note ready, not sent",,,2026-11-30
 Certa,Vatsal Juneja,Chief Technology Officer,https://www.linkedin.com/in/vatsalj,,not found in Apollo,,,,"note ready, not sent",,,2026-11-30
-Certa,Rahul Sunil,"AI Engineer (GenAI Product Lead), based in India",,,not looked up,,,,"note ready, not sent",,,2026-11-30
+Certa,Rahul Sunil,"AI Engineer (GenAI Product Lead), based in India",,,not found in Apollo,,,,"note ready, not sent",,,2026-12-11
 Check Technologies,Vivek Patel,Co-Founder & CTO,,vivekp@checkhq.com,found (Apollo),sent 2026-12-08,AI Engineer reaching out about Check's payroll API work,,"note ready, not sent",,,2026-12-09
 Clerk,Braden Sidoti,Co-founder (engineer per TechCrunch; CTO title not confirmed),,braden@clerk.dev,found (Apollo),sent 2026-12-07,AI Engineer reaching out about Clerk's auth for AI agents,,"note ready, not sent",,,2026-12-08
 Comet,Nimrod Lahav,Co-founder & CTO,https://www.linkedin.com/in/nimrod-lahav-59805724/,nimrod@comet.com,found (Apollo),sent 2026-12-02,AI Engineer reaching out about Comet's Opik team,FU1 sent 2026-12-08,sent 2026-12-07,,,2026-12-08
@@ -270,7 +270,7 @@ Dave,Jason Wilk,Founder & CEO,,,not found in Apollo,,,,"note ready, not sent",,,
 Path Robotics,Alex Lonsberry,Chief Technical Officer (co-founder),,,not looked up,,AI Engineer reaching out about Path Robotics' Obsidian model,,"note ready, not sent",,,2026-12-01
 Path Robotics,Andy Lonsberry,Chief Executive Officer (co-founder),,,not looked up,,,,"note ready, not sent",,,2026-12-01
 Pagaya,Kumar Ghosh,Chief Technology Officer,,,not found in Apollo,,AI Engineer reaching out about Pagaya's Affiliate Optimizer Engine,,"note ready, not sent",,,2026-12-09
-Pagaya,Avital Pardo,"Co-Founder and Deputy CEO (former CTO, designed Pagaya's AI credit model)",,,not looked up,,,,"note ready, not sent",,,2026-12-01
+Pagaya,Avital Pardo,"Co-Founder and Deputy CEO (former CTO, designed Pagaya's AI credit model)",,avital@pagaya.com,found (Apollo),"email found, not drafted (Vedant editing content)",,,"note ready, not sent",,,2026-12-11
 Openly,Matt Wielbut,Chief Technology Officer and Co-Founder,,matt@openly.com,found (Apollo),"email found, not drafted (Vedant editing content)",AI Engineer reaching out about Openly's engineering team,,"note ready, not sent",,,2026-12-11
 Foundry,Kyle Roche,Chief AI Officer (Griptape co-founder),,,not found in Apollo,,AI Engineer reaching out about Foundry's Griptape AI work,,"note ready, not sent",,,2026-12-11
 Foundry,Steven Shapiro,Chief Technology Officer,,,not found in Apollo,,,,"note ready, not sent",,,2026-12-11
@@ -319,7 +319,7 @@ MedeAnalytics,Sree Ghantasala,Chief Technology Officer,,,not looked up,,AI Engin
 MedeAnalytics,Denys Grozenok,"SVP, Development and R&D",,,not looked up,,,,"note ready, not sent",,,2026-12-02
 Philo,Kyle Turner,Director of Advertising Product Strategy,,,not looked up,,AI Engineer reaching out about Philo's ad platform,,"note ready, not sent",,,2026-12-02
 Philo,Mike Keyserling,CEO,,,not looked up,,,,"note ready, not sent",,,2026-12-02
-May Mobility,Edwin Olson,CEO and Founder,,,not looked up,,AI Engineer reaching out about May Mobility's autonomy software,,"note ready, not sent",,,2026-12-02
+May Mobility,Edwin Olson,CEO and Founder,,edwin.olson@maymobility.com,found (Apollo),"email found, not drafted (Vedant editing content)",AI Engineer reaching out about May Mobility's autonomy software,,"note ready, not sent",,,2026-12-11
 May Mobility,Balajee Kannan,SVP of Autonomy Core Engineering,,,not looked up,,,,"note ready, not sent",,,2026-12-02
 MNTN,Richard Girges,Chief Technology Officer,,,not looked up,,AI Engineer reaching out about MNTN's campaign automation,,"note ready, not sent",,,2026-12-02
 Zimperium,Jon Paterson,Chief Technology Officer,https://www.linkedin.com/in/jonpaterson/,,not looked up,,AI Engineer reaching out about Zimperium's mobile forensics work,,"note ready, not sent",,,2026-12-02
@@ -328,7 +328,7 @@ Niantic Spatial,Brian McClendon,Chief Technology Officer,,,not looked up,,AI Eng
 Niantic Spatial,Alan Paul,Computer Vision Researcher,,,not looked up,,,,"note ready, not sent",,,2026-12-02
 Apptronik,Nick Paine,Co-founder & CTO,https://www.linkedin.com/in/nipaine,,not looked up,,AI Engineer reaching out about Apptronik's Robot Park data,,"note ready, not sent",,,2026-12-02
 Apptronik,Jeff Cardenas,Co-founder & CEO,,,not looked up,,,,"note ready, not sent",,,2026-12-02
-Agility Robotics,Pras Velagapudi,CTO,,,not looked up,,AI Engineer reaching out about Agility's Digit AI team,,"note ready, not sent",,,2026-12-02
+Agility Robotics,Pras Velagapudi,CTO,,pras.velagapudi@agilityrobotics.com,found (Apollo),"email found, not drafted (Vedant editing content)",AI Engineer reaching out about Agility's Digit AI team,,"note ready, not sent",,,2026-12-11
 Agility Robotics,Peggy Johnson,CEO,,,not looked up,,,,"note ready, not sent",,,2026-12-02
 TabaPay,Marvin Mah,CTO & Co-Founder,,,not looked up,,AI Engineer reaching out about TabaPay's TabaBank engineering work,,"note ready, not sent",,,2026-12-02
 TabaPay,Sarah Robinson,VP of Engineering,,,not looked up,,,,"note ready, not sent",,,2026-12-02
@@ -336,11 +336,11 @@ Ceribell,Raymond Woo,Chief Technology Officer,,,not looked up,,AI Engineer reach
 Ceribell,Baharan Kamousi,"VP, Data Science",,,not looked up,,,,"note ready, not sent",,,2026-12-02
 Avride,Kirill Danilyuk,Head of Computer Vision Group,https://www.linkedin.com/in/kd-3d/,,not looked up,,AI Engineer reaching out about Avride's perception ML work,,"note ready, not sent",,,2026-12-02
 Avride,Dmitry Polishchuk,CEO,,,not looked up,,,,"note ready, not sent",,,2026-12-02
-Wealthfront,Julien Wetterwald,Chief Technology Officer,,,not looked up,,AI Engineer reaching out about Wealthfront's MCP server work,,"note ready, not sent",,,2026-12-03
-Wealthfront,Calvin Li,Engineer (author of the MCP post; title not stated),,,not looked up,,,,"note ready, not sent",,,2026-12-03
+Wealthfront,Julien Wetterwald,Chief Technology Officer,,,not found in Apollo,,AI Engineer reaching out about Wealthfront's MCP server work,,"note ready, not sent",,,2026-12-11
+Wealthfront,Calvin Li,Engineer (author of the MCP post; title not stated),,,not found in Apollo,,,,"note ready, not sent",,,2026-12-11
 SnapLogic,Jeremiah Stone,Chief Technology Officer,,,not looked up,,AI Engineer reaching out about SnapLogic's agentic integration work,,"note ready, not sent",,,2026-12-03
-Khan Academy,Paul Morgan,CTO and VP Engineering,,,not looked up,,AI Engineer reaching out about Khan Academy's Khanmigo engineering,,"note ready, not sent",,,2026-12-03
-Khan Academy,Shawn Jansepar,"Director of Engineering, Learning Platform",https://www.linkedin.com/in/jansepar,,not looked up,,,,"note ready, not sent",,,2026-12-03
+Khan Academy,Paul Morgan,CTO and VP Engineering,,,not found in Apollo,,AI Engineer reaching out about Khan Academy's Khanmigo engineering,,"note ready, not sent",,,2026-12-11
+Khan Academy,Shawn Jansepar,"Director of Engineering, Learning Platform",https://www.linkedin.com/in/jansepar,shawn@khanacademy.org,found (Apollo),"email found, not drafted (Vedant editing content)",,,"note ready, not sent",,Apollo title: Senior Director of Product & Engineering (2026-12-11),2026-12-11
 AlphaSense,Raj Neervannan,CTO & Co-Founder,,,not looked up,,AI Engineer reaching out about AlphaSense's SuperAnalyst agent work,,"note ready, not sent",,,2026-12-03
 AlphaSense,Joseph Rozenfeld,EVP of Engineering,,,not looked up,,,,"note ready, not sent",,,2026-12-03
 Taskrabbit,Scott Porad,Chief Technology Officer,,,not looked up,,AI Engineer reaching out about Taskrabbit's AI booking work,,"note ready, not sent",,,2026-12-03

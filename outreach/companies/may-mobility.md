@@ -6,7 +6,7 @@
 - Vedant's angle: IU independent study training RL agents (Stable-Baselines3, RLlib) for CAGE Challenge 4, a multi-agent simulation where agents choose among strategies; plus GPU-cluster LLM pipeline work. Fit is moderate: May's work is robotics/AV, not LLMs.
 
 ## People
-- Edwin Olson, CEO and Founder (technical founder; former University of Michigan robotics professor, APRIL lab) · LinkedIn: not found · source: https://finviz.com/news/421464/may-mobility-plans-to-bring-autonomous-volkswagen-id-buzz-vehicles-to-global-robotaxi-platforms and https://april.eecs.umich.edu/people/ebolson (email: not looked up)
+- Edwin Olson, CEO and Founder (technical founder; former University of Michigan robotics professor, APRIL lab) · LinkedIn: not found · source: https://finviz.com/news/421464/may-mobility-plans-to-bring-autonomous-volkswagen-id-buzz-vehicles-to-global-robotaxi-platforms and https://april.eecs.umich.edu/people/ebolson (email: edwin.olson@maymobility.com)
 - Balajee Kannan, SVP of Autonomy Core Engineering (since June 29, 2026; ex-Motional, Argo AI, Amazon, GE) · LinkedIn: not found · source: https://www.automotiveworld.com/news/may-mobility-names-kannan-as-autonomy-engineering-lead/ (email: not looked up)
 - Notes: No CTO found; Olson is the technical founder. Size from https://builtin.com/company/may-mobility/faq/leadership-management.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-02 researched
+- 2026-12-11 email found in Apollo for Edwin Olson (edwin.olson@maymobility.com); no draft yet, Vedant is editing the email content

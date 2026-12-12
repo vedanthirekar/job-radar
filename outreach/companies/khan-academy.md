@@ -6,8 +6,8 @@
 - Vedant's angle: Project 990 LLM pipeline for 175,000+ nonprofits with an LLM-as-judge evaluation layer: same sector (nonprofit), same habit of measuring model output quality before shipping.
 
 ## People
-- Paul Morgan, CTO and VP Engineering · LinkedIn: not found · source: https://www.khanacademy.org/about/leadership (email: not looked up)
-- Shawn Jansepar, Director of Engineering, Learning Platform · LinkedIn: https://www.linkedin.com/in/jansepar · source: https://www.ai.engineer/speakers/shawn-jansepar (email: not looked up)
+- Paul Morgan, CTO and VP Engineering · LinkedIn: not found · source: https://www.khanacademy.org/about/leadership (email: not found in Apollo, 2026-12-11)
+- Shawn Jansepar, Director of Engineering, Learning Platform · LinkedIn: https://www.linkedin.com/in/jansepar · source: https://www.ai.engineer/speakers/shawn-jansepar (email: shawn@khanacademy.org)
 - Notes: Paul Morgan is on the leadership page but no dated 2026 source confirms the role; Shawn Jansepar's source is from 2024 (AI Engineer World's Fair talk on scaling Khanmigo). Check both in Apollo before sending.
 
 ## Email draft
@@ -32,3 +32,5 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-03 researched
+- 2026-12-11 enrichment: no Apollo match for Paul Morgan
+- 2026-12-11 email found in Apollo for Shawn Jansepar (shawn@khanacademy.org); no draft yet, Vedant is editing the email content

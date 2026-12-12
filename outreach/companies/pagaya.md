@@ -7,7 +7,7 @@
 
 ## People
 - Kumar Ghosh, Chief Technology Officer · LinkedIn: not found · source: https://investor.pagaya.com/corporate-governance/management (email: not found in Apollo, 2026-12-09)
-- Avital Pardo, Co-Founder and Deputy CEO (former CTO, designed Pagaya's AI credit model) · LinkedIn: not found · source: https://investor.pagaya.com/corporate-governance/management (email: pending Apollo)
+- Avital Pardo, Co-Founder and Deputy CEO (former CTO, designed Pagaya's AI credit model) · LinkedIn: not found · source: https://investor.pagaya.com/corporate-governance/management (email: avital@pagaya.com)
 
 ## Email draft
 To: Kumar Ghosh
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - 2026-12-09 enrichment: no Apollo match for Kumar Ghosh
+- 2026-12-11 email found in Apollo for Avital Pardo (avital@pagaya.com); no draft yet, Vedant is editing the email content

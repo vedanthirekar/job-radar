@@ -6,7 +6,7 @@
 - Vedant's angle: IU independent study training RL agents (Stable-Baselines3, RLlib) in a multi-agent simulation, plus building and evaluating model pipelines at Project 990. Agility uses RL for Digit's balance (Jonathan Hurst) and fine-tunes general models on its own robot data.
 
 ## People
-- Pras Velagapudi, CTO · LinkedIn: not found · source: https://agilityrobotics.com/news/agility-robotics-strengthens-leadership-team (named CTO May 2024; still called CTO in 2026 automate.org article) (email: not looked up)
+- Pras Velagapudi, CTO · LinkedIn: not found · source: https://agilityrobotics.com/news/agility-robotics-strengthens-leadership-team (named CTO May 2024; still called CTO in 2026 automate.org article) (email: pras.velagapudi@agilityrobotics.com)
 - Peggy Johnson, CEO · LinkedIn: not found · source: https://www.geekwire.com/2026/digit-maker-agility-robotics-to-go-public-in-2-5b- (email: not looked up)
 - Notes: Jonathan Hurst is co-founder and Chief Robot Officer (https://www.automate.org/robotics/industry-insights/ahead-of-stock-market-debut-agility-cofounder-discusses-physical-ai-and-digit-v5/anc). Melonee Wise was CPO leading engineering as of May 2024; current role not verified. Agility is going public by merging with Churchill Capital Corp XI (ticker AGLT, close expected by end of 2026), announced June 24, 2026. Built In headcount (83) looks low for a company with $111M 2025 opex.
 
@@ -32,3 +32,4 @@ Vedant Hirekar · vedanthirekar.com
 
 ## Log
 - 2026-12-02 researched
+- 2026-12-11 email found in Apollo for Pras Velagapudi (pras.velagapudi@agilityrobotics.com); no draft yet, Vedant is editing the email content
