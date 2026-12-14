@@ -61,3 +61,5 @@ Open roles on 2026-11-30 (jobs.lever.co/xage-security): Senior Backend Engineer 
 - 2026-11-30 email to Brittney Grimes sent (confirmed in Gmail Sent)
 - 2026-12-07 follow-up 1 sent to Susanto Irwan
 - 2026-12-07 follow-up 1 sent to Brittney Grimes
+- 2026-12-14 follow-up 2 sent to Susanto Irwan
+- 2026-12-14 follow-up 2 sent to Brittney Grimes

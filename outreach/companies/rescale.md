@@ -39,3 +39,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-30 Vedant held this draft back (subject and opener too vague); rewrote both in the file and the Gmail draft. Not sent yet.
 - 2026-11-30 email to Adam McKenzie sent (confirmed in Gmail Sent)
 - 2026-12-07 follow-up 1 sent to Adam McKenzie
+- 2026-12-14 follow-up 2 sent to Adam McKenzie

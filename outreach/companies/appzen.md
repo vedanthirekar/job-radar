@@ -39,3 +39,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-11-30 added 2 LinkedIn contact(s) from Vedant: Debashish Panigrahi, Vivi Nguyen
 - 2026-11-30 email scheduled in Gmail by Vedant (counts as sent; follow-up due 5 business days after it goes out)
 - 2026-12-07 follow-up 1 sent to Kunal Verma
+- 2026-12-14 follow-up 2 sent to Kunal Verma
