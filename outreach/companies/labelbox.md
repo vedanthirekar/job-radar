@@ -10,20 +10,17 @@
 - Notes: No current CTO found. Co-founder and former CTO Dan Rasmuson no longer lists Labelbox as current (https://siliconvalleyinvestclub.com/companies/labelbox/team/dan-rasmuson/), so not used. The about page names only Manu Sharma. No engineer or EM name found quickly (open Senior Engineering Manager and Forward Deployed Engineering Manager roles on Greenhouse).
 
 ## Email draft
-To: Manu Sharma
+To: Manu Sharma <manu@labelbox.com>
 Subject: AI Engineer reaching out about Labelbox's Recursion agents
 
 Hi Manu,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Recursion Managed Agents. In October, Labelbox opened Recursion Managed Agents to enterprise customers: a coordinator agent hands work to specialist agents, and a separate grader checks each session against a rubric and sends it back until it passes.
 
-I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Recursion Managed Agents. In October, Labelbox opened Recursion Managed Agents to enterprise customers: a coordinator agent hands work to specialist agents, and a separate grader checks each run against a rubric.
+On the side I built a multi-agent ticket resolution system in LangGraph and FastAPI, with human approval for sensitive actions and a 60-case golden test set that checks every change.
 
-I built a multi-agent ticket resolution system in LangGraph and FastAPI, with human approval for sensitive actions and a 60-case golden test set that grades every change.
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-Would you have 15 minutes to chat, or could you point me to the right person on the Recursion team?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Manu Sharma (272 chars): Hi Manu, saw Recursion Managed Agents open to enterprises in October, with a grader checking each agent run. I built a LangGraph multi-agent ticket system with human approval and a 60-case golden test set. AI Engineer at Project 990, on STEM OPT. Open to a 15-minute chat?
@@ -31,3 +28,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - 2026-12-11 email found in Apollo for Manu Sharma (manu@labelbox.com); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Manu Sharma to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET

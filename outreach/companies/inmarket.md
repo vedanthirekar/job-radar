@@ -10,20 +10,17 @@
 - Todd Dipaola, Chief Executive Officer, Co-Founder & Executive Chairman · LinkedIn: not found · source: https://inmarket.com/team (email: pending Apollo)
 
 ## Email draft
-To: Art Haedike
+To: Art Haedike <ahaedike@inmarket.com>
 Subject: AI Engineer reaching out about InMarket's Maestrø platform
 
 Hi Art,
-
 I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Maestrø. In June, InMarket launched Maestrø, an agentic platform that ties ad changes to measured store visits and purchases. Its Optimization mode gives AI recommendations that a person must approve, and Open Access streams measurement into AI tools over MCP.
 
-I built a multi-agent ticket resolution system with LangGraph and FastAPI where sensitive actions wait for human approval, tested against a 60-case golden set and traced in LangSmith.
+On the side I built a multi-agent ticket resolution system with LangGraph and FastAPI where sensitive actions wait for human approval, tested against a 60-case golden set and traced in LangSmith.
 
-Would you have 15 minutes to chat, or could you point me to the right person?
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Art Haedike (225 chars): Hi Art, I saw InMarket launched Maestrø in June, with AI recommendations gated by human approval. I'm an AI Engineer at Project 990 and built a LangGraph multi-agent system with human approval steps. Open to a 15-minute chat?
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-01 researched
 - Austin, TX from the Maestrø press release dateline. Other 2026 news: Yahoo DSP partnership (Apr 23), Basis partnership expansion (May 27).
 - 2026-12-11 email found in Apollo for Art Haedike (ahaedike@inmarket.com); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Art Haedike to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET

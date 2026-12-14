@@ -10,20 +10,17 @@
 - Mehdi Dellagi, Software Engineer · LinkedIn: not found · source: https://updates.gorgias.com/ (author of "Request a callback now works anywhere in your call flow") (email: mehdi@gorgias.com)
 
 ## Email draft
-To: Alex Plugaru
+To: Mehdi Dellagi <mehdi@gorgias.com>
 Subject: AI Engineer reaching out about Gorgias's AI Agent team
 
-Hi Alex,
-
+Hi Mehdi,
 I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on the Gorgias AI Agent team. In late October, Gorgias added a skill trend view, described in Felipe Mora's update, that shows each AI Agent skill's handover rate and CSAT over time, with a marker for every published version.
 
 At Project 990 I run an LLM pipeline that writes mission statements for 175,000+ nonprofits, and I built an LLM-as-judge layer to tell whether a prompt or model change improved results.
 
-Would you be open to a 15-minute chat, or could you point me to the right person?
+If you think I'd be a fit, would you be open to referring me, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Alex Plugaru (243 chars): Hi Alex, I saw Gorgias's new skill trend view that ties each AI Agent version to handover rate and CSAT. At Project 990 I built an LLM-as-judge layer to check whether model changes help. Open to a 15-minute chat about the AI Agent team? Vedant
@@ -34,3 +31,4 @@ Vedant Hirekar · vedanthirekar.com
 - Note: The Org lists Alex Plugaru as "Board Member"; Gorgias's own author page still says CTO & Co-founder. Confirm current role before sending.
 - 2026-12-11 enrichment: no Apollo match for Alex Plugaru
 - 2026-12-11 email found in Apollo for Mehdi Dellagi (mehdi@gorgias.com); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Mehdi Dellagi to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET

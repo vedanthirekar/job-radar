@@ -10,20 +10,17 @@
 - Avital Pardo, Co-Founder and Deputy CEO (former CTO, designed Pagaya's AI credit model) · LinkedIn: not found · source: https://investor.pagaya.com/corporate-governance/management (email: avital@pagaya.com)
 
 ## Email draft
-To: Kumar Ghosh
+To: Avital Pardo <avital@pagaya.com>
 Subject: AI Engineer reaching out about Pagaya's Affiliate Optimizer Engine
 
-Hi Kumar,
-
+Hi Avital,
 I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Pagaya's Affiliate Optimizer Engine. On November 17, Splash Financial became the first partner to launch through it, putting Pagaya's AI models into its affiliate channel so more borrowers get a loan decision.
 
 At Project 990 I run an LLM pipeline that writes mission statements for 175,000+ nonprofits from IRS filings. Adding backup data sources and an LLM-as-judge check raised coverage from 50% to 93.5%.
 
-Would you have 15 minutes to talk, or could you point me to the right person?
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Kumar Ghosh (265 chars): Hi Kumar, I saw Splash launched in November as the first partner on Pagaya's Affiliate Optimizer Engine. I'm an AI Engineer at Project 990, running an LLM pipeline over IRS data for 175,000+ nonprofits. Could we have a 15-minute chat about AI engineering at Pagaya?
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-01 researched
 - 2026-12-09 enrichment: no Apollo match for Kumar Ghosh
 - 2026-12-11 email found in Apollo for Avital Pardo (avital@pagaya.com); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Avital Pardo to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET

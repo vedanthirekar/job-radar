@@ -10,20 +10,17 @@
 - Elia Magari, Product Manager, Aurora AI · LinkedIn: not found · source: https://aurorasolar.com/solar-design-ai-cut-soft-costs-without-replacing-designers/ (email: pending Apollo)
 
 ## Email draft
-To: Charlie Herche
+To: Charlie Herche <cherche@aurorasolar.com>
 Subject: AI Engineer reaching out about Aurora Solar's AI SmartRoof
 
 Hi Charlie,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Aurora Solar's AI SmartRoof. In June, Jon Franke's post on Aurora's blog described a pilot where the Expert Design Services team reviewed AI SmartRoof models, and their accept, edit and reject decisions fed back into the model. 75% of requests used an AI roof that designers accepted and edited.
 
-I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Aurora Solar's AI SmartRoof. In June, Jon Franke's post described a pilot where your Expert Design Services team reviewed AI-generated roof models, and a reject button let their corrections train the model. 75% of requests used an edited AI roof.
+On the side I built a multi-agent ticket resolution system that pauses for human approval on sensitive actions and is scored against a 60-case golden test set.
 
-I built a multi-agent ticket resolution system that pauses for human approval on sensitive actions and is scored against a 60-case golden test set, so I could prove it worked.
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-Would you have 15 minutes to talk, or could you point me to the right person?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Charlie Herche (255 chars): Hi Charlie, I read Jon Franke's June post on the AI SmartRoof pilot with your design team. I'm an AI Engineer at Project 990 and build LLM systems with human review and golden test sets. Could we have a 15-minute chat about AI engineering at Aurora Solar?
@@ -32,3 +29,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - 2026-12-11 email found in Apollo for Charlie Herche (cherche@aurorasolar.com); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Charlie Herche to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET

@@ -10,20 +10,17 @@
 - Aaron Sokasian, President, Technology & Product · LinkedIn: not found · source: https://www.drivewealth.com/company/leadership (email: pending Apollo)
 
 ## Email draft
-To: Bhavesh Khator
+To: Bhavesh Khator <bkhator@drivewealth.tech>
 Subject: AI Engineer reaching out about DriveWealth's brokerage AI agents
 
 Hi Bhavesh,
-
 I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on DriveWealth's AI agents for brokerage operations. DriveWealth's leadership page says your group is re-engineering business processes with AI agents. In October, DriveWealth also partnered with Ripple so partners can fund accounts with the RLUSD stablecoin and settle in near real time instead of waiting on bank wires.
 
-I built a multi-agent ticket resolution system with LangGraph, FastAPI and a PostgreSQL job queue, where sensitive actions wait for human approval.
+On the side I built a multi-agent ticket resolution system with LangGraph, FastAPI and a PostgreSQL job queue, where sensitive actions wait for human approval.
 
-Would you have 15 minutes to chat, or could you point me to the right person?
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Bhavesh Khator (245 chars): Hi Bhavesh, I saw DriveWealth's October Ripple partnership and that your team is rebuilding processes with AI agents. I'm an AI Engineer at Project 990 and built a LangGraph multi-agent system with human approval steps. Open to a 15-minute chat?
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-01 researched
 - Leadership page lists two Co-CTOs (Robert Corti, Trading and Platform; Bhavesh Khator, Brokerage and Data). Khator chosen because his bio mentions AI agents. Headcount not found; check in Apollo against the 500 cutoff.
 - 2026-12-11 email found in Apollo for Bhavesh Khator (bkhator@drivewealth.tech); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Bhavesh Khator to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET

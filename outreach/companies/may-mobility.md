@@ -11,20 +11,17 @@
 - Notes: No CTO found; Olson is the technical founder. Size from https://builtin.com/company/may-mobility/faq/leadership-management.
 
 ## Email draft
-To: Edwin Olson
+To: Edwin Olson <edwin.olson@maymobility.com>
 Subject: AI Engineer reaching out about May Mobility's autonomy software
 
 Hi Edwin,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on May Mobility's autonomy software. On November 12, May Mobility announced plans to run its driving system on more than 10,000 Volkswagen ID. Buzz robotaxis by 2031. The release describes a world model that looks 10 seconds ahead while a reasoning engine picks among driving strategies.
 
-I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on May Mobility's autonomy software. On November 12 May Mobility announced plans to run its driving system on more than 10,000 Volkswagen ID. Buzz robotaxis by 2031. The release describes a world model that looks 10 seconds ahead while a reasoning engine picks among driving strategies.
-
-In an independent study at Indiana University I trained reinforcement learning agents for CAGE Challenge 4, a multi-agent simulation where each agent picks a defense strategy every step. At work I run LLM pipelines on a GPU cluster.
+In an independent study at Indiana University I trained reinforcement learning agents for CAGE Challenge 4, a multi-agent simulation where each agent picks a defense strategy every step. At Project 990 I run LLM pipelines on a GPU cluster.
 
 Would you be open to a 15-minute chat, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Edwin Olson (279 chars): Hi Edwin, the ID. Buzz plan (10,000+ robotaxis by 2031) is a big step. I'm an AI Engineer at Project 990 and trained RL agents for CAGE Challenge 4, a multi-agent simulation, at Indiana University. Would you be open to 15 minutes, or point me to the right person at May Mobility?
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-02 researched
 - 2026-12-11 email found in Apollo for Edwin Olson (edwin.olson@maymobility.com); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Edwin Olson to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET

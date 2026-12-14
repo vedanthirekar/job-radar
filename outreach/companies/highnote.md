@@ -10,20 +10,17 @@
 - Notes: John MacIlwaine is co-founder (CEO) per https://highnote.com/blog/highnote-the-bare-metal-bet-on-embedded-finance. No engineer/EM found quickly. API changelog roundup (Oct 14, 2026): https://highnote.com/blog/what-shipped-on-the-highnote-api-july-to-october-2026
 
 ## Email draft
-To: Kin Kee
+To: Kin Kee <kkee@highnote.com>
 Subject: AI Engineer reaching out about Highnote's agentic commerce controls
 
 Hi Kin,
-
 I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Highnote's agentic commerce platform. On November 17, the Highnote Team published a post arguing that an AI agent's spending should be limited by its card credential, not its prompt: "A limit written in a prompt is a suggestion."
 
 My multi-agent ticket resolution system in LangGraph follows the same idea: sensitive actions pause for human approval in code instead of trusting the model's instructions.
 
-Would you have 15 minutes to chat, or could you point me to the right person?
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Kin Kee (294 chars): Hi Kin, liked Highnote's Nov 17 post: a limit in a prompt is a suggestion, a limit on the credential is enforced. My LangGraph multi-agent ticket system gates sensitive actions behind human approval in code for the same reason. AI Engineer at Project 990, on STEM OPT. Open to a 15-minute chat?
@@ -31,3 +28,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - 2026-12-11 email found in Apollo for Kin Kee (kkee@highnote.com); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Kin Kee to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET

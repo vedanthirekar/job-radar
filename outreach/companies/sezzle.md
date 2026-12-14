@@ -11,20 +11,17 @@
 - Note: no CTO found in Sezzle's management listings; Chad Smith appears as VP of Engineering on theorg.com (https://theorg.com/org/sezzle/org-chart/chad-smith) but could not be confirmed as current.
 
 ## Email draft
-To: Charlie Youakim
+To: Charlie Youakim <charlie.youakim@sezzle.com>
 Subject: AI Engineer reaching out about Sezzle's AI support chatbot
 
 Hi Charlie,
-
 I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Sezzle's AI support and shopping assistant work. In June, Sezzle said its AI support chatbot, now live for all app users, resolves 70% of inbound questions without a human agent, and that an AI Shopping Assistant is being built next.
 
-As a side project, I built a multi-agent system that resolves support tickets, using LangGraph, FastAPI and a PostgreSQL job queue. It asks a human to approve sensitive actions, which matters when money is involved.
+On the side I built a multi-agent system that resolves support tickets, using LangGraph, FastAPI and a PostgreSQL job queue. It asks a human to approve sensitive actions, which matters when money is involved.
 
-Would you be open to a 15-minute chat?
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Charlie Youakim (239 chars): Hi Charlie, I saw that Sezzle's AI support chatbot now resolves 70% of inquiries without an agent. I'm an AI Engineer at Project 990 and built a multi-agent ticket system with human approval for sensitive actions. Open to a 15-minute chat?
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - 2026-12-11 email found in Apollo for Charlie Youakim (charlie.youakim@sezzle.com); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Charlie Youakim to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET

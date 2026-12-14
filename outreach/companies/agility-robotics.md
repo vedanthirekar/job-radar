@@ -11,20 +11,17 @@
 - Notes: Jonathan Hurst is co-founder and Chief Robot Officer (https://www.automate.org/robotics/industry-insights/ahead-of-stock-market-debut-agility-cofounder-discusses-physical-ai-and-digit-v5/anc). Melonee Wise was CPO leading engineering as of May 2024; current role not verified. Agility is going public by merging with Churchill Capital Corp XI (ticker AGLT, close expected by end of 2026), announced June 24, 2026. Built In headcount (83) looks low for a company with $111M 2025 opex.
 
 ## Email draft
-To: Pras Velagapudi
+To: Pras Velagapudi <pras.velagapudi@agilityrobotics.com>
 Subject: AI Engineer reaching out about Agility's Digit AI team
 
 Hi Pras,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on the AI behind Digit. In September, Agility unveiled Digit 5, which uses AI and several sensors to notice people nearby and then steer around them, stop, or sit down, so it can work without safety barriers.
 
-I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on the AI behind Digit. In September Agility unveiled Digit 5, which uses AI and several sensors to notice people nearby and then steer around them, stop, or sit down, so it can work without safety barriers.
-
-In an independent study at Indiana University I trained reinforcement learning agents with Stable-Baselines3 and RLlib in a multi-agent simulation, and at Project 990 I build and evaluate model pipelines on a GPU cluster. I'd like to apply that to robots that share floors with people.
+In an independent study at Indiana University I trained reinforcement learning agents with Stable-Baselines3 and RLlib in a multi-agent simulation, and at Project 990 I build and evaluate model pipelines on a GPU cluster.
 
 Would you be open to a 15-minute chat, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Pras Velagapudi (256 chars): Hi Pras, your point that the goal is getting a model to learn how your robot works, not one skill, stuck with me. I trained RL agents in a multi-agent sim at IU and build model pipelines at Project 990. Would you be open to 15 minutes on Agility's AI team?
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-02 researched
 - 2026-12-11 email found in Apollo for Pras Velagapudi (pras.velagapudi@agilityrobotics.com); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Pras Velagapudi to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET

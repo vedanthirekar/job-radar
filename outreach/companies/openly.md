@@ -9,20 +9,17 @@
 - Matt Wielbut, Chief Technology Officer and Co-Founder · LinkedIn: not found · source: https://openly.com/leadership-team/matt-wielbut (email: matt@openly.com)
 
 ## Email draft
-To: Matt Wielbut
+To: Matt Wielbut <matt@openly.com>
 Subject: AI Engineer reaching out about Openly's engineering team
 
 Hi Matt,
-
 I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on Openly's engineering team. Openly's press page lists an October 13 Digital Insurance piece featuring you on where AI falls short in estimating the cost to rebuild damaged homes.
 
-At Project 990 I run an LLM pipeline that writes mission statements for 175,000+ nonprofits from IRS filings. Because the models sometimes got things wrong, I added an LLM-as-judge layer that checks each output before it is used.
+At Project 990 I run an LLM pipeline that writes mission statements for 175,000+ nonprofits from IRS filings. To catch outputs that are wrong, I added an LLM-as-judge layer that checks each one before it is used.
 
-Would you have 15 minutes to talk, or could you point me to the right person?
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Matt Wielbut (268 chars): Hi Matt, I saw the October Digital Insurance piece featuring you on where AI falls short on rebuild cost estimates. I'm an AI Engineer at Project 990 and built an LLM-as-judge layer to catch bad model output. Could we have a 15-minute chat about engineering at Openly?
@@ -30,3 +27,4 @@ Vedant Hirekar · vedanthirekar.com
 ## Log
 - 2026-12-01 researched
 - 2026-12-11 email found in Apollo for Matt Wielbut (matt@openly.com); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Matt Wielbut to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET

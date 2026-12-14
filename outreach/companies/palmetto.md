@@ -10,20 +10,17 @@
 - Chris Kemper, Founder and CEO · LinkedIn: https://linkedin.com/in/cchristopherkemper · source: https://www.solarpowerworldonline.com/2026/07/palmetto-opens-battery-only-lease-plan-to-all-residential-contractors/ (email: chris@palmetto.com)
 
 ## Email draft
-To: Emily Pastewka
+To: Chris Kemper <chris@palmetto.com>
 Subject: AI Engineer reaching out about Palmetto's Energy Backup Plan
 
-Hi Emily,
+Hi Chris,
+I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on the software behind Palmetto's Energy Backup Plan. In July, Palmetto opened this battery-only lease to all residential contractors in 25 states. Homeowners use the app to set backup reserve levels and draw on stored power during peak-rate hours.
 
-I'm an AI Engineer at Project 990, and I'm reaching out because I'd like to work on the app behind Palmetto's Energy Backup Plan. In July, Palmetto opened this battery-only lease to all installers. Homeowners use the app to set backup reserve levels and draw on stored power during peak-rate hours.
+At Indiana University, I trained reinforcement learning agents that choose actions step by step in CAGE Challenge 4, a cyber defense simulation. Deciding when to hold or spend battery charge is a similar kind of problem.
 
-At Indiana University, I trained reinforcement learning agents that choose actions step by step in CAGE Challenge 4, a cyber defense simulation. Deciding when to hold or spend battery charge is a similar problem.
+Would you be open to a 15-minute chat, or could you point me to the right person?
 
-Would you have 15 minutes to talk, or could you point me to the right person?
-
-I'm on STEM OPT, so no visa sponsorship is needed for up to three years.
-
-Vedant Hirekar · vedanthirekar.com
+(Gmail signature added automatically.)
 
 ## LinkedIn notes
 - Emily Pastewka (267 chars): Hi Emily, I saw Palmetto opened the Energy Backup Plan in July, with the app managing reserve levels and peak-rate use. I'm an AI Engineer at Project 990 and trained RL agents for sequential decisions at IU. Could we have a 15-minute chat about your Data and AI team?
@@ -33,3 +30,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-01 researched
 - 2026-12-11 enrichment: no Apollo match for Emily Pastewka
 - 2026-12-11 email found in Apollo for Chris Kemper (chris@palmetto.com); no draft yet, Vedant is editing the email content
+- 2026-12-14 draft rewritten for Chris Kemper to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET
