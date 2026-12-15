@@ -31,3 +31,4 @@ Would you be open to a 15-minute chat, or could you point me to the right person
 - 2026-11-27 researched
 - 2026-12-06 enrichment: no Apollo match for Anurag Goel at Render
 - 2026-12-08 email found in Apollo for Yaroslav Borets (yaroslav.borets@render.com); draft rewritten for Yaroslav to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET
+- 2026-12-15 follow-up 1 sent to Yaroslav Borets

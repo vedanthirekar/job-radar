@@ -30,3 +30,4 @@ Would you be open to a 15-minute chat, or could you point me to the right person
 - 2026-11-29 researched
 - 2026-11-29 enrichment: Apollo has him as Rajan R., CTO at Stackline, but marks his email unavailable, so no reveal.
 - 2026-12-09 email found in Apollo for Michael Lagoni (mlagoni@stackline.com); draft updated to current rules; scheduled in Gmail for 2026-12-10 1:23 pm ET
+- 2026-12-15 follow-up 1 sent to Michael Lagoni

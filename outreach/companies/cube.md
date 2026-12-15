@@ -37,3 +37,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-07 LinkedIn connection request with note sent to Artyom Keydunov.
 - 2026-12-07 LinkedIn connection request with note sent to Pavel Tiunov.
 - 2026-12-08 follow-up 1 sent to Pavel Tiunov
+- 2026-12-15 follow-up 2 sent to Pavel Tiunov

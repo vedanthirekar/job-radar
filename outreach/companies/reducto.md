@@ -37,3 +37,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-08 LinkedIn connection request with note sent to Raunak Chowdhuri.
 - 2026-12-08 LinkedIn connection request with note sent to Adit Abraham.
 - 2026-12-08 follow-up 1 sent to Raunak Chowdhuri
+- 2026-12-15 follow-up 2 sent to Raunak Chowdhuri

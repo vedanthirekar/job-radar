@@ -31,3 +31,4 @@ Would you be open to a 15-minute chat, or could you point me to the right person
 - A LinkedIn URL il.linkedin.com/in/yoav-alon appeared in search results for Orca's leadership but was not opened or confirmed as the same person.
 - Earlier hook option: July 29, 2026 launch of Orca AI AppGen Security and AI Code Security Auditor (https://orca.security/resources/press-releases/orca-security-extends-its-platform-to-the-new-generation-of-ai-builders/).
 - 2026-12-09 email found in Apollo for Yoav Alon (yoav@orca.security); draft updated to current rules; scheduled in Gmail for 2026-12-10 1:23 pm ET
+- 2026-12-15 follow-up 1 sent to Yoav Alon

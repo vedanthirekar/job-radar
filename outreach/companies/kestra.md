@@ -32,3 +32,4 @@ If you think I'd be a fit for a US-based role, would you be open to referring me
 - 2026-12-03 enrichment: no Apollo match for Ludovic Dehon
 - 2026-12-03 Ludovic Dehon LinkedIn note rewritten (old one claimed something Vedant never said)
 - 2026-12-08 email found in Apollo for François Delbrayelle (fdelbrayelle@kestra.io); draft rewritten for François to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET
+- 2026-12-15 follow-up 1 sent to François Delbrayelle

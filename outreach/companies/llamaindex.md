@@ -37,3 +37,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-08 LinkedIn connection request with note sent to Simon Suo.
 - 2026-12-08 LinkedIn connection request with note sent to Jerry Liu.
 - 2026-12-08 follow-up 1 sent to Simon Suo
+- 2026-12-15 follow-up 2 sent to Simon Suo
