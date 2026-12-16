@@ -37,3 +37,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-08 LinkedIn connection request with note sent to Ishan Gupta.
 - 2026-12-08 LinkedIn connection request with note sent to Mike Anderson.
 - 2026-12-09 follow-up 1 sent to Ishan Gupta
+- 2026-12-16 follow-up 2 sent to Ishan Gupta

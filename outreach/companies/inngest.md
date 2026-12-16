@@ -39,3 +39,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-08 LinkedIn connection request with note sent to Dan Farrelly.
 - 2026-12-08 LinkedIn request to Duc Nguyen not sent: no matching profile found on LinkedIn.
 - 2026-12-09 follow-up 1 sent to Dan Farrelly
+- 2026-12-16 follow-up 2 sent to Dan Farrelly

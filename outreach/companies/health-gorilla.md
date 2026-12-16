@@ -38,3 +38,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-07 LinkedIn connection request with note sent to Carolyn Groessl.
 - 2026-12-07 LinkedIn connection request with note sent to Ryan Smith.
 - 2026-12-09 follow-up 1 sent to Ryan Smith
+- 2026-12-16 follow-up 2 sent to Ryan Smith

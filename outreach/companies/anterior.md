@@ -37,3 +37,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-07 LinkedIn connection request with note sent to Abdel Mahmoud.
 - 2026-12-07 LinkedIn connection request with note sent to Saul Howard.
 - 2026-12-09 follow-up 1 sent to Abdel Mahmoud
+- 2026-12-16 follow-up 2 sent to Abdel Mahmoud

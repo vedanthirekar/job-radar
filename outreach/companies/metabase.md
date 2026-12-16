@@ -38,3 +38,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-08 LinkedIn connection request with note sent to Sameer Al-Sakran.
 - 2026-12-08 LinkedIn connection request with note sent to Aleksandr Lesnenko.
 - 2026-12-09 follow-up 1 sent to Sameer Al-Sakran
+- 2026-12-16 follow-up 2 sent to Sameer Al-Sakran

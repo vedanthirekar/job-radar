@@ -37,3 +37,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-07 LinkedIn request to Daniel Mewes not sent. He left Imbue and has been at Anthropic since Oct 2026.
 - 2026-12-08 LinkedIn connection request with note sent to Josh Albrecht.
 - 2026-12-09 follow-up 1 sent to Josh Albrecht
+- 2026-12-16 follow-up 2 sent to Josh Albrecht
