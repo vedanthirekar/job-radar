@@ -31,3 +31,4 @@ Would you be open to a 15-minute chat, or could you point me to the right person
 - Austin, TX from the Maestrø press release dateline. Other 2026 news: Yahoo DSP partnership (Apr 23), Basis partnership expansion (May 27).
 - 2026-12-11 email found in Apollo for Art Haedike (ahaedike@inmarket.com); no draft yet, Vedant is editing the email content
 - 2026-12-14 draft rewritten for Art Haedike to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET
+- 2026-12-21 follow-up 1 sent to Art Haedike

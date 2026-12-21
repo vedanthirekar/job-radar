@@ -28,3 +28,5 @@ Would you be open to a 15-minute chat about engineering roles at Poolside, or co
 ## Log
 - 2026-11-28 researched
 - 2026-12-07 email found in Apollo (eiso@pic.inc); Apollo has only eiso@pic.inc (Poolside Infrastructure Company, catch-all, unverified); draft left unscheduled for Vedant to decide; draft rewritten to the current rules; Gmail draft created, NOT scheduled.
+- 2026-12-10 email sent (confirmed in Gmail Sent)
+- 2026-12-21 follow-up 1 sent to Eiso Kant

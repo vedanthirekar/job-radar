@@ -31,3 +31,4 @@ Would you be open to a 15-minute chat, or could you point me to the right person
 - No CTO listed on falconx.io/about; VP of Engineering is the top engineering leader named there (The Org lists him as Head of Engineering, unverified). HQ not stated on falconx.io; San Francisco is the location The Org gives for the engineering lead. Weak AI fit; crypto downturn layoffs in Aug 2026.
 - 2026-12-11 email found in Apollo for Prathab Murugesan (prathab@falconx.io); no draft yet, Vedant is editing the email content
 - 2026-12-14 draft rewritten for Prathab Murugesan to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET
+- 2026-12-21 follow-up 1 sent to Prathab Murugesan

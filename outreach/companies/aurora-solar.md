@@ -30,3 +30,4 @@ Would you be open to a 15-minute chat, or could you point me to the right person
 - 2026-12-01 researched
 - 2026-12-11 email found in Apollo for Charlie Herche (cherche@aurorasolar.com); no draft yet, Vedant is editing the email content
 - 2026-12-14 draft rewritten for Charlie Herche to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET
+- 2026-12-21 follow-up 1 sent to Charlie Herche

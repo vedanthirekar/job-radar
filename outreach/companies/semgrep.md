@@ -35,3 +35,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-06 email found in Apollo (cathy@semgrep.com); Apollo title: Co-CTO and SVP of Engineering; subject and opener rewritten to the new rule; Gmail draft created.
 - 2026-12-07 email sent (confirmed in Gmail Sent)
 - 2026-12-14 follow-up 1 sent to Cathy Polinsky
+- 2026-12-21 follow-up 2 sent to Cathy Polinsky

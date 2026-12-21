@@ -35,3 +35,4 @@ Vedant Hirekar · vedanthirekar.com
 - 2026-12-06 email found in Apollo (clairefang@fullstory.com); subject and opener rewritten to the new rule; Gmail draft created.
 - 2026-12-07 email sent (confirmed in Gmail Sent)
 - 2026-12-14 follow-up 1 sent to Claire Fang
+- 2026-12-21 follow-up 2 sent to Claire Fang
