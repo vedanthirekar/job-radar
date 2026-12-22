@@ -32,3 +32,4 @@ Would you be open to a 15-minute chat, or could you point me to the right person
 - 2026-12-11 enrichment: no Apollo match for Paul Morgan
 - 2026-12-11 email found in Apollo for Shawn Jansepar (shawn@khanacademy.org); no draft yet, Vedant is editing the email content
 - 2026-12-14 draft rewritten for Shawn Jansepar to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET
+- 2026-12-22 follow-up 1 sent to Shawn Jansepar

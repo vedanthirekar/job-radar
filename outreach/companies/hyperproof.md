@@ -32,3 +32,4 @@ Would you be open to a 15-minute chat, or could you point me to the right person
 - 2026-12-07 enrichment: no Apollo match for Dave Brennen
 - 2026-12-08 email found in Apollo for Craig Unger (craig@hyperproof.io); draft rewritten for Craig to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET
 - 2026-12-15 follow-up 1 sent to Craig Unger
+- 2026-12-22 follow-up 2 sent to Craig Unger

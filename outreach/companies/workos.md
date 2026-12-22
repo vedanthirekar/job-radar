@@ -33,3 +33,4 @@ If you think I'd be a fit, would you be open to referring me, or could you point
 - 2026-12-06 Michael Grinich LinkedIn note rewritten (old one claimed something Vedant never said)
 - 2026-12-08 email found in Apollo for Yong Wang (yong.wang@workos.com); draft rewritten for Yong to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET
 - 2026-12-15 follow-up 1 sent to Yong Wang
+- 2026-12-22 follow-up 2 sent to Yong Wang

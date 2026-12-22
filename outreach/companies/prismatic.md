@@ -32,3 +32,4 @@ If you think I'd be a fit, would you be open to referring me, or could you point
 - 2026-12-03 enrichment: no Apollo match for Tanner Burson
 - 2026-12-08 email found in Apollo for Taylor Reece (taylor.reece@prismatic.io); draft rewritten for Taylor to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET
 - 2026-12-15 follow-up 1 sent to Taylor Reece
+- 2026-12-22 follow-up 2 sent to Taylor Reece

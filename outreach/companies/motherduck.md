@@ -32,3 +32,4 @@ Would you be open to a 15-minute chat, or could you point me to the right person
 - 2026-12-03 enrichment: no Apollo match for Jordan Tigani
 - 2026-12-08 email found in Apollo for Jacob Matson (matson@motherduck.com); draft rewritten for Jacob to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET
 - 2026-12-15 follow-up 1 sent to Jacob Matson
+- 2026-12-22 follow-up 2 sent to Jacob Matson

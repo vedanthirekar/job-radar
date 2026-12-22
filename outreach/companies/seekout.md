@@ -27,3 +27,4 @@ Would you be open to a 15-minute chat about engineering roles at SeekOut, or cou
 - 2026-11-28 researched
 - 2026-12-07 email found in Apollo (aravind@seekout.com); Apollo title: CEO; draft rewritten to the current rules; Gmail draft scheduled for 2026-12-08 13:23 ET.
 - 2026-12-15 follow-up 1 sent to Aravind Bala
+- 2026-12-22 follow-up 2 sent to Aravind Bala

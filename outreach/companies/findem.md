@@ -31,3 +31,4 @@ Would you be open to a 15-minute chat, or could you point me to the right person
 - 2026-11-28 researched
 - 2026-12-08 email found in Apollo for Raghu Venkat (raghu@findem.ai); draft rewritten for Raghu to current rules; scheduled in Gmail for 2026-12-09 1:23 pm ET
 - 2026-12-15 follow-up 1 sent to Raghu Venkat
+- 2026-12-22 follow-up 2 sent to Raghu Venkat

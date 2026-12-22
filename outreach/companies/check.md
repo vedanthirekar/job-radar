@@ -27,3 +27,4 @@ Would you be open to a 15-minute chat about engineering roles at Check, or could
 - 2026-11-28 researched
 - 2026-12-07 email found in Apollo (vivekp@checkhq.com); draft rewritten to the current rules; Gmail draft scheduled for 2026-12-08 13:23 ET.
 - 2026-12-15 follow-up 1 sent to Vivek Patel
+- 2026-12-22 follow-up 2 sent to Vivek Patel
