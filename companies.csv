@@ -20,6 +20,7 @@ Airtable,greenhouse,airtable,hand,2026-11-26
 Alarm.com Inc.,greenhouse,alarmcom,sponsors,2026-11-26
 Aledade PBC,lever,aledade,sponsors,2026-11-26
 Algolia,greenhouse,algolia,hand,2026-11-26
+"Alivia Analytics, LLC",ashby,alivia-analytics,sponsors,2026-12-28
 "AlixPartners, LLP",greenhouse,alixpartners,sponsors,2026-11-26
 "Allegiant Air, LLC",lever,allegiantair,sponsors,2026-11-26
 Allocate,ashby,allocate,hand,2026-11-26
@@ -34,6 +35,7 @@ AMI US Holdings Inc.,ashby,ami,sponsors,2026-11-26
 Amplitude,ashby,amplitude,hand,2026-11-26
 "Analytic Partners, LP",lever,analyticpartners,sponsors,2026-11-26
 "Anaplan, Inc.",greenhouse,anaplan,sponsors,2026-11-26
+Anchor Labs Inc,ashby,anchor-labs,sponsors,2026-12-28
 AngelList,lever,angellist,hand,2026-11-26
 Angi Inc.,ashby,angi,sponsors,2026-11-26
 Anomalo,ashby,anomalo,hand,2026-11-26
@@ -44,6 +46,7 @@ Aperia Solutions Inc.,greenhouse,aperiasolutions,sponsors,2026-11-26
 Apollo,greenhouse,apollo,hand,2026-11-26
 Apollo GraphQL,ashby,apollo-graphql,hand,2026-11-26
 Apollo.io,greenhouse,apolloio,sponsors,2026-11-26
+AppFolio Inc.,ashby,appfolio,sponsors,2026-12-28
 Appian,greenhouse,appian,hand,2026-11-26
 Applied Intuition,ashby,applied,hand,2026-11-26
 "Applied Systems, Inc.",ashby,appliedsystems,sponsors,2026-11-26
@@ -55,6 +58,7 @@ Arcadia,lever,arcadia,hand,2026-11-26
 Arch,ashby,arch,hand,2026-11-26
 Archer Aviation,greenhouse,archer,hand,2026-11-26
 Arize AI,greenhouse,arizeai,hand,2026-11-26
+"Armadin, Inc.",ashby,armadin,sponsors,2026-12-28
 "Artera, Inc.",lever,artera,sponsors,2026-11-26
 Artisan,ashby,artisan,hand,2026-11-26
 Asana,greenhouse,asana,hand,2026-11-26
@@ -86,6 +90,7 @@ Betterment,greenhouse,betterment,hand,2026-11-26
 "BetterUp, Inc.",ashby,betterup,sponsors,2026-11-26
 "Beyond Finance, LLC",greenhouse,beyondfinance,sponsors,2026-11-26
 "Beyond, Inc.",greenhouse,beyond,sponsors,2026-11-26
+"BillGO, Inc.",ashby,billgo,sponsors,2026-12-28
 "BitGo, Inc.",greenhouse,bitgo,sponsors,2026-11-26
 Bitwarden,greenhouse,bitwarden,hand,2026-11-26
 Blend,greenhouse,blend,hand,2026-11-26
@@ -116,6 +121,7 @@ Caliber Holdings LLC,greenhouse,caliber,sponsors,2026-11-26
 Campfire,ashby,campfire,hand,2026-11-26
 "Candid Group, Inc.",greenhouse,candid,sponsors,2026-11-26
 Candid Health,ashby,candidhealth,hand,2026-11-26
+Cantina Inc.,ashby,cantina,sponsors,2026-12-28
 Canvas Medical,lever,canvasmedical,hand,2026-11-26
 Capstone Investment Advisors LLC,greenhouse,capstoneinvestmentadvisors,sponsors,2026-11-26
 Capsule Corporation,ashby,capsule,sponsors,2026-11-26
@@ -187,13 +193,16 @@ Current,greenhouse,current,hand,2026-11-26
 Cursor,ashby,cursor,hand,2026-11-26
 Customer io,greenhouse,customerio,hand,2026-11-26
 DailyPay,ashby,dailypay,hand,2026-11-26
+"Dandelion Payments, Inc.",ashby,dandelionpayments,sponsors,2026-12-28
 Dandy,ashby,dandy,sponsors,2026-11-26
 Databricks,greenhouse,databricks,hand,2026-11-26
 Datadog,greenhouse,datadog,hand,2026-11-26
+"Datology AI, Inc.",ashby,datologyai,sponsors,2026-12-28
 Dave,ashby,dave,hand,2026-11-26
 Decagon,ashby,decagon,hand,2026-11-26
 Deepnote,ashby,deepnote,hand,2026-11-26
 "Demandbase, Inc.",ashby,demandbase,sponsors,2026-11-26
+"Deposco, Inc.",ashby,deposco,sponsors,2026-12-28
 Descope,greenhouse,descope,hand,2026-11-26
 Descript,greenhouse,descript,hand,2026-11-26
 Develop Health,ashby,develop-health,hand,2026-11-26
@@ -226,17 +235,20 @@ Eclinical Solutions Llc,greenhouse,eclinicalsolutions,sponsors,2026-11-26
 Elastic,greenhouse,elastic,hand,2026-11-26
 Elation Health,greenhouse,elationhealth,hand,2026-11-26
 ElevenLabs,ashby,elevenlabs,hand,2026-11-26
+EliseAI,ashby,eliseai,sponsors,2026-12-28
 "Ellipsis Health, Inc.",ashby,ellipsis-health,sponsors,2026-11-26
 "Elsevier, Inc.",greenhouse,elsevier,sponsors,2026-11-26
 Empower Pharmacy,greenhouse,empowerpharmacy,sponsors,2026-11-26
 Enpal,ashby,enpal,hand,2026-11-26
 "Ensono, LLC",greenhouse,ensono,sponsors,2026-11-26
 "Entrata, Inc.",lever,entrata,sponsors,2026-11-26
+Envoy Inc.,ashby,envoy,sponsors,2026-12-28
 "Epic Games, Inc.",greenhouse,epicgames,sponsors,2026-11-26
 Etched,ashby,etched,hand,2026-11-26
 "Etched.ai, Inc.",greenhouse,etchedai,sponsors,2026-11-26
 Ethos,greenhouse,ethos,hand,2026-11-26
 Eudia,greenhouse,eudia,sponsors,2026-11-26
+Even,ashby,even,hand,2026-12-28
 Everlaw,greenhouse,everlaw,hand,2026-11-26
 "Everquote, Inc.",greenhouse,everquote,sponsors,2026-11-26
 EvolutionIQ LLC,greenhouse,evolutioniq,sponsors,2026-11-26
@@ -268,8 +280,10 @@ Flex,greenhouse,flex,hand,2026-11-26
 Flexport,greenhouse,flexport,hand,2026-11-26
 Flock Freight,ashby,flock,hand,2026-11-26
 FloQast,lever,floqast,hand,2026-11-26
+Fluidstack Inc.,ashby,fluidstack,sponsors,2026-12-28
 FlutterFlow,ashby,flutterflow,hand,2026-11-26
 Fly io,lever,fly,hand,2026-11-26
+Forethought,ashby,forethought,hand,2026-12-28
 "FormativGroup, LLC",greenhouse,formativgroup,sponsors,2026-11-26
 "Formlabs, Inc.",greenhouse,formlabs,sponsors,2026-11-26
 Forter,greenhouse,forter,hand,2026-11-26
@@ -379,6 +393,7 @@ Klaviyo,greenhouse,klaviyo,hand,2026-11-26
 Knock,greenhouse,knock,hand,2026-11-26
 "KnowBe4, Inc.",greenhouse,knowbe4,sponsors,2026-11-26
 Kodiak Robotics,greenhouse,kodiak,hand,2026-11-26
+Kodiak Solutions LLC,greenhouse,kodiaksolutions,sponsors,2026-12-28
 Komodo Health,greenhouse,komodohealth,hand,2026-11-26
 Kong,ashby,kong,hand,2026-11-26
 Labelbox,greenhouse,labelbox,hand,2026-11-26
@@ -402,6 +417,7 @@ Lightmatter,greenhouse,lightmatter,hand,2026-11-26
 Lightning AI,greenhouse,lightningai,hand,2026-11-26
 "Lila Sciences, Inc.",greenhouse,lilasciences,sponsors,2026-11-26
 Linear,ashby,linear,hand,2026-11-26
+"Liquid AI, Inc.",ashby,liquid-ai,sponsors,2026-12-28
 Lithic,greenhouse,lithic,hand,2026-11-26
 LiveKit,ashby,livekit,hand,2026-11-26
 "LivePerson, Inc.",greenhouse,liveperson,sponsors,2026-11-26
@@ -412,6 +428,7 @@ LogicGate,greenhouse,logicgate,hand,2026-11-26
 "LogicMonitor, Inc.",greenhouse,logicmonitor,sponsors,2026-11-26
 LogRocket,lever,logrocket,hand,2026-11-26
 Lucid Software Inc.,greenhouse,lucidsoftware,sponsors,2026-11-26
+"Luma AI, Inc.",ashby,lumaai,sponsors,2026-12-28
 Lyra Health,lever,lyrahealth,hand,2026-11-26
 Machina Labs,ashby,machina-labs,hand,2026-11-26
 Magic,greenhouse,magic,hand,2026-11-26
@@ -438,6 +455,8 @@ Metabase,lever,metabase,hand,2026-11-26
 "Meter, Inc.",ashby,meter,sponsors,2026-11-26
 Mettel,greenhouse,mettel,sponsors,2026-11-26
 Middesk,ashby,middesk,hand,2026-11-26
+"Mindbody, Inc.",ashby,mindbody,sponsors,2026-12-28
+Minted LLC,lever,minted,sponsors,2026-12-28
 Mintlify,ashby,mintlify,hand,2026-11-26
 "MIO Partners, Inc.",greenhouse,miopartners,sponsors,2026-11-26
 Miro,ashby,miro,hand,2026-11-26
@@ -462,9 +481,11 @@ Nango,ashby,nango,hand,2026-11-26
 "Narvar, Inc.",greenhouse,narvar,sponsors,2026-11-26
 "Nasdaq, Inc.",greenhouse,nasdaq,sponsors,2026-11-26
 Nasuni Corporation,greenhouse,nasuni,sponsors,2026-11-26
+"Nclusion, Inc.",greenhouse,nclusion,sponsors,2026-12-28
 Nebius,greenhouse,nebius,hand,2026-11-26
 Neon,ashby,neon,hand,2026-11-26
 Neptune AI,ashby,neptune,hand,2026-11-26
+"NerdWallet, Inc.",ashby,nerdwallet,sponsors,2026-12-28
 Netcracker,greenhouse,netcracker,sponsors,2026-11-26
 Netlify,greenhouse,netlify,hand,2026-11-26
 "Netskope, Inc.",greenhouse,netskope,sponsors,2026-11-26
@@ -477,6 +498,7 @@ Nexla Inc.,greenhouse,nexla,sponsors,2026-11-26
 "Nextdoor, Inc.",greenhouse,nextdoor,sponsors,2026-11-26
 Nextiva,greenhouse,nextiva,sponsors,2026-11-26
 "NextRoll, Inc.",greenhouse,nextroll,sponsors,2026-11-26
+Nexxen Inc.,ashby,nexxen,sponsors,2026-12-28
 "Niantic Spatial, Inc.",ashby,niantic-spatial,sponsors,2026-11-26
 "Nimble Robotics, Inc.",greenhouse,nimblerobotics,sponsors,2026-11-26
 Notable Health,ashby,notable,hand,2026-11-26
@@ -504,10 +526,13 @@ OpenSpace,greenhouse,openspace,hand,2026-11-26
 "OpenTable, Inc.",greenhouse,opentable,sponsors,2026-11-26
 "Oportun, Inc.",greenhouse,oportun,sponsors,2026-11-26
 OpsLevel,ashby,opslevel,hand,2026-11-26
+Opusclip Inc.,ashby,opusclip,sponsors,2026-12-28
 Orca Security,greenhouse,orcasecurity,hand,2026-11-26
 Oscar Health,greenhouse,oscar,hand,2026-11-26
+"Oscilar, Inc.",ashby,oscilar,sponsors,2026-12-28
 Otter AI,greenhouse,otterai,hand,2026-11-26
 Otter Products,greenhouse,otter,hand,2026-11-26
+Ouster Inc.,ashby,ouster,sponsors,2026-12-28
 Outreach,lever,outreach,hand,2026-11-26
 Outschool,ashby,outschool,hand,2026-11-26
 "Overjet, Inc.",ashby,overjet,sponsors,2026-11-26
@@ -520,6 +545,7 @@ PagerDuty,greenhouse,pagerduty,hand,2026-11-26
 Palmetto,greenhouse,palmetto,hand,2026-11-26
 Paradox,ashby,paradox,hand,2026-11-26
 Paraform,ashby,paraform,hand,2026-11-26
+Paragon,ashby,paragon,hand,2026-12-28
 Patch,greenhouse,patch,hand,2026-11-26
 Path Robotics Inc.,greenhouse,pathrobotics,sponsors,2026-11-26
 PathAI,greenhouse,pathai,hand,2026-11-26
@@ -560,6 +586,7 @@ Public,greenhouse,public,hand,2026-11-26
 Pulley,greenhouse,pulley,hand,2026-11-26
 "Quanata, LLC",greenhouse,quanata,sponsors,2026-11-26
 "Quantbot Technologies, LP",greenhouse,quantbot-technologies,sponsors,2026-11-26
+Quantcast Corporation,ashby,quantcast,sponsors,2026-12-28
 "Quantifind, Inc.",greenhouse,quantifind,sponsors,2026-11-26
 Quince,greenhouse,quince,sponsors,2026-11-26
 "QuinStreet, Inc.",greenhouse,quinstreet,sponsors,2026-11-26
@@ -569,10 +596,13 @@ Qumulo,ashby,qumulo,hand,2026-11-26
 Railway,ashby,railway,hand,2026-11-26
 Rain,ashby,rain,hand,2026-11-26
 Ramp,greenhouse,ramp,hand,2026-11-26
+Raptive,ashby,raptive,sponsors,2026-12-28
 Read AI,ashby,read-ai,hand,2026-11-26
+Rearc LLC,ashby,rearc,sponsors,2026-12-28
 Redis,ashby,redis,hand,2026-11-26
 Reducto,ashby,reducto,hand,2026-11-26
 "Redwood Materials, Inc.",greenhouse,redwoodmaterials,sponsors,2026-11-26
+"Reflection AI, Inc.",ashby,reflectionai,sponsors,2026-12-28
 Regie AI,greenhouse,regie,hand,2026-11-26
 Relativity,greenhouse,relativity,hand,2026-11-26
 Relevance AI,ashby,relevanceai,hand,2026-11-26
@@ -588,6 +618,7 @@ Resend,ashby,resend,hand,2026-11-26
 Revi,lever,revi,hand,2026-11-26
 "Revolution Medicines, Inc.",greenhouse,revolutionmedicines,sponsors,2026-11-26
 "Rhombus Power, Inc.",greenhouse,rhombuspower,sponsors,2026-11-26
+Ria Money Transfer,ashby,ria-money-transfer,sponsors,2026-12-28
 Rillet,ashby,rillet,hand,2026-11-26
 Rima,ashby,rima,hand,2026-11-26
 Riskified,greenhouse,riskified,hand,2026-11-26
@@ -609,7 +640,9 @@ SeekOut,greenhouse,seekout,hand,2026-11-26
 Self Financial,greenhouse,selffinancial,hand,2026-11-26
 Semgrep,ashby,semgrep,hand,2026-11-26
 Sendbird,greenhouse,sendbird,hand,2026-11-26
+SentiLink Corp.,ashby,sentilink,sponsors,2026-12-28
 Sentry,ashby,sentry,hand,2026-11-26
+ServiceTitan,ashby,servicetitan,hand,2026-12-28
 "Seven AI, Inc.",ashby,sevenai,sponsors,2026-11-26
 Sezzle,greenhouse,sezzle,hand,2026-11-26
 SF Compute,ashby,sfcompute,hand,2026-11-26
@@ -680,8 +713,10 @@ Tekion Corp,ashby,tekion,sponsors,2026-11-26
 Temporal,ashby,temporal,hand,2026-11-26
 Tenstorrent,greenhouse,tenstorrent,hand,2026-11-26
 Tessera Labs Corporation,ashby,tessera-labs,sponsors,2026-11-26
+"The Lotus Group, LLC",ashby,lotus,sponsors,2026-12-28
 The Predictive Index LLC,greenhouse,predictiveindex,sponsors,2026-11-26
 The Wonderful Company LLC,ashby,wonderful,sponsors,2026-11-26
+"Thoughtworks, Inc.",ashby,thoughtworks,sponsors,2026-12-28
 "Thrive Market, Inc.",greenhouse,thrivemarket,sponsors,2026-11-26
 "Thumbtack, Inc.",ashby,thumbtack,sponsors,2026-11-26
 Tia,greenhouse,tia,hand,2026-11-26
@@ -701,6 +736,7 @@ TripAdvisor LLC,greenhouse,tripadvisor,sponsors,2026-11-26
 TRM Labs Inc.,ashby,trm-labs,sponsors,2026-11-26
 Truveta,greenhouse,truveta,hand,2026-11-26
 "TTEC Digital, LLC",lever,ttecdigital,sponsors,2026-11-26
+"Tubi, Inc.",greenhouse,tubi,sponsors,2026-12-28
 TubiTV,greenhouse,tubitv,sponsors,2026-11-26
 Tutor Intelligence,ashby,tutor-intelligence,hand,2026-11-26
 Twilio,greenhouse,twilio,hand,2026-11-26
@@ -719,6 +755,7 @@ Upshop LLC,greenhouse,upshop,sponsors,2026-11-26
 Upstart,greenhouse,upstart,hand,2026-11-26
 Upwork Inc.,greenhouse,upwork,sponsors,2026-11-26
 Vanta,ashby,vanta,hand,2026-11-26
+Vapi Inc.,ashby,vapi,sponsors,2026-12-28
 Varda Space,greenhouse,vardaspace,hand,2026-11-26
 Vast AI,ashby,vastai,hand,2026-11-26
 "Veracyte, Inc.",greenhouse,veracyte,sponsors,2026-11-26
@@ -744,6 +781,8 @@ Weaviate,ashby,weaviate,hand,2026-11-26
 "webAI, Inc",ashby,webai,sponsors,2026-11-26
 Webflow,greenhouse,webflow,hand,2026-11-26
 Weee! Inc.,greenhouse,weee,sponsors,2026-11-26
+"Wellnecity, Llc",ashby,wellnecity,sponsors,2026-12-28
+WHOOP Inc.,ashby,whoop,sponsors,2026-12-28
 Windward,ashby,windward,hand,2026-11-26
 "Wisdom AI, Inc.",ashby,wisdom-ai,sponsors,2026-11-26
 Wise US Inc.,greenhouse,wise,sponsors,2026-11-26
