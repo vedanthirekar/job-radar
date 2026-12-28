@@ -33,3 +33,4 @@ If you think I'd be a fit, would you be open to referring me, or could you point
 - 2026-12-11 email found in Apollo for Mehdi Dellagi (mehdi@gorgias.com); no draft yet, Vedant is editing the email content
 - 2026-12-14 draft rewritten for Mehdi Dellagi to current rules; scheduled in Gmail for 2026-12-14 1:10 pm ET
 - 2026-12-21 follow-up 1 sent to Mehdi Dellagi
+- 2026-12-28 follow-up 2 sent to Mehdi Dellagi
